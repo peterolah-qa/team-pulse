@@ -1,0 +1,68 @@
+{
+ "date": "2026-11-29",
+ "games": {
+  "0022600305": {
+   "game_id": "0022600305",
+   "kind": "regular",
+   "tipoff_utc": "2026-11-29 20:30:00+00:00",
+   "locked_at": "2026-11-28T20:30:57+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-11-28T20:30:50Z",
+   "neutral": false,
+   "p_home": 0.503,
+   "margin_home": 0.1,
+   "home": {
+    "team": "CLE",
+    "elo": 1545.1,
+    "elo_today": 1537.1,
+    "pulse": 55.3,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 40.1,
+     "roster": 14.6,
+     "players": -27.8,
+     "fatigue": 5.2
+    },
+    "reasons": [
+     [
+      "Bez Evan Mobley",
+      -28
+     ],
+     [
+      "Sila súpisky",
+      15
+     ]
+    ]
+   },
+   "away": {
+    "team": "MIA",
+    "elo": 1563.7,
+    "elo_today": 1613.5,
+    "pulse": 68.1,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 58.7,
+     "roster": 36.5,
+     "players": 0.0,
+     "fatigue": 13.4
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      36
+     ],
+     [
+      "3. zápas výjazdu",
+      14
+     ]
+    ]
+   }
+  }
+ }
+}
