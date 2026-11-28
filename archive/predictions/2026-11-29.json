@@ -5,9 +5,9 @@
    "game_id": "0022600305",
    "kind": "regular",
    "tipoff_utc": "2026-11-29 20:30:00+00:00",
-   "locked_at": "2026-11-28T21:39:25+00:00",
+   "locked_at": "2026-11-28T22:01:06+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-11-28T21:39:14Z",
+   "injuries_timestamp": "2026-11-28T22:00:56Z",
    "neutral": false,
    "p_home": 0.503,
    "margin_home": 0.1,
@@ -68,9 +68,9 @@
    "game_id": "0022600302",
    "kind": "regular",
    "tipoff_utc": "2026-11-29 21:00:00+00:00",
-   "locked_at": "2026-11-28T21:39:25+00:00",
+   "locked_at": "2026-11-28T22:01:06+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-11-28T21:39:14Z",
+   "injuries_timestamp": "2026-11-28T22:00:56Z",
    "neutral": false,
    "p_home": 0.369,
    "margin_home": -3.9,
@@ -127,9 +127,9 @@
    "game_id": "0022600303",
    "kind": "regular",
    "tipoff_utc": "2026-11-29 21:00:00+00:00",
-   "locked_at": "2026-11-28T21:39:25+00:00",
+   "locked_at": "2026-11-28T22:01:06+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-11-28T21:39:14Z",
+   "injuries_timestamp": "2026-11-28T22:00:56Z",
    "neutral": false,
    "p_home": 0.704,
    "margin_home": 6.3,
@@ -174,6 +174,61 @@
      [
       "Sila súpisky",
       22
+     ]
+    ]
+   }
+  },
+  "0022600304": {
+   "game_id": "0022600304",
+   "kind": "regular",
+   "tipoff_utc": "2026-11-29 22:00:00+00:00",
+   "locked_at": "2026-11-28T22:01:06+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-11-28T22:00:56Z",
+   "neutral": false,
+   "p_home": 0.388,
+   "margin_home": -3.3,
+   "home": {
+    "team": "UTA",
+    "elo": 1332.9,
+    "elo_today": 1310.9,
+    "pulse": 17.7,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -172.1,
+     "roster": -7.5,
+     "players": -16.5,
+     "fatigue": 2.0
+    },
+    "reasons": [
+     [
+      "Bez Lauri Markkanen",
+      -16
+     ]
+    ]
+   },
+   "away": {
+    "team": "PHX",
+    "elo": 1523.6,
+    "elo_today": 1481.6,
+    "pulse": 46.1,
+    "tier": "Oslabený",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 18.6,
+     "roster": -5.3,
+     "players": 0.0,
+     "fatigue": -36.7
+    },
+    "reasons": [
+     [
+      "Hrá vo výške",
+      -40
      ]
     ]
    }
