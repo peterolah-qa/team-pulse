@@ -127,25 +127,25 @@
    "game_id": "0022600299",
    "kind": "regular",
    "tipoff_utc": "2026-11-29 01:00:00+00:00",
-   "locked_at": "2026-11-28T23:01:08+00:00",
+   "locked_at": "2026-11-28T23:31:01+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-11-28T23:01:05Z",
+   "injuries_timestamp": "2026-11-28T23:30:51Z",
    "neutral": false,
-   "p_home": 0.697,
-   "margin_home": 6.0,
+   "p_home": 0.685,
+   "margin_home": 5.6,
    "home": {
     "team": "CHI",
     "elo": 1419.2,
-    "elo_today": 1388.2,
-    "pulse": 30.5,
-    "tier": "Oslabený",
+    "elo_today": 1377.3,
+    "pulse": 28.7,
+    "tier": "Kritický",
     "normal_tier": "Oslabený",
     "dropped": false,
-    "confidence": "nízka",
+    "confidence": "vysoká",
     "layers": {
      "strength": -85.8,
-     "roster": -24.7,
-     "players": -11.0,
+     "roster": -24.6,
+     "players": -22.0,
      "fatigue": 4.7
     },
     "reasons": [
@@ -154,15 +154,15 @@
       -25
      ],
      [
-      "Bez Josh Giddey (?)",
-      -11
+      "Bez Josh Giddey",
+      -22
      ]
     ]
    },
    "away": {
     "team": "IND",
     "elo": 1362.1,
-    "elo_today": 1298.7,
+    "elo_today": 1298.9,
     "pulse": 15.6,
     "tier": "Kritický",
     "normal_tier": "Kritický",
@@ -170,7 +170,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": -142.9,
-     "roster": 14.0,
+     "roster": 14.1,
      "players": -32.8,
      "fatigue": -44.5
     },
@@ -194,16 +194,16 @@
    "game_id": "0022600300",
    "kind": "regular",
    "tipoff_utc": "2026-11-29 01:00:00+00:00",
-   "locked_at": "2026-11-28T23:01:08+00:00",
+   "locked_at": "2026-11-28T23:31:01+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-11-28T23:01:05Z",
+   "injuries_timestamp": "2026-11-28T23:30:51Z",
    "neutral": false,
    "p_home": 0.165,
    "margin_home": -11.7,
    "home": {
     "team": "MIL",
     "elo": 1308.9,
-    "elo_today": 1211.4,
+    "elo_today": 1211.6,
     "pulse": 1.1,
     "tier": "Kritický",
     "normal_tier": "Kritický",
@@ -211,7 +211,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": -196.1,
-     "roster": -22.4,
+     "roster": -22.3,
      "players": -27.8,
      "fatigue": -47.3
     },
@@ -233,7 +233,7 @@
    "away": {
     "team": "OKC",
     "elo": 1606.3,
-    "elo_today": 1617.4,
+    "elo_today": 1617.5,
     "pulse": 68.7,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
@@ -241,7 +241,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 101.3,
-     "roster": 26.7,
+     "roster": 26.8,
      "players": -18.5,
      "fatigue": 2.8
     },
@@ -261,16 +261,16 @@
    "game_id": "0022600301",
    "kind": "regular",
    "tipoff_utc": "2026-11-29 01:30:00+00:00",
-   "locked_at": "2026-11-28T23:01:08+00:00",
+   "locked_at": "2026-11-28T23:31:01+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-11-28T23:01:05Z",
+   "injuries_timestamp": "2026-11-28T23:30:51Z",
    "neutral": false,
    "p_home": 0.838,
    "margin_home": 11.9,
    "home": {
     "team": "HOU",
     "elo": 1622.7,
-    "elo_today": 1675.9,
+    "elo_today": 1676.0,
     "pulse": 78.5,
     "tier": "Silný",
     "normal_tier": "Stabilný",
@@ -278,7 +278,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 117.7,
-     "roster": 50.2,
+     "roster": 50.3,
      "players": 0.0,
      "fatigue": 3.0
     },
@@ -292,7 +292,7 @@
    "away": {
     "team": "PHI",
     "elo": 1578.8,
-    "elo_today": 1421.4,
+    "elo_today": 1421.5,
     "pulse": 36.1,
     "tier": "Oslabený",
     "normal_tier": "Stabilný",
@@ -300,7 +300,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 73.8,
-     "roster": 77.1,
+     "roster": 77.2,
      "players": -185.4,
      "fatigue": -49.0
     },
