@@ -2,7 +2,7 @@
 
 Model `nfl-elo-qb-v1` (Elo z G0-NFL + náhradník quarterback −65 Elo), tipy zamknuté pred výkopom (`team_pulse.nfl.predict`), výsledky z nflverse games.csv (zdroj nflverse / Lee Sharpe). Brána G2 2026-11-12 – 2027-01-10: log loss ≤ 0,6602 (`docs/gate-nfl-qb-G2.md`).
 
-Stav k 2026-11-29 02:03 UTC: zamknutých tipov 43, vyhodnotených 32, čaká na výsledok 11.
+Stav k 2026-11-29 17:47 UTC: zamknutých tipov 43, vyhodnotených 32, čaká na výsledok 11.
 
 **Spolu: 20 z 32 (62,5 %), log loss 0,5958, Brier 0,2085**
 
