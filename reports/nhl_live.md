@@ -2,7 +2,7 @@
 
 Tipy zamknuté pred začiatkom zápasu (`team_pulse.nhl.predict`), vyhodnotené po zápase. Model Elo + únava, v teste 2023/24 – 2025/26 mal presnosť 57,6 %.
 
-**Spolu: 179 z 325 (55,1 %), log loss 0,6761**
+**Spolu: 188 z 338 (55,6 %), log loss 0,6726**
 
 ## Po dňoch
 
@@ -52,25 +52,24 @@ Tipy zamknuté pred začiatkom zápasu (`team_pulse.nhl.predict`), vyhodnotené 
 | 24. 11.     |        1 |            0 | 0,0 %      |
 | 25. 11.     |       14 |            9 | 64,3 %     |
 | 27. 11.     |       15 |            2 | 13,3 %     |
+| 28. 11.     |       13 |            9 | 69,2 %     |
 
-## Posledný deň (27. 11.)
+## Posledný deň (28. 11.)
 
 Výsledok je hostia : domáci, pp = po predĺžení, sn = po nájazdoch.
 
 | zápas     | tip   | šanca   | výsledok   |    |
 |:----------|:------|:--------|:-----------|:---|
-| TOR @ BOS | BOS   | 64 %    | 3:1        | ❌  |
-| CGY @ NJD | NJD   | 64 %    | 3:5        | ✅  |
-| UTA @ NSH | NSH   | 55 %    | 6:5 sn     | ❌  |
-| DAL @ STL | DAL   | 50 %    | 3:5        | ❌  |
-| OTT @ TBL | TBL   | 58 %    | 6:2        | ❌  |
-| VAN @ PHI | PHI   | 66 %    | 2:5        | ✅  |
-| FLA @ WSH | WSH   | 53 %    | 3:2        | ❌  |
-| DET @ CBJ | CBJ   | 55 %    | 2:0        | ❌  |
-| COL @ MIN | MIN   | 53 %    | 4:3 sn     | ❌  |
-| LAK @ ANA | ANA   | 56 %    | 5:3        | ❌  |
-| VGK @ SJS | VGK   | 61 %    | 1:4        | ❌  |
-| NYR @ CHI | NYR   | 57 %    | 1:2        | ❌  |
-| WPG @ NYI | NYI   | 53 %    | 3:1        | ❌  |
-| PIT @ BUF | BUF   | 62 %    | 6:3        | ❌  |
-| SEA @ EDM | EDM   | 64 %    | 4:2        | ❌  |
+| MTL @ VGK | MTL   | 51 %    | 2:6        | ❌  |
+| TBL @ FLA | TBL   | 52 %    | 2:1        | ✅  |
+| NSH @ DET | DET   | 50 %    | 3:2        | ❌  |
+| WPG @ NJD | NJD   | 56 %    | 1:2        | ✅  |
+| CGY @ NYR | NYR   | 59 %    | 0:1        | ✅  |
+| TOR @ PIT | PIT   | 55 %    | 2:3 pp     | ✅  |
+| OTT @ CAR | CAR   | 70 %    | 2:3        | ✅  |
+| WSH @ STL | STL   | 54 %    | 4:1        | ❌  |
+| NYI @ PHI | PHI   | 51 %    | 2:1        | ❌  |
+| UTA @ DAL | DAL   | 58 %    | 4:7        | ✅  |
+| SJS @ COL | COL   | 72 %    | 3:6        | ✅  |
+| ANA @ LAK | LAK   | 55 %    | 4:5        | ✅  |
+| EDM @ SEA | EDM   | 57 %    | 3:2 pp     | ✅  |
