@@ -271,5 +271,13 @@
    "p_podium": 0.000384,
    "p_win_quali": 0.001929
   }
- ]
+ ],
+ "result": {
+  "winner": "antonelli",
+  "podium": [
+   "antonelli",
+   "russell",
+   "piastri"
+  ]
+ }
 }
