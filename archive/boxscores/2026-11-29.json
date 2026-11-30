@@ -1845,6 +1845,193 @@
      }
     ]
    }
+  },
+  "0022600311": {
+   "game_id": "0022600311",
+   "espn_id": "401910060",
+   "date": "2026-11-29",
+   "kind": "regular",
+   "home": "SAC",
+   "away": "MIN",
+   "pts_home": 98,
+   "pts_away": 116,
+   "box": {
+    "MIN": [
+     {
+      "player": "Ayo Dosunmu",
+      "min": 38,
+      "pts": 34,
+      "reb": 6,
+      "ast": 6,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Jonathan Kuminga",
+      "min": 32,
+      "pts": 14,
+      "reb": 4,
+      "ast": 3,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Terrence Shannon Jr.",
+      "min": 30,
+      "pts": 12,
+      "reb": 4,
+      "ast": 4,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Jaden McDaniels",
+      "min": 29,
+      "pts": 6,
+      "reb": 3,
+      "ast": 2,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Rudy Gobert",
+      "min": 26,
+      "pts": 15,
+      "reb": 11,
+      "ast": 2,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Bones Hyland",
+      "min": 24,
+      "pts": 15,
+      "reb": 4,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Joan Beringer",
+      "min": 22,
+      "pts": 4,
+      "reb": 5,
+      "ast": 2,
+      "blk": 2,
+      "stl": 1
+     },
+     {
+      "player": "Trey Lyles",
+      "min": 21,
+      "pts": 9,
+      "reb": 6,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Zyon Pullin",
+      "min": 19,
+      "pts": 7,
+      "reb": 5,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "SAC": [
+     {
+      "player": "Darius Acuff Jr.",
+      "min": 38,
+      "pts": 31,
+      "reb": 5,
+      "ast": 5,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Domantas Sabonis",
+      "min": 31,
+      "pts": 14,
+      "reb": 19,
+      "ast": 3,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "De'Andre Hunter",
+      "min": 30,
+      "pts": 4,
+      "reb": 5,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Emanuel Sharp",
+      "min": 28,
+      "pts": 9,
+      "reb": 3,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Malik Monk",
+      "min": 27,
+      "pts": 15,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Precious Achiuwa",
+      "min": 20,
+      "pts": 18,
+      "reb": 4,
+      "ast": 1,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Leaky Black",
+      "min": 19,
+      "pts": 0,
+      "reb": 5,
+      "ast": 1,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Keegan Murray",
+      "min": 18,
+      "pts": 2,
+      "reb": 2,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Dylan Cardwell",
+      "min": 16,
+      "pts": 2,
+      "reb": 4,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Gabe Vincent",
+      "min": 13,
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 2
+     }
+    ]
+   }
   }
  }
 }
