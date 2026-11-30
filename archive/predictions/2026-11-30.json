@@ -1,0 +1,126 @@
+{
+ "date": "2026-11-30",
+ "games": {
+  "0022600312": {
+   "game_id": "0022600312",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-01 00:00:00+00:00",
+   "locked_at": "2026-11-30T00:01:10+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-11-30T00:01:01Z",
+   "neutral": false,
+   "p_home": 0.678,
+   "margin_home": 5.4,
+   "home": {
+    "team": "CHA",
+    "elo": 1444.1,
+    "elo_today": 1412.3,
+    "pulse": 34.5,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -60.9,
+     "roster": -28.8,
+     "players": -5.0,
+     "fatigue": 2.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      -29
+     ]
+    ]
+   },
+   "away": {
+    "team": "WAS",
+    "elo": 1330.0,
+    "elo_today": 1340.3,
+    "pulse": 22.6,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -175.0,
+     "roster": 6.3,
+     "players": 0.0,
+     "fatigue": 4.1
+    },
+    "reasons": []
+   }
+  },
+  "0022600313": {
+   "game_id": "0022600313",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-01 00:00:00+00:00",
+   "locked_at": "2026-11-30T00:01:10+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-11-30T00:01:01Z",
+   "neutral": false,
+   "p_home": 0.506,
+   "margin_home": 0.2,
+   "home": {
+    "team": "DET",
+    "elo": 1641.9,
+    "elo_today": 1513.7,
+    "pulse": 51.5,
+    "tier": "Stabilný",
+    "normal_tier": "Silný",
+    "dropped": true,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 136.9,
+     "roster": 19.5,
+     "players": -99.8,
+     "fatigue": -48.0
+    },
+    "reasons": [
+     [
+      "Bez Cade Cunningham, Jalen Duren",
+      -100
+     ],
+     [
+      "2. zápas za 2 dni",
+      -43
+     ],
+     [
+      "Sila súpisky",
+      20
+     ]
+    ]
+   },
+   "away": {
+    "team": "DEN",
+    "elo": 1564.3,
+    "elo_today": 1587.9,
+    "pulse": 63.8,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 59.3,
+     "roster": 66.4,
+     "players": 0.0,
+     "fatigue": -42.8
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      66
+     ],
+     [
+      "2. zápas za 2 dni",
+      -49
+     ],
+     [
+      "3. zápas výjazdu",
+      14
+     ]
+    ]
+   }
+  }
+ }
+}
