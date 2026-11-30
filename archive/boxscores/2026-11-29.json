@@ -830,6 +830,193 @@
     ]
    }
   },
+  "0022600306": {
+   "game_id": "0022600306",
+   "espn_id": "401910055",
+   "date": "2026-11-29",
+   "kind": "regular",
+   "home": "DET",
+   "away": "ORL",
+   "pts_home": 101,
+   "pts_away": 108,
+   "box": {
+    "ORL": [
+     {
+      "player": "Wendell Carter Jr.",
+      "min": 38,
+      "pts": 11,
+      "reb": 10,
+      "ast": 2,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Franz Wagner",
+      "min": 37,
+      "pts": 31,
+      "reb": 7,
+      "ast": 7,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Desmond Bane",
+      "min": 34,
+      "pts": 27,
+      "reb": 6,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jalen Suggs",
+      "min": 33,
+      "pts": 11,
+      "reb": 8,
+      "ast": 6,
+      "blk": 0,
+      "stl": 4
+     },
+     {
+      "player": "Tristan da Silva",
+      "min": 29,
+      "pts": 9,
+      "reb": 4,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Goga Bitadze",
+      "min": 25,
+      "pts": 4,
+      "reb": 8,
+      "ast": 2,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Anthony Black",
+      "min": 19,
+      "pts": 7,
+      "reb": 2,
+      "ast": 5,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Nikola Vucevic",
+      "min": 19,
+      "pts": 3,
+      "reb": 5,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jevon Carter",
+      "min": 6,
+      "pts": 5,
+      "reb": 1,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "DET": [
+     {
+      "player": "Ausar Thompson",
+      "min": 36,
+      "pts": 11,
+      "reb": 7,
+      "ast": 7,
+      "blk": 2,
+      "stl": 2
+     },
+     {
+      "player": "Daniss Jenkins",
+      "min": 34,
+      "pts": 9,
+      "reb": 4,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Isaiah Joe",
+      "min": 33,
+      "pts": 23,
+      "reb": 2,
+      "ast": 4,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Paul Reed",
+      "min": 28,
+      "pts": 16,
+      "reb": 4,
+      "ast": 3,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Kevin Huerter",
+      "min": 27,
+      "pts": 12,
+      "reb": 2,
+      "ast": 3,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "John Collins",
+      "min": 24,
+      "pts": 5,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Ronald Holland II",
+      "min": 20,
+      "pts": 16,
+      "reb": 3,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Javonte Green",
+      "min": 18,
+      "pts": 9,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Elijah Harkless",
+      "min": 12,
+      "pts": 0,
+      "reb": 2,
+      "ast": 5,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Tolu Smith",
+      "min": 7,
+      "pts": 0,
+      "reb": 3,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
+  },
   "0022600307": {
    "game_id": "0022600307",
    "espn_id": "401910056",
@@ -1252,6 +1439,202 @@
       "pts": 0,
       "reb": 0,
       "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
+  },
+  "0022600309": {
+   "game_id": "0022600309",
+   "espn_id": "401910058",
+   "date": "2026-11-29",
+   "kind": "regular",
+   "home": "POR",
+   "away": "NOP",
+   "pts_home": 112,
+   "pts_away": 109,
+   "box": {
+    "NOP": [
+     {
+      "player": "Jeremiah Fears",
+      "min": 37,
+      "pts": 11,
+      "reb": 2,
+      "ast": 5,
+      "blk": 1,
+      "stl": 6
+     },
+     {
+      "player": "Trey Murphy III",
+      "min": 35,
+      "pts": 30,
+      "reb": 5,
+      "ast": 3,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Herbert Jones",
+      "min": 32,
+      "pts": 2,
+      "reb": 5,
+      "ast": 2,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Derik Queen",
+      "min": 31,
+      "pts": 22,
+      "reb": 12,
+      "ast": 1,
+      "blk": 3,
+      "stl": 2
+     },
+     {
+      "player": "Saddiq Bey",
+      "min": 31,
+      "pts": 6,
+      "reb": 7,
+      "ast": 5,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Jordan Poole",
+      "min": 24,
+      "pts": 23,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Trendon Watford",
+      "min": 24,
+      "pts": 10,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Yves Missi",
+      "min": 12,
+      "pts": 2,
+      "reb": 5,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Bryce McGowens",
+      "min": 11,
+      "pts": 3,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Karlo Matkovic",
+      "min": 4,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "DeAndre Jordan",
+      "min": 0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "POR": [
+     {
+      "player": "Sidy Cissoko",
+      "min": 36,
+      "pts": 18,
+      "reb": 6,
+      "ast": 0,
+      "blk": 3,
+      "stl": 1
+     },
+     {
+      "player": "Donovan Clingan",
+      "min": 36,
+      "pts": 11,
+      "reb": 13,
+      "ast": 2,
+      "blk": 5,
+      "stl": 1
+     },
+     {
+      "player": "Jrue Holiday",
+      "min": 34,
+      "pts": 20,
+      "reb": 3,
+      "ast": 0,
+      "blk": 1,
+      "stl": 4
+     },
+     {
+      "player": "Scoot Henderson",
+      "min": 34,
+      "pts": 20,
+      "reb": 5,
+      "ast": 4,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Toumani Camara",
+      "min": 33,
+      "pts": 6,
+      "reb": 5,
+      "ast": 1,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Ja Morant",
+      "min": 28,
+      "pts": 24,
+      "reb": 3,
+      "ast": 10,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Micah Potter",
+      "min": 17,
+      "pts": 6,
+      "reb": 5,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Deni Avdija",
+      "min": 15,
+      "pts": 7,
+      "reb": 7,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Branden Carlson",
+      "min": 8,
+      "pts": 0,
+      "reb": 2,
+      "ast": 1,
       "blk": 0,
       "stl": 0
      }
