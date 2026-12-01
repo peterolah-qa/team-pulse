@@ -428,6 +428,193 @@
      }
     ]
    }
+  },
+  "0022600314": {
+   "game_id": "0022600314",
+   "espn_id": "401910063",
+   "date": "2026-11-30",
+   "kind": "regular",
+   "home": "BKN",
+   "away": "OKC",
+   "pts_home": 101,
+   "pts_away": 109,
+   "box": {
+    "OKC": [
+     {
+      "player": "Shai Gilgeous-Alexander",
+      "min": 36,
+      "pts": 31,
+      "reb": 6,
+      "ast": 6,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Ajay Mitchell",
+      "min": 35,
+      "pts": 16,
+      "reb": 6,
+      "ast": 7,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Isaiah Hartenstein",
+      "min": 33,
+      "pts": 6,
+      "reb": 13,
+      "ast": 1,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Bennett Stirtz",
+      "min": 27,
+      "pts": 9,
+      "reb": 2,
+      "ast": 3,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Jared McCain",
+      "min": 25,
+      "pts": 20,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Alex Caruso",
+      "min": 25,
+      "pts": 16,
+      "reb": 3,
+      "ast": 0,
+      "blk": 1,
+      "stl": 3
+     },
+     {
+      "player": "Kenrich Williams",
+      "min": 21,
+      "pts": 9,
+      "reb": 6,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Nique Clifford",
+      "min": 17,
+      "pts": 2,
+      "reb": 6,
+      "ast": 0,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Micah Peavy",
+      "min": 15,
+      "pts": 0,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Brooks Barnhizer",
+      "min": 6,
+      "pts": 0,
+      "reb": 2,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "BKN": [
+     {
+      "player": "Michael Porter Jr.",
+      "min": 38,
+      "pts": 24,
+      "reb": 8,
+      "ast": 5,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Julius Randle",
+      "min": 35,
+      "pts": 20,
+      "reb": 6,
+      "ast": 4,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Mikel Brown Jr.",
+      "min": 31,
+      "pts": 9,
+      "reb": 2,
+      "ast": 6,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Day'Ron Sharpe",
+      "min": 28,
+      "pts": 15,
+      "reb": 6,
+      "ast": 0,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Danny Wolf",
+      "min": 25,
+      "pts": 3,
+      "reb": 6,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Noah Clowney",
+      "min": 21,
+      "pts": 15,
+      "reb": 2,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Keon Ellis",
+      "min": 21,
+      "pts": 4,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Grant Nelson",
+      "min": 21,
+      "pts": 2,
+      "reb": 4,
+      "ast": 2,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Egor Demin",
+      "min": 20,
+      "pts": 9,
+      "reb": 2,
+      "ast": 3,
+      "blk": 0,
+      "stl": 2
+     }
+    ]
+   }
   }
  }
 }
