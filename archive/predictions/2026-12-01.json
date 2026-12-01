@@ -5,9 +5,9 @@
    "game_id": "0022600319",
    "kind": "regular",
    "tipoff_utc": "2026-12-02 00:00:00+00:00",
-   "locked_at": "2026-12-01T01:01:10+00:00",
+   "locked_at": "2026-12-01T01:31:00+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-01T01:01:03Z",
+   "injuries_timestamp": "2026-12-01T01:30:56Z",
    "neutral": false,
    "p_home": 0.783,
    "margin_home": 9.3,
@@ -68,9 +68,9 @@
    "game_id": "0022600320",
    "kind": "regular",
    "tipoff_utc": "2026-12-02 00:00:00+00:00",
-   "locked_at": "2026-12-01T01:01:10+00:00",
+   "locked_at": "2026-12-01T01:31:00+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-01T01:01:03Z",
+   "injuries_timestamp": "2026-12-01T01:30:56Z",
    "neutral": false,
    "p_home": 0.722,
    "margin_home": 6.9,
@@ -135,9 +135,9 @@
    "game_id": "0022600321",
    "kind": "regular",
    "tipoff_utc": "2026-12-02 00:30:00+00:00",
-   "locked_at": "2026-12-01T01:01:10+00:00",
+   "locked_at": "2026-12-01T01:31:00+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-01T01:01:03Z",
+   "injuries_timestamp": "2026-12-01T01:30:56Z",
    "neutral": false,
    "p_home": 0.511,
    "margin_home": 0.3,
@@ -194,9 +194,9 @@
    "game_id": "0022600322",
    "kind": "regular",
    "tipoff_utc": "2026-12-02 01:00:00+00:00",
-   "locked_at": "2026-12-01T01:01:10+00:00",
+   "locked_at": "2026-12-01T01:31:00+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-01T01:01:03Z",
+   "injuries_timestamp": "2026-12-01T01:30:56Z",
    "neutral": false,
    "p_home": 0.232,
    "margin_home": -8.6,
@@ -245,6 +245,69 @@
      [
       "Sila súpisky",
       51
+     ]
+    ]
+   }
+  },
+  "0022600323": {
+   "game_id": "0022600323",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-02 01:30:00+00:00",
+   "locked_at": "2026-12-01T01:31:00+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-01T01:30:56Z",
+   "neutral": false,
+   "p_home": 0.742,
+   "margin_home": 7.6,
+   "home": {
+    "team": "HOU",
+    "elo": 1639.0,
+    "elo_today": 1640.5,
+    "pulse": 72.6,
+    "tier": "Silný",
+    "normal_tier": "Silný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 134.0,
+     "roster": 49.5,
+     "players": 0.0,
+     "fatigue": -48.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      49
+     ],
+     [
+      "2. zápas za 2 dni",
+      -43
+     ]
+    ]
+   },
+   "away": {
+    "team": "TOR",
+    "elo": 1503.0,
+    "elo_today": 1505.3,
+    "pulse": 50.0,
+    "tier": "Stabilný",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -2.0,
+     "roster": 55.8,
+     "players": -55.9,
+     "fatigue": 2.4
+    },
+    "reasons": [
+     [
+      "Bez Kawhi Leonard, RJ Barrett",
+      -56
+     ],
+     [
+      "Sila súpisky",
+      56
      ]
     ]
    }
