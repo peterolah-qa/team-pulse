@@ -793,6 +793,389 @@
      }
     ]
    }
+  },
+  "0022600323": {
+   "game_id": "0022600323",
+   "espn_id": "401910072",
+   "date": "2026-12-01",
+   "kind": "regular",
+   "home": "HOU",
+   "away": "TOR",
+   "pts_home": 119,
+   "pts_away": 114,
+   "box": {
+    "TOR": [
+     {
+      "player": "Scottie Barnes",
+      "min": 38,
+      "pts": 39,
+      "reb": 4,
+      "ast": 9,
+      "blk": 1,
+      "stl": 3
+     },
+     {
+      "player": "Ja'Kobe Walter",
+      "min": 34,
+      "pts": 12,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Immanuel Quickley",
+      "min": 33,
+      "pts": 15,
+      "reb": 3,
+      "ast": 9,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Allen Graves",
+      "min": 29,
+      "pts": 12,
+      "reb": 7,
+      "ast": 0,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Jakob Poeltl",
+      "min": 28,
+      "pts": 11,
+      "reb": 8,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Collin Murray-Boyles",
+      "min": 25,
+      "pts": 6,
+      "reb": 5,
+      "ast": 1,
+      "blk": 1,
+      "stl": 4
+     },
+     {
+      "player": "Jamison Battle",
+      "min": 24,
+      "pts": 6,
+      "reb": 4,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jamal Shead",
+      "min": 19,
+      "pts": 10,
+      "reb": 0,
+      "ast": 3,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Trayce Jackson-Davis",
+      "min": 10,
+      "pts": 3,
+      "reb": 3,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Kyle Anderson",
+      "min": 0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "HOU": [
+     {
+      "player": "Kevin Durant",
+      "min": 39,
+      "pts": 23,
+      "reb": 6,
+      "ast": 9,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Alperen Sengun",
+      "min": 39,
+      "pts": 19,
+      "reb": 10,
+      "ast": 8,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Amen Thompson",
+      "min": 36,
+      "pts": 18,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Marcus Smart",
+      "min": 28,
+      "pts": 11,
+      "reb": 2,
+      "ast": 4,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Tari Eason",
+      "min": 26,
+      "pts": 13,
+      "reb": 11,
+      "ast": 3,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Jabari Smith Jr.",
+      "min": 24,
+      "pts": 14,
+      "reb": 4,
+      "ast": 0,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Reed Sheppard",
+      "min": 21,
+      "pts": 12,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Steven Adams",
+      "min": 16,
+      "pts": 1,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Bogdan Bogdanovic",
+      "min": 12,
+      "pts": 8,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 2
+     }
+    ]
+   }
+  },
+  "0022600324": {
+   "game_id": "0022600324",
+   "espn_id": "401910073",
+   "date": "2026-12-01",
+   "kind": "regular",
+   "home": "PHX",
+   "away": "LAC",
+   "pts_home": 94,
+   "pts_away": 104,
+   "box": {
+    "LAC": [
+     {
+      "player": "Brandon Ingram",
+      "min": 34,
+      "pts": 18,
+      "reb": 6,
+      "ast": 9,
+      "blk": 2,
+      "stl": 4
+     },
+     {
+      "player": "Darius Garland",
+      "min": 33,
+      "pts": 28,
+      "reb": 2,
+      "ast": 7,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Rui Hachimura",
+      "min": 32,
+      "pts": 17,
+      "reb": 2,
+      "ast": 1,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Max Strus",
+      "min": 30,
+      "pts": 3,
+      "reb": 5,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Derrick Jones Jr.",
+      "min": 28,
+      "pts": 11,
+      "reb": 4,
+      "ast": 0,
+      "blk": 2,
+      "stl": 1
+     },
+     {
+      "player": "Kris Dunn",
+      "min": 24,
+      "pts": 2,
+      "reb": 6,
+      "ast": 1,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Isaiah Jackson",
+      "min": 17,
+      "pts": 10,
+      "reb": 6,
+      "ast": 0,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Keaton Wagler",
+      "min": 15,
+      "pts": 9,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Brook Lopez",
+      "min": 15,
+      "pts": 6,
+      "reb": 4,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Baba Miller",
+      "min": 12,
+      "pts": 0,
+      "reb": 2,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     }
+    ],
+    "PHX": [
+     {
+      "player": "Devin Booker",
+      "min": 36,
+      "pts": 13,
+      "reb": 2,
+      "ast": 6,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Miles Bridges",
+      "min": 32,
+      "pts": 18,
+      "reb": 6,
+      "ast": 4,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Dillon Brooks",
+      "min": 31,
+      "pts": 25,
+      "reb": 4,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jalen Green",
+      "min": 30,
+      "pts": 13,
+      "reb": 5,
+      "ast": 5,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Oso Ighodaro",
+      "min": 26,
+      "pts": 6,
+      "reb": 7,
+      "ast": 1,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Luke Kennard",
+      "min": 24,
+      "pts": 9,
+      "reb": 5,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Collin Gillespie",
+      "min": 18,
+      "pts": 5,
+      "reb": 1,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Jordan Goodwin",
+      "min": 17,
+      "pts": 0,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Khaman Maluach",
+      "min": 13,
+      "pts": 5,
+      "reb": 9,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Ryan Dunn",
+      "min": 13,
+      "pts": 0,
+      "reb": 2,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     }
+    ]
+   }
   }
  }
 }
