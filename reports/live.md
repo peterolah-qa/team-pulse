@@ -1,15 +1,15 @@
 # Ostrá prevádzka: vyhodnotenie predpovedí
 
-Základná časť: 2026-10-20 – 2026-12-01 · uložené predpovede 311 · s výsledkom 303 · čaká na výsledok 8
+Základná časť: 2026-10-20 – 2026-12-02 · uložené predpovede 322 · s výsledkom 311 · čaká na výsledok 11
 
 Odohrané zápasy bez uloženej predpovede: **0**
 
 | | Ostrá prevádzka | Backtest v1 |
 |:--|--:|--:|
-| Zápasy | 303 | sezóny 2023/24 – 2025/26 |
-| Presnosť | 66,3 % (± 5,3 p. b.) | 67,3 % |
-| Log loss | 0,6181 | 0,5996 |
-| Brier | 0,2152 | 0,2068 |
+| Zápasy | 311 | sezóny 2023/24 – 2025/26 |
+| Presnosť | 65,6 % (± 5,3 p. b.) | 67,3 % |
+| Log loss | 0,6258 | 0,5996 |
+| Brier | 0,2187 | 0,2068 |
 
 Log loss a Brier: nižšie = lepšie. ± je 95 % interval presnosti; pri ~100 zápasoch je asi ±9 p. b., férové porovnanie s backtestom až okolo 500 zápasov.
 
@@ -19,9 +19,9 @@ Keď model dá favoritovi X %, vyhrá favorit naozaj približne X %?
 
 | Pásmo | Zápasy | Predpoveď | Skutočnosť |
 |:--|--:|--:|--:|
-| 50 – 60 % | 67 | 55,5 % | 59,7 % |
+| 50 – 60 % | 69 | 55,6 % | 59,4 % |
 | 60 – 70 % | 96 | 64,8 % | 55,2 % |
-| 70 – 80 % | 78 | 74,5 % | 71,8 % |
+| 70 – 80 % | 84 | 74,4 % | 69,0 % |
 | 80 – 90 % | 52 | 84,2 % | 82,7 % |
 | 90 – 100 % | 10 | 91,9 % | 90,0 % |
 
@@ -29,7 +29,7 @@ Keď model dá favoritovi X %, vyhrá favorit naozaj približne X %?
 
 | Istota | Zápasy | Presnosť |
 |:--|--:|--:|
-| vysoká | 284 | 65,5 % |
+| vysoká | 292 | 64,7 % |
 | stredná | 3 | 100,0 % |
 | nízka | 16 | 75,0 % |
 
@@ -37,6 +37,14 @@ Keď model dá favoritovi X %, vyhrá favorit naozaj približne X %?
 
 | Dátum | Zápas | Šanca domácich | Skóre | Tip |
 |:--|:--|--:|:--|:--|
+| 2026-12-01 | MIN @ POR | 59,4 % | 113 : 104 | ✗ |
+| 2026-12-01 | UTA @ GSW | 72,8 % | 114 : 110 | ✗ |
+| 2026-12-01 | LAC @ PHX | 71,0 % | 104 : 94 | ✗ |
+| 2026-12-01 | TOR @ HOU | 74,7 % | 114 : 119 | ✓ |
+| 2026-12-01 | NYK @ CHI | 24,1 % | 117 : 123 | ✗ |
+| 2026-12-01 | ATL @ MIA | 58,9 % | 100 : 105 | ✓ |
+| 2026-12-01 | MEM @ PHI | 72,2 % | 97 : 103 | ✓ |
+| 2026-12-01 | IND @ CLE | 73,0 % | 124 : 107 | ✗ |
 | 2026-11-30 | NOP @ SAC | 55,5 % | 113 : 105 | ✗ |
 | 2026-11-30 | SAS @ MIL | 31,4 % | 125 : 132 | ✗ |
 | 2026-11-30 | BOS @ DAL | 50,3 % | 125 : 101 | ✗ |
@@ -49,14 +57,6 @@ Keď model dá favoritovi X %, vyhrá favorit naozaj približne X %?
 | 2026-11-29 | NOP @ POR | 85,4 % | 109 : 112 | ✓ |
 | 2026-11-29 | DEN @ TOR | 39,8 % | 105 : 118 | ✗ |
 | 2026-11-29 | ATL @ NYK | 76,8 % | 132 : 108 | ✗ |
-| 2026-11-29 | ORL @ DET | 72,9 % | 108 : 101 | ✗ |
-| 2026-11-29 | PHX @ UTA | 38,8 % | 105 : 112 | ✗ |
-| 2026-11-29 | BOS @ SAS | 70,4 % | 105 : 126 | ✓ |
-| 2026-11-29 | LAL @ MEM | 36,9 % | 103 : 95 | ✓ |
-| 2026-11-29 | MIA @ CLE | 50,3 % | 124 : 119 | ✗ |
-| 2026-11-28 | PHI @ HOU | 83,8 % | 93 : 131 | ✓ |
-| 2026-11-28 | OKC @ MIL | 16,5 % | 111 : 119 | ✗ |
-| 2026-11-28 | IND @ CHI | 68,5 % | 107 : 108 | ✓ |
 
 ## Príprava (skúška archívu, mimo G2)
 
