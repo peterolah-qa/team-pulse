@@ -5,9 +5,9 @@
    "game_id": "0022600327",
    "kind": "regular",
    "tipoff_utc": "2026-12-03 00:00:00+00:00",
-   "locked_at": "2026-12-02T00:01:08+00:00",
+   "locked_at": "2026-12-02T00:30:54+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-02T00:00:59Z",
+   "injuries_timestamp": "2026-12-02T00:30:48Z",
    "neutral": false,
    "p_home": 0.749,
    "margin_home": 7.9,
@@ -72,9 +72,9 @@
    "game_id": "0022600328",
    "kind": "regular",
    "tipoff_utc": "2026-12-03 00:00:00+00:00",
-   "locked_at": "2026-12-02T00:01:08+00:00",
+   "locked_at": "2026-12-02T00:30:54+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-02T00:00:59Z",
+   "injuries_timestamp": "2026-12-02T00:30:48Z",
    "neutral": false,
    "p_home": 0.517,
    "margin_home": 0.5,
@@ -131,6 +131,65 @@
      [
       "4. zápas výjazdu",
       19
+     ]
+    ]
+   }
+  },
+  "0022600329": {
+   "game_id": "0022600329",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-03 00:30:00+00:00",
+   "locked_at": "2026-12-02T00:30:54+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-02T00:30:48Z",
+   "neutral": false,
+   "p_home": 0.815,
+   "margin_home": 10.7,
+   "home": {
+    "team": "BOS",
+    "elo": 1637.5,
+    "elo_today": 1636.8,
+    "pulse": 72.0,
+    "tier": "Silný",
+    "normal_tier": "Silný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 132.5,
+     "roster": 13.5,
+     "players": 0.0,
+     "fatigue": -14.2
+    },
+    "reasons": [
+     [
+      "Posun na východ o 1 h",
+      -15
+     ],
+     [
+      "Sila súpisky",
+      13
+     ]
+    ]
+   },
+   "away": {
+    "team": "CHA",
+    "elo": 1449.3,
+    "elo_today": 1415.3,
+    "pulse": 35.1,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -55.7,
+     "roster": -32.7,
+     "players": -4.8,
+     "fatigue": 3.4
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      -33
      ]
     ]
    }
