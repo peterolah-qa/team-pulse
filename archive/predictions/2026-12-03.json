@@ -5,9 +5,9 @@
    "game_id": "0022600337",
    "kind": "regular",
    "tipoff_utc": "2026-12-04 00:30:00+00:00",
-   "locked_at": "2026-12-03T00:31:00+00:00",
+   "locked_at": "2026-12-03T01:01:10+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-03T00:30:55Z",
+   "injuries_timestamp": "2026-12-03T01:01:08Z",
    "neutral": false,
    "p_home": 0.851,
    "margin_home": 12.6,
@@ -52,6 +52,65 @@
      [
       "Sila súpisky",
       10
+     ]
+    ]
+   }
+  },
+  "0022600338": {
+   "game_id": "0022600338",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-04 01:00:00+00:00",
+   "locked_at": "2026-12-03T01:01:10+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-03T01:01:08Z",
+   "neutral": false,
+   "p_home": 0.492,
+   "margin_home": -0.2,
+   "home": {
+    "team": "CHI",
+    "elo": 1434.5,
+    "elo_today": 1411.1,
+    "pulse": 34.4,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -70.5,
+     "roster": -25.4,
+     "players": 0.0,
+     "fatigue": 2.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      -25
+     ]
+    ]
+   },
+   "away": {
+    "team": "CLE",
+    "elo": 1507.3,
+    "elo_today": 1496.6,
+    "pulse": 48.6,
+    "tier": "Oslabený",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "nízka",
+    "layers": {
+     "strength": 2.3,
+     "roster": 17.6,
+     "players": -32.5,
+     "fatigue": 4.2
+    },
+    "reasons": [
+     [
+      "Bez James Harden (?), Evan Mobley",
+      -32
+     ],
+     [
+      "Sila súpisky",
+      18
      ]
     ]
    }
