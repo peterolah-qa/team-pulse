@@ -642,6 +642,389 @@
      }
     ]
    }
+  },
+  "0022600331": {
+   "game_id": "0022600331",
+   "espn_id": "401910080",
+   "date": "2026-12-02",
+   "kind": "regular",
+   "home": "MIL",
+   "away": "NYK",
+   "pts_home": 114,
+   "pts_away": 103,
+   "box": {
+    "NYK": [
+     {
+      "player": "Jalen Brunson",
+      "min": 38,
+      "pts": 13,
+      "reb": 3,
+      "ast": 9,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "OG Anunoby",
+      "min": 37,
+      "pts": 20,
+      "reb": 12,
+      "ast": 7,
+      "blk": 3,
+      "stl": 1
+     },
+     {
+      "player": "Josh Hart",
+      "min": 35,
+      "pts": 17,
+      "reb": 5,
+      "ast": 3,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Mikal Bridges",
+      "min": 35,
+      "pts": 16,
+      "reb": 3,
+      "ast": 2,
+      "blk": 2,
+      "stl": 2
+     },
+     {
+      "player": "Landry Shamet",
+      "min": 28,
+      "pts": 11,
+      "reb": 3,
+      "ast": 3,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Miles McBride",
+      "min": 20,
+      "pts": 8,
+      "reb": 4,
+      "ast": 2,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "James Wiseman",
+      "min": 19,
+      "pts": 6,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Mohamed Diawara",
+      "min": 18,
+      "pts": 12,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jose Alvarado",
+      "min": 10,
+      "pts": 0,
+      "reb": 1,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "MIL": [
+     {
+      "player": "Tyler Herro",
+      "min": 35,
+      "pts": 19,
+      "reb": 5,
+      "ast": 7,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Ryan Rollins",
+      "min": 33,
+      "pts": 13,
+      "reb": 0,
+      "ast": 6,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Kyle Kuzma",
+      "min": 30,
+      "pts": 23,
+      "reb": 8,
+      "ast": 4,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Kel'el Ware",
+      "min": 30,
+      "pts": 18,
+      "reb": 13,
+      "ast": 2,
+      "blk": 2,
+      "stl": 3
+     },
+     {
+      "player": "Ousmane Dieng",
+      "min": 23,
+      "pts": 7,
+      "reb": 3,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jaime Jaquez Jr.",
+      "min": 21,
+      "pts": 4,
+      "reb": 3,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "AJ Green",
+      "min": 20,
+      "pts": 12,
+      "reb": 4,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Brayden Burries",
+      "min": 19,
+      "pts": 10,
+      "reb": 9,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Pete Nance",
+      "min": 18,
+      "pts": 8,
+      "reb": 5,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Nate Ament",
+      "min": 10,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     }
+    ]
+   }
+  },
+  "0022600336": {
+   "game_id": "0022600336",
+   "espn_id": "401910085",
+   "date": "2026-12-02",
+   "kind": "regular",
+   "home": "ATL",
+   "away": "IND",
+   "pts_home": 119,
+   "pts_away": 127,
+   "box": {
+    "IND": [
+     {
+      "player": "Andrew Nembhard",
+      "min": 35,
+      "pts": 10,
+      "reb": 2,
+      "ast": 12,
+      "blk": 2,
+      "stl": 1
+     },
+     {
+      "player": "Pascal Siakam",
+      "min": 33,
+      "pts": 24,
+      "reb": 8,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Aaron Nesmith",
+      "min": 32,
+      "pts": 16,
+      "reb": 4,
+      "ast": 3,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Braden Smith",
+      "min": 26,
+      "pts": 8,
+      "reb": 4,
+      "ast": 11,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Kelly Oubre Jr.",
+      "min": 24,
+      "pts": 14,
+      "reb": 3,
+      "ast": 2,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Jay Huff",
+      "min": 20,
+      "pts": 12,
+      "reb": 4,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Ivica Zubac",
+      "min": 19,
+      "pts": 12,
+      "reb": 4,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Obi Toppin",
+      "min": 16,
+      "pts": 8,
+      "reb": 2,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Quenton Jackson",
+      "min": 14,
+      "pts": 13,
+      "reb": 1,
+      "ast": 3,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Jalen Slawson",
+      "min": 12,
+      "pts": 4,
+      "reb": 2,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Larry Nance Jr.",
+      "min": 8,
+      "pts": 6,
+      "reb": 3,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "ATL": [
+     {
+      "player": "Dyson Daniels",
+      "min": 36,
+      "pts": 16,
+      "reb": 7,
+      "ast": 6,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Jalen Johnson",
+      "min": 34,
+      "pts": 26,
+      "reb": 8,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Nickeil Alexander-Walker",
+      "min": 32,
+      "pts": 9,
+      "reb": 2,
+      "ast": 3,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Onyeka Okongwu",
+      "min": 31,
+      "pts": 11,
+      "reb": 3,
+      "ast": 1,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Aaron Wiggins",
+      "min": 26,
+      "pts": 16,
+      "reb": 4,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Kingston Flemings",
+      "min": 25,
+      "pts": 11,
+      "reb": 5,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Luguentz Dort",
+      "min": 24,
+      "pts": 7,
+      "reb": 0,
+      "ast": 1,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Zuby Ejiofor",
+      "min": 17,
+      "pts": 7,
+      "reb": 5,
+      "ast": 4,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Corey Kispert",
+      "min": 15,
+      "pts": 16,
+      "reb": 2,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
   }
  }
 }
