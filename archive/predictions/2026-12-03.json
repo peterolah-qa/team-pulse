@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-03",
+ "games": {
+  "0022600337": {
+   "game_id": "0022600337",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-04 00:30:00+00:00",
+   "locked_at": "2026-12-03T00:31:00+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-03T00:30:55Z",
+   "neutral": false,
+   "p_home": 0.851,
+   "margin_home": 12.6,
+   "home": {
+    "team": "MIA",
+    "elo": 1578.1,
+    "elo_today": 1616.2,
+    "pulse": 68.5,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 73.1,
+     "roster": 36.0,
+     "players": 0.0,
+     "fatigue": 2.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      36
+     ]
+    ]
+   },
+   "away": {
+    "team": "WAS",
+    "elo": 1324.7,
+    "elo_today": 1342.8,
+    "pulse": 23.0,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -180.3,
+     "roster": 10.5,
+     "players": 0.0,
+     "fatigue": 7.6
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      10
+     ]
+    ]
+   }
+  }
+ }
+}
