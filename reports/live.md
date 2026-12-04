@@ -1,15 +1,15 @@
 # Ostrá prevádzka: vyhodnotenie predpovedí
 
-Základná časť: 2026-10-20 – 2026-12-03 · uložené predpovede 325 · s výsledkom 322 · čaká na výsledok 3
+Základná časť: 2026-10-20 – 2026-12-04 · uložené predpovede 327 · s výsledkom 325 · čaká na výsledok 2
 
 Odohrané zápasy bez uloženej predpovede: **0**
 
 | | Ostrá prevádzka | Backtest v1 |
 |:--|--:|--:|
-| Zápasy | 322 | sezóny 2023/24 – 2025/26 |
-| Presnosť | 65,2 % (± 5,2 p. b.) | 67,3 % |
-| Log loss | 0,6301 | 0,5996 |
-| Brier | 0,2204 | 0,2068 |
+| Zápasy | 325 | sezóny 2023/24 – 2025/26 |
+| Presnosť | 65,5 % (± 5,2 p. b.) | 67,3 % |
+| Log loss | 0,6273 | 0,5996 |
+| Brier | 0,2192 | 0,2068 |
 
 Log loss a Brier: nižšie = lepšie. ± je 95 % interval presnosti; pri ~100 zápasoch je asi ±9 p. b., férové porovnanie s backtestom až okolo 500 zápasov.
 
@@ -19,17 +19,17 @@ Keď model dá favoritovi X %, vyhrá favorit naozaj približne X %?
 
 | Pásmo | Zápasy | Predpoveď | Skutočnosť |
 |:--|--:|--:|--:|
-| 50 – 60 % | 70 | 55,6 % | 58,6 % |
+| 50 – 60 % | 71 | 55,6 % | 59,2 % |
 | 60 – 70 % | 99 | 64,9 % | 54,5 % |
 | 70 – 80 % | 87 | 74,5 % | 70,1 % |
-| 80 – 90 % | 56 | 84,3 % | 80,4 % |
+| 80 – 90 % | 58 | 84,3 % | 81,0 % |
 | 90 – 100 % | 10 | 91,9 % | 90,0 % |
 
 ## Podľa istoty
 
 | Istota | Zápasy | Presnosť |
 |:--|--:|--:|
-| vysoká | 303 | 64,4 % |
+| vysoká | 306 | 64,7 % |
 | stredná | 3 | 100,0 % |
 | nízka | 16 | 75,0 % |
 
@@ -37,6 +37,9 @@ Keď model dá favoritovi X %, vyhrá favorit naozaj približne X %?
 
 | Dátum | Zápas | Šanca domácich | Skóre | Tip |
 |:--|:--|--:|:--|:--|
+| 2026-12-03 | UTA @ POR | 83,5 % | 109 : 118 | ✓ |
+| 2026-12-03 | CLE @ CHI | 47,8 % | 116 : 104 | ✓ |
+| 2026-12-03 | WAS @ MIA | 85,1 % | 121 : 125 | ✓ |
 | 2026-12-02 | MIN @ LAC | 34,6 % | 124 : 122 | ✓ |
 | 2026-12-02 | SAC @ PHX | 75,0 % | 101 : 116 | ✓ |
 | 2026-12-02 | TOR @ SAS | 89,9 % | 109 : 120 | ✓ |
@@ -54,9 +57,6 @@ Keď model dá favoritovi X %, vyhrá favorit naozaj približne X %?
 | 2026-12-01 | TOR @ HOU | 74,7 % | 114 : 119 | ✓ |
 | 2026-12-01 | NYK @ CHI | 24,1 % | 117 : 123 | ✗ |
 | 2026-12-01 | ATL @ MIA | 58,9 % | 100 : 105 | ✓ |
-| 2026-12-01 | MEM @ PHI | 72,2 % | 97 : 103 | ✓ |
-| 2026-12-01 | IND @ CLE | 73,0 % | 124 : 107 | ✗ |
-| 2026-11-30 | NOP @ SAC | 55,5 % | 113 : 105 | ✗ |
 
 ## Príprava (skúška archívu, mimo G2)
 
