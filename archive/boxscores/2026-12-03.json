@@ -1,0 +1,210 @@
+{
+ "date": "2026-12-03",
+ "games": {
+  "0022600337": {
+   "game_id": "0022600337",
+   "espn_id": "401910086",
+   "date": "2026-12-03",
+   "kind": "regular",
+   "home": "MIA",
+   "away": "WAS",
+   "pts_home": 125,
+   "pts_away": 121,
+   "box": {
+    "WAS": [
+     {
+      "player": "Anthony Davis",
+      "min": 37,
+      "pts": 19,
+      "reb": 14,
+      "ast": 4,
+      "blk": 3,
+      "stl": 1
+     },
+     {
+      "player": "AJ Dybantsa",
+      "min": 35,
+      "pts": 25,
+      "reb": 14,
+      "ast": 3,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Kyshawn George",
+      "min": 30,
+      "pts": 28,
+      "reb": 6,
+      "ast": 7,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Trae Young",
+      "min": 30,
+      "pts": 12,
+      "reb": 2,
+      "ast": 10,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Alex Sarr",
+      "min": 29,
+      "pts": 4,
+      "reb": 6,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Tre Johnson",
+      "min": 24,
+      "pts": 22,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Will Riley",
+      "min": 21,
+      "pts": 7,
+      "reb": 2,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Bilal Coulibaly",
+      "min": 19,
+      "pts": 0,
+      "reb": 1,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Deandre Ayton",
+      "min": 10,
+      "pts": 4,
+      "reb": 2,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Khris Middleton",
+      "min": 3,
+      "pts": 0,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Tre Mann",
+      "min": 2,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "MIA": [
+     {
+      "player": "Davion Mitchell",
+      "min": 37,
+      "pts": 16,
+      "reb": 2,
+      "ast": 12,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Bam Adebayo",
+      "min": 35,
+      "pts": 23,
+      "reb": 13,
+      "ast": 9,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Giannis Antetokounmpo",
+      "min": 34,
+      "pts": 29,
+      "reb": 13,
+      "ast": 3,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Klay Thompson",
+      "min": 29,
+      "pts": 18,
+      "reb": 4,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Ryan Conwell",
+      "min": 27,
+      "pts": 13,
+      "reb": 2,
+      "ast": 3,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Andrew Wiggins",
+      "min": 18,
+      "pts": 8,
+      "reb": 1,
+      "ast": 0,
+      "blk": 2,
+      "stl": 1
+     },
+     {
+      "player": "Pelle Larsson",
+      "min": 17,
+      "pts": 0,
+      "reb": 1,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Myron Gardner",
+      "min": 15,
+      "pts": 10,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Bobby Portis",
+      "min": 14,
+      "pts": 8,
+      "reb": 8,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Nikola Jovic",
+      "min": 13,
+      "pts": 0,
+      "reb": 1,
+      "ast": 3,
+      "blk": 1,
+      "stl": 1
+     }
+    ]
+   }
+  }
+ }
+}
