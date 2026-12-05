@@ -5,9 +5,9 @@
    "game_id": "0022601205",
    "kind": "regular",
    "tipoff_utc": "2026-12-06 20:30:00+00:00",
-   "locked_at": "2026-12-05T21:50:32+00:00",
+   "locked_at": "2026-12-05T22:01:05+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-05T21:50:22Z",
+   "injuries_timestamp": "2026-12-05T22:00:54Z",
    "neutral": false,
    "p_home": 0.8,
    "margin_home": 10.0,
@@ -49,6 +49,73 @@
      "fatigue": 6.5
     },
     "reasons": []
+   }
+  },
+  "0022601206": {
+   "game_id": "0022601206",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-06 22:00:00+00:00",
+   "locked_at": "2026-12-05T22:01:05+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-05T22:00:54Z",
+   "neutral": false,
+   "p_home": 0.613,
+   "margin_home": 3.3,
+   "home": {
+    "team": "UTA",
+    "elo": 1354.5,
+    "elo_today": 1317.5,
+    "pulse": 18.7,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -150.5,
+     "roster": -10.6,
+     "players": -16.5,
+     "fatigue": -9.9
+    },
+    "reasons": [
+     [
+      "Bez Lauri Markkanen",
+      -16
+     ],
+     [
+      "Posun na východ o 1 h",
+      -15
+     ],
+     [
+      "Sila súpisky",
+      -11
+     ]
+    ]
+   },
+   "away": {
+    "team": "MIL",
+    "elo": 1367.3,
+    "elo_today": 1302.6,
+    "pulse": 16.3,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": true,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -137.7,
+     "roster": -26.0,
+     "players": 0.0,
+     "fatigue": -38.8
+    },
+    "reasons": [
+     [
+      "Hrá vo výške",
+      -40
+     ],
+     [
+      "Sila súpisky",
+      -26
+     ]
+    ]
    }
   }
  }
