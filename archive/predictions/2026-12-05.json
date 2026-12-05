@@ -5,9 +5,9 @@
    "game_id": "0022601201",
    "kind": "regular",
    "tipoff_utc": "2026-12-06 00:30:00+00:00",
-   "locked_at": "2026-12-05T20:30:52+00:00",
+   "locked_at": "2026-12-05T21:01:09+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-05T20:30:45Z",
+   "injuries_timestamp": "2026-12-05T21:01:01Z",
    "neutral": false,
    "p_home": 0.501,
    "margin_home": 0.0,
@@ -22,7 +22,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 131.5,
-     "roster": 19.4,
+     "roster": 19.5,
      "players": -78.5,
      "fatigue": 3.0
     },
@@ -48,7 +48,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 134.9,
-     "roster": 15.1,
+     "roster": 15.2,
      "players": 0.0,
      "fatigue": 3.0
     },
@@ -64,31 +64,31 @@
    "game_id": "0022601204",
    "kind": "regular",
    "tipoff_utc": "2026-12-06 03:00:00+00:00",
-   "locked_at": "2026-12-05T20:30:52+00:00",
+   "locked_at": "2026-12-05T21:01:09+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-05T20:30:45Z",
+   "injuries_timestamp": "2026-12-05T21:01:01Z",
    "neutral": false,
-   "p_home": 0.725,
-   "margin_home": 7.0,
+   "p_home": 0.723,
+   "margin_home": 6.9,
    "home": {
     "team": "POR",
     "elo": 1599.7,
-    "elo_today": 1589.6,
-    "pulse": 64.1,
+    "elo_today": 1587.2,
+    "pulse": 63.7,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 94.7,
-     "roster": 21.0,
-     "players": -33.2,
+     "roster": 21.1,
+     "players": -35.6,
      "fatigue": 2.0
     },
     "reasons": [
      [
-      "Bez Damian Lillard, Jrue Holiday (?)",
-      -33
+      "Bez Damian Lillard, Jrue Holiday",
+      -36
      ],
      [
       "Sila súpisky",
