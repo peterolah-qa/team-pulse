@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-05",
+ "games": {
+  "0022601201": {
+   "game_id": "0022601201",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-06 00:30:00+00:00",
+   "locked_at": "2026-12-05T00:30:56+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-05T00:30:44Z",
+   "neutral": false,
+   "p_home": 0.501,
+   "margin_home": 0.0,
+   "home": {
+    "team": "DET",
+    "elo": 1636.5,
+    "elo_today": 1581.9,
+    "pulse": 62.8,
+    "tier": "Stabilný",
+    "normal_tier": "Silný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 131.5,
+     "roster": 20.9,
+     "players": -78.5,
+     "fatigue": 3.0
+    },
+    "reasons": [
+     [
+      "Bez Jalen Duren, Cade Cunningham",
+      -79
+     ],
+     [
+      "Sila súpisky",
+      21
+     ]
+    ]
+   },
+   "away": {
+    "team": "BOS",
+    "elo": 1639.9,
+    "elo_today": 1659.4,
+    "pulse": 75.7,
+    "tier": "Silný",
+    "normal_tier": "Silný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 134.9,
+     "roster": 16.5,
+     "players": 0.0,
+     "fatigue": 3.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      17
+     ]
+    ]
+   }
+  }
+ }
+}
