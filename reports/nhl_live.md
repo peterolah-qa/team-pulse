@@ -2,7 +2,7 @@
 
 Tipy zamknuté pred začiatkom zápasu (`team_pulse.nhl.predict`), vyhodnotené po zápase. Model Elo + únava, v teste 2023/24 – 2025/26 mal presnosť 57,6 %.
 
-**Spolu: 208 z 370 (56,2 %), log loss 0,6715**
+**Spolu: 211 z 374 (56,4 %), log loss 0,6706**
 
 ## Po dňoch
 
@@ -58,22 +58,15 @@ Tipy zamknuté pred začiatkom zápasu (`team_pulse.nhl.predict`), vyhodnotené 
 | 1. 12.      |        9 |            7 | 77,8 %     |
 | 2. 12.      |        3 |            2 | 66,7 %     |
 | 3. 12.      |       12 |            8 | 66,7 %     |
+| 4. 12.      |        4 |            3 | 75,0 %     |
 
-## Posledný deň (3. 12.)
+## Posledný deň (4. 12.)
 
 Výsledok je hostia : domáci, pp = po predĺžení, sn = po nájazdoch.
 
 | zápas     | tip   | šanca   | výsledok   |    |
 |:----------|:------|:--------|:-----------|:---|
-| FLA @ TOR | FLA   | 55 %    | 2:1        | ✅  |
-| NJD @ OTT | OTT   | 55 %    | 5:1        | ❌  |
-| COL @ DET | COL   | 62 %    | 4:0        | ✅  |
-| SJS @ NYR | NYR   | 63 %    | 3:10       | ✅  |
-| CBJ @ CAR | CAR   | 72 %    | 3:2        | ❌  |
-| NYI @ PHI | PHI   | 52 %    | 3:2        | ❌  |
-| CHI @ NSH | NSH   | 64 %    | 0:6        | ✅  |
-| BUF @ CGY | BUF   | 55 %    | 4:0        | ✅  |
-| WSH @ EDM | EDM   | 57 %    | 2:4        | ✅  |
-| DAL @ SEA | DAL   | 58 %    | 3:4        | ❌  |
-| UTA @ VGK | VGK   | 64 %    | 1:6        | ✅  |
-| MIN @ LAK | MIN   | 57 %    | 5:3        | ✅  |
+| SJS @ NYI | NYI   | 62 %    | 3:2        | ❌  |
+| CHI @ STL | STL   | 72 %    | 0:3        | ✅  |
+| BUF @ VAN | BUF   | 60 %    | 6:4        | ✅  |
+| SEA @ ANA | ANA   | 60 %    | 4:7        | ✅  |
