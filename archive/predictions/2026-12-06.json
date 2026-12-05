@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-06",
+ "games": {
+  "0022601205": {
+   "game_id": "0022601205",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-06 20:30:00+00:00",
+   "locked_at": "2026-12-05T20:30:52+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-05T20:30:45Z",
+   "neutral": false,
+   "p_home": 0.8,
+   "margin_home": 10.0,
+   "home": {
+    "team": "HOU",
+    "elo": 1646.5,
+    "elo_today": 1695.1,
+    "pulse": 81.7,
+    "tier": "Silný",
+    "normal_tier": "Silný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 141.5,
+     "roster": 43.6,
+     "players": 0.0,
+     "fatigue": 5.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      44
+     ]
+    ]
+   },
+   "away": {
+    "team": "PHX",
+    "elo": 1497.8,
+    "elo_today": 1492.6,
+    "pulse": 47.9,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -7.2,
+     "roster": -5.1,
+     "players": -6.5,
+     "fatigue": 6.5
+    },
+    "reasons": []
+   }
+  }
+ }
+}
