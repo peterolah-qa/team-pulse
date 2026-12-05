@@ -1,0 +1,192 @@
+{
+ "date": "2026-12-04",
+ "games": {
+  "0022601202": {
+   "game_id": "0022601202",
+   "espn_id": "401909450",
+   "date": "2026-12-04",
+   "kind": "regular",
+   "home": "ATL",
+   "away": "PHI",
+   "pts_home": 107,
+   "pts_away": 98,
+   "box": {
+    "PHI": [
+     {
+      "player": "Tyrese Maxey",
+      "min": 40,
+      "pts": 15,
+      "reb": 4,
+      "ast": 4,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "LeBron James",
+      "min": 36,
+      "pts": 28,
+      "reb": 4,
+      "ast": 4,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "VJ Edgecombe",
+      "min": 36,
+      "pts": 15,
+      "reb": 6,
+      "ast": 6,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Joel Embiid",
+      "min": 35,
+      "pts": 24,
+      "reb": 7,
+      "ast": 9,
+      "blk": 2,
+      "stl": 3
+     },
+     {
+      "player": "Dominick Barlow",
+      "min": 25,
+      "pts": 8,
+      "reb": 5,
+      "ast": 0,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Kentavious Caldwell-Pope",
+      "min": 24,
+      "pts": 4,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Anfernee Simons",
+      "min": 20,
+      "pts": 0,
+      "reb": 0,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Adem Bona",
+      "min": 13,
+      "pts": 0,
+      "reb": 2,
+      "ast": 0,
+      "blk": 3,
+      "stl": 0
+     },
+     {
+      "player": "Jabari Walker",
+      "min": 12,
+      "pts": 4,
+      "reb": 4,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "ATL": [
+     {
+      "player": "Dyson Daniels",
+      "min": 38,
+      "pts": 17,
+      "reb": 10,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jalen Johnson",
+      "min": 34,
+      "pts": 23,
+      "reb": 9,
+      "ast": 6,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Nickeil Alexander-Walker",
+      "min": 31,
+      "pts": 21,
+      "reb": 3,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Aaron Wiggins",
+      "min": 31,
+      "pts": 18,
+      "reb": 7,
+      "ast": 3,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Kingston Flemings",
+      "min": 31,
+      "pts": 4,
+      "reb": 6,
+      "ast": 9,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Onyeka Okongwu",
+      "min": 28,
+      "pts": 10,
+      "reb": 4,
+      "ast": 2,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Zuby Ejiofor",
+      "min": 20,
+      "pts": 2,
+      "reb": 4,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Corey Kispert",
+      "min": 19,
+      "pts": 7,
+      "reb": 6,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Luguentz Dort",
+      "min": 4,
+      "pts": 3,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jock Landale",
+      "min": 4,
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
+  }
+ }
+}

@@ -5,9 +5,9 @@
    "game_id": "0022601201",
    "kind": "regular",
    "tipoff_utc": "2026-12-06 00:30:00+00:00",
-   "locked_at": "2026-12-05T02:30:58+00:00",
+   "locked_at": "2026-12-05T03:01:17+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-05T02:30:47Z",
+   "injuries_timestamp": "2026-12-05T03:01:07Z",
    "neutral": false,
    "p_home": 0.501,
    "margin_home": 0.0,
@@ -56,6 +56,73 @@
      [
       "Sila súpisky",
       17
+     ]
+    ]
+   }
+  },
+  "0022601204": {
+   "game_id": "0022601204",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-06 03:00:00+00:00",
+   "locked_at": "2026-12-05T03:01:17+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-05T03:01:07Z",
+   "neutral": false,
+   "p_home": 0.725,
+   "margin_home": 7.0,
+   "home": {
+    "team": "POR",
+    "elo": 1599.7,
+    "elo_today": 1591.1,
+    "pulse": 64.3,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 94.7,
+     "roster": 22.5,
+     "players": -33.2,
+     "fatigue": 2.0
+    },
+    "reasons": [
+     [
+      "Bez Damian Lillard, Jrue Holiday (?)",
+      -33
+     ],
+     [
+      "Sila súpisky",
+      22
+     ]
+    ]
+   },
+   "away": {
+    "team": "MEM",
+    "elo": 1500.4,
+    "elo_today": 1473.0,
+    "pulse": 44.7,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -4.6,
+     "roster": -18.1,
+     "players": -19.3,
+     "fatigue": 10.0
+    },
+    "reasons": [
+     [
+      "Bez Cameron Boozer",
+      -19
+     ],
+     [
+      "Sila súpisky",
+      -18
+     ],
+     [
+      "3. zápas výjazdu",
+      14
      ]
     ]
    }
