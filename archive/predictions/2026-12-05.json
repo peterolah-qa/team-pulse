@@ -5,24 +5,24 @@
    "game_id": "0022601201",
    "kind": "regular",
    "tipoff_utc": "2026-12-06 00:30:00+00:00",
-   "locked_at": "2026-12-05T22:01:05+00:00",
+   "locked_at": "2026-12-05T22:31:00+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-05T22:00:54Z",
+   "injuries_timestamp": "2026-12-05T22:30:58Z",
    "neutral": false,
    "p_home": 0.501,
    "margin_home": 0.0,
    "home": {
     "team": "DET",
     "elo": 1636.5,
-    "elo_today": 1580.5,
-    "pulse": 62.6,
+    "elo_today": 1579.7,
+    "pulse": 62.5,
     "tier": "Stabilný",
     "normal_tier": "Silný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 131.5,
-     "roster": 19.5,
+     "roster": 18.7,
      "players": -78.5,
      "fatigue": 3.0
     },
@@ -40,22 +40,22 @@
    "away": {
     "team": "BOS",
     "elo": 1639.9,
-    "elo_today": 1658.0,
-    "pulse": 75.5,
+    "elo_today": 1657.3,
+    "pulse": 75.4,
     "tier": "Silný",
     "normal_tier": "Silný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 134.9,
-     "roster": 15.2,
+     "roster": 14.4,
      "players": 0.0,
      "fatigue": 3.0
     },
     "reasons": [
      [
       "Sila súpisky",
-      15
+      14
      ]
     ]
    }
@@ -64,24 +64,24 @@
    "game_id": "0022601204",
    "kind": "regular",
    "tipoff_utc": "2026-12-06 03:00:00+00:00",
-   "locked_at": "2026-12-05T22:01:05+00:00",
+   "locked_at": "2026-12-05T22:31:00+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-05T22:00:54Z",
+   "injuries_timestamp": "2026-12-05T22:30:58Z",
    "neutral": false,
    "p_home": 0.723,
    "margin_home": 6.9,
    "home": {
     "team": "POR",
     "elo": 1599.7,
-    "elo_today": 1587.2,
-    "pulse": 63.7,
+    "elo_today": 1586.5,
+    "pulse": 63.6,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 94.7,
-     "roster": 21.1,
+     "roster": 20.3,
      "players": -35.6,
      "fatigue": 2.0
     },
@@ -92,29 +92,29 @@
      ],
      [
       "Sila súpisky",
-      21
+      20
      ]
     ]
    },
    "away": {
     "team": "MEM",
     "elo": 1500.4,
-    "elo_today": 1471.6,
-    "pulse": 44.4,
+    "elo_today": 1470.9,
+    "pulse": 44.3,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -4.6,
-     "roster": -19.5,
+     "roster": -20.2,
      "players": -19.3,
      "fatigue": 10.0
     },
     "reasons": [
      [
       "Sila súpisky",
-      -19
+      -20
      ],
      [
       "Bez Cameron Boozer",
