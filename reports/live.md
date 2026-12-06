@@ -1,15 +1,15 @@
 # Ostrá prevádzka: vyhodnotenie predpovedí
 
-Základná časť: 2026-10-20 – 2026-12-05 · uložené predpovede 329 · s výsledkom 327 · čaká na výsledok 2
+Základná časť: 2026-10-20 – 2026-12-06 · uložené predpovede 336 · s výsledkom 329 · čaká na výsledok 7
 
 Odohrané zápasy bez uloženej predpovede: **0**
 
 | | Ostrá prevádzka | Backtest v1 |
 |:--|--:|--:|
-| Zápasy | 327 | sezóny 2023/24 – 2025/26 |
-| Presnosť | 65,7 % (± 5,1 p. b.) | 67,3 % |
-| Log loss | 0,6263 | 0,5996 |
-| Brier | 0,2187 | 0,2068 |
+| Zápasy | 329 | sezóny 2023/24 – 2025/26 |
+| Presnosť | 65,3 % (± 5,1 p. b.) | 67,3 % |
+| Log loss | 0,6285 | 0,5996 |
+| Brier | 0,2197 | 0,2068 |
 
 Log loss a Brier: nižšie = lepšie. ± je 95 % interval presnosti; pri ~100 zápasoch je asi ±9 p. b., férové porovnanie s backtestom až okolo 500 zápasov.
 
@@ -19,9 +19,9 @@ Keď model dá favoritovi X %, vyhrá favorit naozaj približne X %?
 
 | Pásmo | Zápasy | Predpoveď | Skutočnosť |
 |:--|--:|--:|--:|
-| 50 – 60 % | 72 | 55,6 % | 59,7 % |
+| 50 – 60 % | 73 | 55,5 % | 58,9 % |
 | 60 – 70 % | 99 | 64,9 % | 54,5 % |
-| 70 – 80 % | 88 | 74,4 % | 70,5 % |
+| 70 – 80 % | 89 | 74,4 % | 69,7 % |
 | 80 – 90 % | 58 | 84,3 % | 81,0 % |
 | 90 – 100 % | 10 | 91,9 % | 90,0 % |
 
@@ -29,7 +29,7 @@ Keď model dá favoritovi X %, vyhrá favorit naozaj približne X %?
 
 | Istota | Zápasy | Presnosť |
 |:--|--:|--:|
-| vysoká | 308 | 64,9 % |
+| vysoká | 310 | 64,5 % |
 | stredná | 3 | 100,0 % |
 | nízka | 16 | 75,0 % |
 
@@ -37,6 +37,8 @@ Keď model dá favoritovi X %, vyhrá favorit naozaj približne X %?
 
 | Dátum | Zápas | Šanca domácich | Skóre | Tip |
 |:--|:--|--:|:--|:--|
+| 2026-12-05 | MEM @ POR | 72,3 % | 102 : 88 | ✗ |
+| 2026-12-05 | BOS @ DET | 50,1 % | 117 : 103 | ✗ |
 | 2026-12-04 | SAS @ DAL | 28,3 % | 129 : 122 | ✓ |
 | 2026-12-04 | PHI @ ATL | 54,5 % | 98 : 107 | ✓ |
 | 2026-12-03 | UTA @ POR | 83,5 % | 109 : 118 | ✓ |
@@ -55,8 +57,6 @@ Keď model dá favoritovi X %, vyhrá favorit naozaj približne X %?
 | 2026-12-02 | MEM @ DET | 75,2 % | 89 : 97 | ✓ |
 | 2026-12-01 | MIN @ POR | 59,4 % | 113 : 104 | ✗ |
 | 2026-12-01 | UTA @ GSW | 72,8 % | 114 : 110 | ✗ |
-| 2026-12-01 | LAC @ PHX | 71,0 % | 104 : 94 | ✗ |
-| 2026-12-01 | TOR @ HOU | 74,7 % | 114 : 119 | ✓ |
 
 ## Príprava (skúška archívu, mimo G2)
 
