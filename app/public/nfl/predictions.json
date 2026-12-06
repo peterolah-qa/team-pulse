@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-05T17:57:03+00:00",
+ "generated_at": "2026-12-06T02:19:29+00:00",
  "sport": "nfl",
  "beta": true,
  "model": "nfl-elo-v1",
  "model_qb": "nfl-elo-qb-v1",
- "games_commit": "9a4ad1be672171f609ac0b31199c893853389b20",
+ "games_commit": "4cea5c17359f6095c3871b9327110fca5def28ad",
  "last_locked": "2026-12-02T06:53:11Z",
  "days": {
   "2026-12-06": [
@@ -1834,19 +1834,6 @@
   ]
  },
  "results": [
-  {
-   "game_id": "2026_12_DEN_PIT",
-   "date": "2026-11-27",
-   "week": 12,
-   "tipoff_utc": "2026-11-27T20:00Z",
-   "kind": "regular",
-   "home": "PIT",
-   "away": "DEN",
-   "score_home": 27,
-   "score_away": 5,
-   "p_home": 0.4057,
-   "p_home_qb": 0.4057
-  },
   {
    "game_id": "2026_12_ATL_MIN",
    "date": "2026-11-29",
