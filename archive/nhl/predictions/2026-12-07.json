@@ -1,0 +1,90 @@
+{
+ "games": {
+  "2026020482": {
+   "game_id": "2026020482",
+   "date": "2026-12-07",
+   "tipoff_utc": "2026-12-07T18:00:00Z",
+   "kind": "regular",
+   "neutral": false,
+   "p_home": 0.389,
+   "tip": "COL",
+   "home": {
+    "team": "NYI",
+    "elo": 1487.4,
+    "reasons": {}
+   },
+   "away": {
+    "team": "COL",
+    "elo": 1597.8,
+    "reasons": {}
+   },
+   "model": "nhl-v1",
+   "locked_at": "2026-12-06T09:15:27+00:00"
+  },
+  "2026020483": {
+   "game_id": "2026020483",
+   "date": "2026-12-07",
+   "tipoff_utc": "2026-12-08T00:00:00Z",
+   "kind": "regular",
+   "neutral": false,
+   "p_home": 0.639,
+   "tip": "TBL",
+   "home": {
+    "team": "TBL",
+    "elo": 1556.7,
+    "reasons": {}
+   },
+   "away": {
+    "team": "CBJ",
+    "elo": 1491.9,
+    "reasons": {}
+   },
+   "model": "nhl-v1",
+   "locked_at": "2026-12-06T09:15:27+00:00"
+  },
+  "2026020484": {
+   "game_id": "2026020484",
+   "date": "2026-12-07",
+   "tipoff_utc": "2026-12-08T00:00:00Z",
+   "kind": "regular",
+   "neutral": false,
+   "p_home": 0.483,
+   "tip": "NJD",
+   "home": {
+    "team": "NYR",
+    "elo": 1497.3,
+    "reasons": {}
+   },
+   "away": {
+    "team": "NJD",
+    "elo": 1542.6,
+    "reasons": {}
+   },
+   "model": "nhl-v1",
+   "locked_at": "2026-12-06T09:15:27+00:00"
+  },
+  "2026020485": {
+   "game_id": "2026020485",
+   "date": "2026-12-07",
+   "tipoff_utc": "2026-12-08T02:00:00Z",
+   "kind": "regular",
+   "neutral": false,
+   "p_home": 0.329,
+   "tip": "WSH",
+   "home": {
+    "team": "VAN",
+    "elo": 1378.4,
+    "reasons": {
+     "3. zápas za 4 dni": -15.8
+    }
+   },
+   "away": {
+    "team": "WSH",
+    "elo": 1521.8,
+    "reasons": {}
+   },
+   "model": "nhl-v1",
+   "locked_at": "2026-12-06T09:15:27+00:00"
+  }
+ }
+}
