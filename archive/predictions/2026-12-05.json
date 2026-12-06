@@ -64,24 +64,24 @@
    "game_id": "0022601204",
    "kind": "regular",
    "tipoff_utc": "2026-12-06 03:00:00+00:00",
-   "locked_at": "2026-12-06T01:31:00+00:00",
+   "locked_at": "2026-12-06T02:01:13+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-06T01:30:49Z",
+   "injuries_timestamp": "2026-12-06T02:01:06Z",
    "neutral": false,
    "p_home": 0.723,
    "margin_home": 6.9,
    "home": {
     "team": "POR",
     "elo": 1599.7,
-    "elo_today": 1586.5,
-    "pulse": 63.6,
+    "elo_today": 1586.2,
+    "pulse": 63.5,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 94.7,
-     "roster": 20.3,
+     "roster": 20.1,
      "players": -35.6,
      "fatigue": 2.0
     },
@@ -99,7 +99,7 @@
    "away": {
     "team": "MEM",
     "elo": 1500.4,
-    "elo_today": 1470.9,
+    "elo_today": 1470.6,
     "pulse": 44.3,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
@@ -107,7 +107,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": -4.6,
-     "roster": -20.2,
+     "roster": -20.5,
      "players": -19.3,
      "fatigue": 10.0
     },
