@@ -911,6 +911,193 @@
     ]
    }
   },
+  "0022601209": {
+   "game_id": "0022601209",
+   "espn_id": "401937100",
+   "date": "2026-12-06",
+   "kind": "regular",
+   "home": "MIN",
+   "away": "LAC",
+   "pts_home": 105,
+   "pts_away": 104,
+   "box": {
+    "LAC": [
+     {
+      "player": "Brandon Ingram",
+      "min": 37,
+      "pts": 35,
+      "reb": 4,
+      "ast": 4,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Darius Garland",
+      "min": 32,
+      "pts": 16,
+      "reb": 2,
+      "ast": 7,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Derrick Jones Jr.",
+      "min": 30,
+      "pts": 9,
+      "reb": 5,
+      "ast": 1,
+      "blk": 0,
+      "stl": 4
+     },
+     {
+      "player": "Brook Lopez",
+      "min": 26,
+      "pts": 1,
+      "reb": 7,
+      "ast": 1,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Max Strus",
+      "min": 24,
+      "pts": 10,
+      "reb": 4,
+      "ast": 5,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Rui Hachimura",
+      "min": 24,
+      "pts": 7,
+      "reb": 2,
+      "ast": 0,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Isaiah Jackson",
+      "min": 22,
+      "pts": 10,
+      "reb": 4,
+      "ast": 1,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Kris Dunn",
+      "min": 21,
+      "pts": 5,
+      "reb": 6,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Keaton Wagler",
+      "min": 17,
+      "pts": 9,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Kobe Sanders",
+      "min": 7,
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "MIN": [
+     {
+      "player": "Jonathan Kuminga",
+      "min": 38,
+      "pts": 21,
+      "reb": 5,
+      "ast": 3,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Terrence Shannon Jr.",
+      "min": 36,
+      "pts": 18,
+      "reb": 2,
+      "ast": 5,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Trey Lyles",
+      "min": 36,
+      "pts": 17,
+      "reb": 10,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Ayo Dosunmu",
+      "min": 34,
+      "pts": 10,
+      "reb": 2,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Rudy Gobert",
+      "min": 32,
+      "pts": 9,
+      "reb": 7,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Bones Hyland",
+      "min": 28,
+      "pts": 17,
+      "reb": 5,
+      "ast": 4,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Joan Beringer",
+      "min": 16,
+      "pts": 8,
+      "reb": 8,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Cody Williams",
+      "min": 10,
+      "pts": 2,
+      "reb": 0,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Zyon Pullin",
+      "min": 9,
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
+  },
   "0022601210": {
    "game_id": "0022601210",
    "espn_id": "401937101",
