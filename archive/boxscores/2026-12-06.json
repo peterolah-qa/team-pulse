@@ -1293,6 +1293,211 @@
      }
     ]
    }
+  },
+  "0022601211": {
+   "game_id": "0022601211",
+   "espn_id": "401937102",
+   "date": "2026-12-06",
+   "kind": "regular",
+   "home": "DEN",
+   "away": "SAC",
+   "pts_home": 115,
+   "pts_away": 102,
+   "box": {
+    "SAC": [
+     {
+      "player": "De'Andre Hunter",
+      "min": 37,
+      "pts": 26,
+      "reb": 10,
+      "ast": 4,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Darius Acuff Jr.",
+      "min": 37,
+      "pts": 22,
+      "reb": 3,
+      "ast": 5,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Keegan Murray",
+      "min": 36,
+      "pts": 17,
+      "reb": 6,
+      "ast": 2,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Precious Achiuwa",
+      "min": 30,
+      "pts": 9,
+      "reb": 5,
+      "ast": 2,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Domantas Sabonis",
+      "min": 30,
+      "pts": 8,
+      "reb": 13,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Leaky Black",
+      "min": 16,
+      "pts": 4,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Gabe Vincent",
+      "min": 15,
+      "pts": 9,
+      "reb": 0,
+      "ast": 5,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Maxime Raynaud",
+      "min": 15,
+      "pts": 4,
+      "reb": 2,
+      "ast": 5,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Daeqwon Plowden",
+      "min": 13,
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Emanuel Sharp",
+      "min": 9,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Dylan Cardwell",
+      "min": 3,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "DEN": [
+     {
+      "player": "Nikola Jokic",
+      "min": 35,
+      "pts": 30,
+      "reb": 13,
+      "ast": 10,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Christian Braun",
+      "min": 34,
+      "pts": 7,
+      "reb": 2,
+      "ast": 2,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Jamal Murray",
+      "min": 31,
+      "pts": 15,
+      "reb": 3,
+      "ast": 6,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Aaron Gordon",
+      "min": 31,
+      "pts": 9,
+      "reb": 7,
+      "ast": 4,
+      "blk": 3,
+      "stl": 0
+     },
+     {
+      "player": "DeMar DeRozan",
+      "min": 30,
+      "pts": 19,
+      "reb": 5,
+      "ast": 2,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Cameron Johnson",
+      "min": 18,
+      "pts": 3,
+      "reb": 3,
+      "ast": 2,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Ryan Nembhard",
+      "min": 17,
+      "pts": 11,
+      "reb": 1,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Trevon Brazile",
+      "min": 17,
+      "pts": 5,
+      "reb": 2,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Julian Strawther",
+      "min": 14,
+      "pts": 7,
+      "reb": 6,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Marvin Bagley III",
+      "min": 13,
+      "pts": 9,
+      "reb": 4,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     }
+    ]
+   }
   }
  }
 }
