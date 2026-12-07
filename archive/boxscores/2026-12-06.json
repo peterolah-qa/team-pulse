@@ -241,6 +241,238 @@
      }
     ]
    }
+  },
+  "0022601206": {
+   "game_id": "0022601206",
+   "espn_id": "401937097",
+   "date": "2026-12-06",
+   "kind": "regular",
+   "home": "UTA",
+   "away": "MIL",
+   "pts_home": 136,
+   "pts_away": 109,
+   "box": {
+    "MIL": [
+     {
+      "player": "Kel'el Ware",
+      "min": 32,
+      "pts": 8,
+      "reb": 9,
+      "ast": 1,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Tyler Herro",
+      "min": 30,
+      "pts": 20,
+      "reb": 4,
+      "ast": 3,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Ryan Rollins",
+      "min": 29,
+      "pts": 12,
+      "reb": 5,
+      "ast": 5,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Ousmane Dieng",
+      "min": 26,
+      "pts": 9,
+      "reb": 6,
+      "ast": 6,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Jaime Jaquez Jr.",
+      "min": 25,
+      "pts": 19,
+      "reb": 8,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Brayden Burries",
+      "min": 22,
+      "pts": 7,
+      "reb": 4,
+      "ast": 5,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "AJ Green",
+      "min": 17,
+      "pts": 13,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Kyle Kuzma",
+      "min": 16,
+      "pts": 4,
+      "reb": 0,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Nate Ament",
+      "min": 16,
+      "pts": 2,
+      "reb": 0,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Pete Nance",
+      "min": 13,
+      "pts": 5,
+      "reb": 2,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Jericho Sims",
+      "min": 7,
+      "pts": 1,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Kasparas Jakucionis",
+      "min": 4,
+      "pts": 9,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Caris LeVert",
+      "min": 4,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "UTA": [
+     {
+      "player": "Keyonte George",
+      "min": 36,
+      "pts": 22,
+      "reb": 5,
+      "ast": 7,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Brice Sensabaugh",
+      "min": 34,
+      "pts": 19,
+      "reb": 4,
+      "ast": 0,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Ace Bailey",
+      "min": 32,
+      "pts": 23,
+      "reb": 5,
+      "ast": 2,
+      "blk": 2,
+      "stl": 1
+     },
+     {
+      "player": "Darryn Peterson",
+      "min": 30,
+      "pts": 21,
+      "reb": 1,
+      "ast": 6,
+      "blk": 1,
+      "stl": 3
+     },
+     {
+      "player": "Jaxson Hayes",
+      "min": 26,
+      "pts": 18,
+      "reb": 9,
+      "ast": 2,
+      "blk": 2,
+      "stl": 1
+     },
+     {
+      "player": "Jusuf Nurkic",
+      "min": 19,
+      "pts": 6,
+      "reb": 8,
+      "ast": 7,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Isaiah Collier",
+      "min": 18,
+      "pts": 11,
+      "reb": 4,
+      "ast": 5,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Kyle Filipowski",
+      "min": 16,
+      "pts": 10,
+      "reb": 7,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Cam Thomas",
+      "min": 14,
+      "pts": 4,
+      "reb": 2,
+      "ast": 3,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Josh Okogie",
+      "min": 13,
+      "pts": 2,
+      "reb": 0,
+      "ast": 3,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Mo Bamba",
+      "min": 3,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
   }
  }
 }

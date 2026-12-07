@@ -5,9 +5,9 @@
    "game_id": "0022601212",
    "kind": "regular",
    "tipoff_utc": "2026-12-08 00:00:00+00:00",
-   "locked_at": "2026-12-07T00:01:12+00:00",
+   "locked_at": "2026-12-07T00:30:57+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-07T00:01:05Z",
+   "injuries_timestamp": "2026-12-07T00:30:50Z",
    "neutral": false,
    "p_home": 0.433,
    "margin_home": -1.9,
@@ -51,6 +51,69 @@
      [
       "Sila súpisky",
       32
+     ]
+    ]
+   }
+  },
+  "0022601213": {
+   "game_id": "0022601213",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-08 00:30:00+00:00",
+   "locked_at": "2026-12-07T00:30:57+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-07T00:30:50Z",
+   "neutral": false,
+   "p_home": 0.677,
+   "margin_home": 5.3,
+   "home": {
+    "team": "TOR",
+    "elo": 1497.2,
+    "elo_today": 1488.8,
+    "pulse": 47.3,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -7.8,
+     "roster": 50.7,
+     "players": -53.5,
+     "fatigue": -5.5
+    },
+    "reasons": [
+     [
+      "Bez Kawhi Leonard, RJ Barrett",
+      -54
+     ],
+     [
+      "Sila súpisky",
+      51
+     ],
+     [
+      "Posun na východ o 1 h",
+      -15
+     ]
+    ]
+   },
+   "away": {
+    "team": "CHA",
+    "elo": 1447.0,
+    "elo_today": 1417.5,
+    "pulse": 35.4,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -58.0,
+     "roster": -32.3,
+     "players": -4.8,
+     "fatigue": 7.6
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      -32
      ]
     ]
    }
