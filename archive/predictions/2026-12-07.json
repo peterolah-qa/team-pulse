@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-07",
+ "games": {
+  "0022601212": {
+   "game_id": "0022601212",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-08 00:00:00+00:00",
+   "locked_at": "2026-12-07T00:01:12+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-07T00:01:05Z",
+   "neutral": false,
+   "p_home": 0.433,
+   "margin_home": -1.9,
+   "home": {
+    "team": "IND",
+    "elo": 1408.5,
+    "elo_today": 1421.1,
+    "pulse": 36.0,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -96.5,
+     "roster": 6.4,
+     "players": 0.0,
+     "fatigue": 6.2
+    },
+    "reasons": []
+   },
+   "away": {
+    "team": "MIA",
+    "elo": 1579.5,
+    "elo_today": 1553.7,
+    "pulse": 58.1,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "nízka",
+    "layers": {
+     "strength": 74.5,
+     "roster": 32.4,
+     "players": -60.3,
+     "fatigue": 2.1
+    },
+    "reasons": [
+     [
+      "Bez Giannis Antetokounmpo (?)",
+      -60
+     ],
+     [
+      "Sila súpisky",
+      32
+     ]
+    ]
+   }
+  }
+ }
+}
