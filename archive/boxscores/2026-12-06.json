@@ -473,6 +473,247 @@
      }
     ]
    }
+  },
+  "0022601207": {
+   "game_id": "0022601207",
+   "espn_id": "401937098",
+   "date": "2026-12-06",
+   "kind": "regular",
+   "home": "CLE",
+   "away": "ORL",
+   "pts_home": 105,
+   "pts_away": 118,
+   "box": {
+    "ORL": [
+     {
+      "player": "Franz Wagner",
+      "min": 37,
+      "pts": 37,
+      "reb": 7,
+      "ast": 7,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Desmond Bane",
+      "min": 35,
+      "pts": 20,
+      "reb": 3,
+      "ast": 3,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Tristan da Silva",
+      "min": 30,
+      "pts": 14,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Anthony Black",
+      "min": 30,
+      "pts": 8,
+      "reb": 8,
+      "ast": 3,
+      "blk": 1,
+      "stl": 3
+     },
+     {
+      "player": "Goga Bitadze",
+      "min": 29,
+      "pts": 8,
+      "reb": 9,
+      "ast": 1,
+      "blk": 3,
+      "stl": 0
+     },
+     {
+      "player": "Wendell Carter Jr.",
+      "min": 27,
+      "pts": 13,
+      "reb": 7,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Jalen Suggs",
+      "min": 27,
+      "pts": 13,
+      "reb": 5,
+      "ast": 1,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Kevin Porter Jr.",
+      "min": 14,
+      "pts": 5,
+      "reb": 4,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Nikola Vucevic",
+      "min": 8,
+      "pts": 0,
+      "reb": 2,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Jamal Cain",
+      "min": 1,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jevon Carter",
+      "min": 1,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jase Richardson",
+      "min": 1,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     }
+    ],
+    "CLE": [
+     {
+      "player": "Donovan Mitchell",
+      "min": 37,
+      "pts": 31,
+      "reb": 5,
+      "ast": 8,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "James Harden",
+      "min": 35,
+      "pts": 12,
+      "reb": 5,
+      "ast": 5,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jarrett Allen",
+      "min": 32,
+      "pts": 14,
+      "reb": 9,
+      "ast": 4,
+      "blk": 3,
+      "stl": 1
+     },
+     {
+      "player": "Peyton Watson",
+      "min": 31,
+      "pts": 18,
+      "reb": 4,
+      "ast": 0,
+      "blk": 0,
+      "stl": 4
+     },
+     {
+      "player": "Sam Merrill",
+      "min": 26,
+      "pts": 5,
+      "reb": 0,
+      "ast": 5,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Jaylon Tyson",
+      "min": 24,
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Tyrese Proctor",
+      "min": 20,
+      "pts": 8,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Thomas Bryant",
+      "min": 16,
+      "pts": 6,
+      "reb": 3,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Mario Hezonja",
+      "min": 11,
+      "pts": 7,
+      "reb": 2,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Zack Austin",
+      "min": 4,
+      "pts": 0,
+      "reb": 0,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Khalifa Diop",
+      "min": 1,
+      "pts": 1,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Ernest Udeh Jr.",
+      "min": 1,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Craig Porter Jr.",
+      "min": 1,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
   }
  }
 }
