@@ -5,16 +5,16 @@
    "game_id": "0022601229",
    "kind": "regular",
    "tipoff_utc": "2026-12-09 00:00:00+00:00",
-   "locked_at": "2026-12-08T17:31:03+00:00",
+   "locked_at": "2026-12-08T18:01:12+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-08T17:30:56Z",
+   "injuries_timestamp": "2026-12-08T18:01:10Z",
    "neutral": false,
    "p_home": 0.483,
    "margin_home": -0.5,
    "home": {
     "team": "ATL",
     "elo": 1583.6,
-    "elo_today": 1588.2,
+    "elo_today": 1588.3,
     "pulse": 63.9,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
@@ -31,7 +31,7 @@
    "away": {
     "team": "BOS",
     "elo": 1656.0,
-    "elo_today": 1680.2,
+    "elo_today": 1680.3,
     "pulse": 79.2,
     "tier": "Silný",
     "normal_tier": "Silný",
@@ -46,7 +46,7 @@
     "reasons": [
      [
       "Sila súpisky",
-      16
+      17
      ]
     ]
    }
@@ -55,17 +55,17 @@
    "game_id": "0022601230",
    "kind": "regular",
    "tipoff_utc": "2026-12-09 02:30:00+00:00",
-   "locked_at": "2026-12-08T17:31:03+00:00",
+   "locked_at": "2026-12-08T18:01:12+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-08T17:30:56Z",
+   "injuries_timestamp": "2026-12-08T18:01:10Z",
    "neutral": false,
-   "p_home": 0.252,
-   "margin_home": -7.9,
+   "p_home": 0.248,
+   "margin_home": -8.0,
    "home": {
     "team": "MEM",
     "elo": 1522.0,
-    "elo_today": 1459.0,
-    "pulse": 42.3,
+    "elo_today": 1455.2,
+    "pulse": 41.7,
     "tier": "Oslabený",
     "normal_tier": "Stabilný",
     "dropped": true,
@@ -73,7 +73,7 @@
     "layers": {
      "strength": 17.0,
      "roster": -20.3,
-     "players": -21.6,
+     "players": -25.5,
      "fatigue": -21.1
     },
     "reasons": [
@@ -82,8 +82,8 @@
       -29
      ],
      [
-      "Bez Cameron Boozer, Ty Jerome (?)",
-      -22
+      "Bez Cameron Boozer, Ty Jerome",
+      -25
      ],
      [
       "Sila súpisky",
@@ -94,7 +94,7 @@
    "away": {
     "team": "SAS",
     "elo": 1711.0,
-    "elo_today": 1758.1,
+    "elo_today": 1758.2,
     "pulse": 92.2,
     "tier": "Silný",
     "normal_tier": "Silný",
