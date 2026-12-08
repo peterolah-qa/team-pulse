@@ -678,6 +678,229 @@
      }
     ]
    }
+  },
+  "0022601215": {
+   "game_id": "0022601215",
+   "espn_id": "401937106",
+   "date": "2026-12-07",
+   "kind": "regular",
+   "home": "NOP",
+   "away": "GSW",
+   "pts_home": 119,
+   "pts_away": 120,
+   "box": {
+    "GSW": [
+     {
+      "player": "Brandin Podziemski",
+      "min": 37,
+      "pts": 12,
+      "reb": 9,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Stephen Curry",
+      "min": 31,
+      "pts": 47,
+      "reb": 2,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Yaxel Lendeborg",
+      "min": 26,
+      "pts": 8,
+      "reb": 9,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Draymond Green",
+      "min": 26,
+      "pts": 5,
+      "reb": 10,
+      "ast": 9,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Georges Niang",
+      "min": 25,
+      "pts": 2,
+      "reb": 4,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Gui Santos",
+      "min": 22,
+      "pts": 13,
+      "reb": 8,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "De'Anthony Melton",
+      "min": 22,
+      "pts": 6,
+      "reb": 5,
+      "ast": 3,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Charles Bassey",
+      "min": 18,
+      "pts": 14,
+      "reb": 11,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Brandon Williams",
+      "min": 15,
+      "pts": 13,
+      "reb": 1,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Will Richard",
+      "min": 9,
+      "pts": 0,
+      "reb": 0,
+      "ast": 3,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Al Horford",
+      "min": 7,
+      "pts": 0,
+      "reb": 3,
+      "ast": 0,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Graham Ike",
+      "min": 2,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "NOP": [
+     {
+      "player": "Zion Williamson",
+      "min": 32,
+      "pts": 29,
+      "reb": 9,
+      "ast": 3,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Trey Murphy III",
+      "min": 30,
+      "pts": 12,
+      "reb": 2,
+      "ast": 2,
+      "blk": 1,
+      "stl": 4
+     },
+     {
+      "player": "Jalen Green",
+      "min": 28,
+      "pts": 19,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Saddiq Bey",
+      "min": 27,
+      "pts": 7,
+      "reb": 3,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jeremiah Fears",
+      "min": 25,
+      "pts": 14,
+      "reb": 4,
+      "ast": 3,
+      "blk": 3,
+      "stl": 0
+     },
+     {
+      "player": "Jordan Poole",
+      "min": 21,
+      "pts": 13,
+      "reb": 1,
+      "ast": 3,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Trendon Watford",
+      "min": 18,
+      "pts": 3,
+      "reb": 5,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Bryce McGowens",
+      "min": 15,
+      "pts": 10,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Derik Queen",
+      "min": 15,
+      "pts": 7,
+      "reb": 4,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Herbert Jones",
+      "min": 15,
+      "pts": 3,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Yves Missi",
+      "min": 13,
+      "pts": 2,
+      "reb": 5,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
   }
  }
 }
