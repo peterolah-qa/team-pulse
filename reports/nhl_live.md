@@ -2,7 +2,7 @@
 
 Tipy zamknuté pred začiatkom zápasu (`team_pulse.nhl.predict`), vyhodnotené po zápase. Model Elo + únava, v teste 2023/24 – 2025/26 mal presnosť 57,6 %.
 
-**Spolu: 226 z 392 (57,7 %), log loss 0,6659**
+**Spolu: 229 z 396 (57,8 %), log loss 0,6657**
 
 ## Po dňoch
 
@@ -61,16 +61,15 @@ Tipy zamknuté pred začiatkom zápasu (`team_pulse.nhl.predict`), vyhodnotené 
 | 4. 12.      |        4 |            3 | 75,0 %     |
 | 5. 12.      |       12 |           11 | 91,7 %     |
 | 6. 12.      |        6 |            4 | 66,7 %     |
+| 7. 12.      |        4 |            3 | 75,0 %     |
 
-## Posledný deň (6. 12.)
+## Posledný deň (7. 12.)
 
 Výsledok je hostia : domáci, pp = po predĺžení, sn = po nájazdoch.
 
 | zápas     | tip   | šanca   | výsledok   |    |
 |:----------|:------|:--------|:-----------|:---|
-| SJS @ PIT | PIT   | 57 %    | 2:3 pp     | ✅  |
-| NSH @ STL | STL   | 62 %    | 4:5 pp     | ✅  |
-| OTT @ MTL | MTL   | 53 %    | 2:1        | ❌  |
-| EDM @ CHI | EDM   | 65 %    | 4:2        | ✅  |
-| WPG @ ANA | ANA   | 57 %    | 3:4        | ✅  |
-| BUF @ SEA | BUF   | 57 %    | 3:5        | ❌  |
+| COL @ NYI | COL   | 61 %    | 2:1 sn     | ✅  |
+| CBJ @ TBL | TBL   | 64 %    | 3:2 sn     | ❌  |
+| NJD @ NYR | NJD   | 52 %    | 9:2        | ✅  |
+| WSH @ VAN | WSH   | 67 %    | 4:2        | ✅  |

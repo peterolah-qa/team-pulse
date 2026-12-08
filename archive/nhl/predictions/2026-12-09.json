@@ -1,0 +1,69 @@
+{
+ "games": {
+  "2026020496": {
+   "game_id": "2026020496",
+   "date": "2026-12-09",
+   "tipoff_utc": "2026-12-10T00:00:00Z",
+   "kind": "regular",
+   "neutral": false,
+   "p_home": 0.65,
+   "tip": "NJD",
+   "home": {
+    "team": "NJD",
+    "elo": 1548.6,
+    "reasons": {}
+   },
+   "away": {
+    "team": "DET",
+    "elo": 1468.6,
+    "reasons": {}
+   },
+   "model": "nhl-v1",
+   "locked_at": "2026-12-08T09:15:24+00:00"
+  },
+  "2026020497": {
+   "game_id": "2026020497",
+   "date": "2026-12-09",
+   "tipoff_utc": "2026-12-10T00:30:00Z",
+   "kind": "regular",
+   "neutral": false,
+   "p_home": 0.649,
+   "tip": "DAL",
+   "home": {
+    "team": "DAL",
+    "elo": 1549.5,
+    "reasons": {}
+   },
+   "away": {
+    "team": "TOR",
+    "elo": 1461.8,
+    "reasons": {}
+   },
+   "model": "nhl-v1",
+   "locked_at": "2026-12-08T09:15:24+00:00"
+  },
+  "2026020498": {
+   "game_id": "2026020498",
+   "date": "2026-12-09",
+   "tipoff_utc": "2026-12-10T02:30:00Z",
+   "kind": "regular",
+   "neutral": false,
+   "p_home": 0.662,
+   "tip": "LAK",
+   "home": {
+    "team": "LAK",
+    "elo": 1482.4,
+    "reasons": {}
+   },
+   "away": {
+    "team": "SJS",
+    "elo": 1425.7,
+    "reasons": {
+     "back-to-back": -38.5
+    }
+   },
+   "model": "nhl-v1",
+   "locked_at": "2026-12-08T09:15:24+00:00"
+  }
+ }
+}
