@@ -5,16 +5,16 @@
    "game_id": "0022601229",
    "kind": "regular",
    "tipoff_utc": "2026-12-09 00:00:00+00:00",
-   "locked_at": "2026-12-08T08:30:55+00:00",
+   "locked_at": "2026-12-08T09:00:41+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-08T08:30:53Z",
+   "injuries_timestamp": "2026-12-08T09:00:31Z",
    "neutral": false,
    "p_home": 0.483,
    "margin_home": -0.5,
    "home": {
     "team": "ATL",
     "elo": 1583.6,
-    "elo_today": 1588.3,
+    "elo_today": 1588.2,
     "pulse": 63.9,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
@@ -22,7 +22,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 78.6,
-     "roster": 0.7,
+     "roster": 0.6,
      "players": 0.0,
      "fatigue": 4.0
     },
@@ -31,7 +31,7 @@
    "away": {
     "team": "BOS",
     "elo": 1656.0,
-    "elo_today": 1680.3,
+    "elo_today": 1680.2,
     "pulse": 79.2,
     "tier": "Silný",
     "normal_tier": "Silný",
@@ -46,7 +46,7 @@
     "reasons": [
      [
       "Sila súpisky",
-      17
+      16
      ]
     ]
    }
@@ -55,16 +55,16 @@
    "game_id": "0022601230",
    "kind": "regular",
    "tipoff_utc": "2026-12-09 02:30:00+00:00",
-   "locked_at": "2026-12-08T08:30:55+00:00",
+   "locked_at": "2026-12-08T09:00:41+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-08T08:30:53Z",
+   "injuries_timestamp": "2026-12-08T09:00:31Z",
    "neutral": false,
    "p_home": 0.252,
    "margin_home": -7.9,
    "home": {
     "team": "MEM",
     "elo": 1522.0,
-    "elo_today": 1459.1,
+    "elo_today": 1459.0,
     "pulse": 42.3,
     "tier": "Oslabený",
     "normal_tier": "Stabilný",
@@ -72,7 +72,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 17.0,
-     "roster": -20.2,
+     "roster": -20.3,
      "players": -21.6,
      "fatigue": -21.1
     },
@@ -94,7 +94,7 @@
    "away": {
     "team": "SAS",
     "elo": 1711.0,
-    "elo_today": 1758.2,
+    "elo_today": 1758.1,
     "pulse": 92.2,
     "tier": "Silný",
     "normal_tier": "Silný",
@@ -102,7 +102,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 206.0,
-     "roster": 42.9,
+     "roster": 42.8,
      "players": -3.5,
      "fatigue": 7.9
     },
