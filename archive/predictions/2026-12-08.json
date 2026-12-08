@@ -5,24 +5,24 @@
    "game_id": "0022601229",
    "kind": "regular",
    "tipoff_utc": "2026-12-09 00:00:00+00:00",
-   "locked_at": "2026-12-08T20:30:57+00:00",
+   "locked_at": "2026-12-08T21:01:03+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-08T20:30:52Z",
+   "injuries_timestamp": "2026-12-08T21:00:55Z",
    "neutral": false,
    "p_home": 0.483,
    "margin_home": -0.5,
    "home": {
     "team": "ATL",
     "elo": 1583.6,
-    "elo_today": 1588.3,
-    "pulse": 63.9,
+    "elo_today": 1591.2,
+    "pulse": 64.4,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 78.6,
-     "roster": 0.6,
+     "roster": 3.5,
      "players": 0.0,
      "fatigue": 4.0
     },
@@ -31,22 +31,22 @@
    "away": {
     "team": "BOS",
     "elo": 1656.0,
-    "elo_today": 1680.3,
-    "pulse": 79.2,
+    "elo_today": 1683.2,
+    "pulse": 79.7,
     "tier": "Silný",
     "normal_tier": "Silný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 151.0,
-     "roster": 16.5,
+     "roster": 19.4,
      "players": 0.0,
      "fatigue": 7.7
     },
     "reasons": [
      [
       "Sila súpisky",
-      17
+      19
      ]
     ]
    }
@@ -55,24 +55,24 @@
    "game_id": "0022601230",
    "kind": "regular",
    "tipoff_utc": "2026-12-09 02:30:00+00:00",
-   "locked_at": "2026-12-08T20:30:57+00:00",
+   "locked_at": "2026-12-08T21:01:03+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-08T20:30:52Z",
+   "injuries_timestamp": "2026-12-08T21:00:55Z",
    "neutral": false,
    "p_home": 0.248,
    "margin_home": -8.0,
    "home": {
     "team": "MEM",
     "elo": 1522.0,
-    "elo_today": 1455.2,
-    "pulse": 41.7,
+    "elo_today": 1458.1,
+    "pulse": 42.2,
     "tier": "Oslabený",
     "normal_tier": "Stabilný",
     "dropped": true,
     "confidence": "vysoká",
     "layers": {
      "strength": 17.0,
-     "roster": -20.3,
+     "roster": -17.4,
      "players": -25.5,
      "fatigue": -21.1
     },
@@ -87,29 +87,29 @@
      ],
      [
       "Sila súpisky",
-      -20
+      -17
      ]
     ]
    },
    "away": {
     "team": "SAS",
     "elo": 1711.0,
-    "elo_today": 1758.2,
-    "pulse": 92.2,
+    "elo_today": 1761.1,
+    "pulse": 92.7,
     "tier": "Silný",
     "normal_tier": "Silný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 206.0,
-     "roster": 42.8,
+     "roster": 45.7,
      "players": -3.5,
      "fatigue": 7.9
     },
     "reasons": [
      [
       "Sila súpisky",
-      43
+      46
      ]
     ]
    }
