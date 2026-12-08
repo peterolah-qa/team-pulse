@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-07",
+ "games": {
+  "0022601212": {
+   "game_id": "0022601212",
+   "espn_id": "401937103",
+   "date": "2026-12-07",
+   "kind": "regular",
+   "home": "IND",
+   "away": "MIA",
+   "pts_home": 138,
+   "pts_away": 110,
+   "box": {
+    "MIA": [
+     {
+      "player": "Bam Adebayo",
+      "min": 34,
+      "pts": 20,
+      "reb": 1,
+      "ast": 1,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Davion Mitchell",
+      "min": 34,
+      "pts": 11,
+      "reb": 2,
+      "ast": 8,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Pelle Larsson",
+      "min": 29,
+      "pts": 14,
+      "reb": 6,
+      "ast": 2,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Nikola Jovic",
+      "min": 27,
+      "pts": 12,
+      "reb": 5,
+      "ast": 9,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Andrew Wiggins",
+      "min": 21,
+      "pts": 10,
+      "reb": 5,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Ryan Conwell",
+      "min": 20,
+      "pts": 8,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Klay Thompson",
+      "min": 19,
+      "pts": 6,
+      "reb": 1,
+      "ast": 4,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Bobby Portis",
+      "min": 17,
+      "pts": 11,
+      "reb": 6,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Simone Fontecchio",
+      "min": 17,
+      "pts": 10,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Myron Gardner",
+      "min": 15,
+      "pts": 6,
+      "reb": 4,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Nick Richards",
+      "min": 4,
+      "pts": 2,
+      "reb": 2,
+      "ast": 0,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Dru Smith",
+      "min": 3,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "IND": [
+     {
+      "player": "Kelly Oubre Jr.",
+      "min": 32,
+      "pts": 16,
+      "reb": 5,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Aaron Nesmith",
+      "min": 30,
+      "pts": 17,
+      "reb": 2,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Andrew Nembhard",
+      "min": 27,
+      "pts": 5,
+      "reb": 2,
+      "ast": 6,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Pascal Siakam",
+      "min": 25,
+      "pts": 22,
+      "reb": 1,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Ivica Zubac",
+      "min": 24,
+      "pts": 16,
+      "reb": 12,
+      "ast": 4,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Obi Toppin",
+      "min": 24,
+      "pts": 13,
+      "reb": 6,
+      "ast": 1,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Tyrese Haliburton",
+      "min": 21,
+      "pts": 33,
+      "reb": 3,
+      "ast": 4,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Larry Nance Jr.",
+      "min": 19,
+      "pts": 7,
+      "reb": 4,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "T.J. McConnell",
+      "min": 17,
+      "pts": 5,
+      "reb": 1,
+      "ast": 6,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Jarace Walker",
+      "min": 8,
+      "pts": 1,
+      "reb": 3,
+      "ast": 0,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Jalen Slawson",
+      "min": 4,
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Braden Smith",
+      "min": 4,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jay Huff",
+      "min": 3,
+      "pts": 0,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
+  }
+ }
+}
