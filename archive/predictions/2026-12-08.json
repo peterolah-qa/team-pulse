@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-08",
+ "games": {
+  "0022601229": {
+   "game_id": "0022601229",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-09 00:00:00+00:00",
+   "locked_at": "2026-12-08T00:01:05+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-08T00:01:02Z",
+   "neutral": false,
+   "p_home": 0.483,
+   "margin_home": -0.5,
+   "home": {
+    "team": "ATL",
+    "elo": 1583.6,
+    "elo_today": 1588.3,
+    "pulse": 63.9,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 78.6,
+     "roster": 0.7,
+     "players": 0.0,
+     "fatigue": 4.0
+    },
+    "reasons": []
+   },
+   "away": {
+    "team": "BOS",
+    "elo": 1656.0,
+    "elo_today": 1680.3,
+    "pulse": 79.2,
+    "tier": "Silný",
+    "normal_tier": "Silný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 151.0,
+     "roster": 16.5,
+     "players": 0.0,
+     "fatigue": 7.7
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      17
+     ]
+    ]
+   }
+  }
+ }
+}

@@ -59,24 +59,24 @@
    "game_id": "0022601213",
    "kind": "regular",
    "tipoff_utc": "2026-12-08 00:30:00+00:00",
-   "locked_at": "2026-12-07T23:30:55+00:00",
+   "locked_at": "2026-12-08T00:01:05+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-07T23:30:52Z",
+   "injuries_timestamp": "2026-12-08T00:01:02Z",
    "neutral": false,
    "p_home": 0.677,
    "margin_home": 5.3,
    "home": {
     "team": "TOR",
     "elo": 1497.2,
-    "elo_today": 1490.8,
-    "pulse": 47.6,
+    "elo_today": 1490.2,
+    "pulse": 47.5,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -7.8,
-     "roster": 52.7,
+     "roster": 52.1,
      "players": -53.5,
      "fatigue": -5.5
     },
@@ -87,7 +87,7 @@
      ],
      [
       "Sila súpisky",
-      53
+      52
      ],
      [
       "Posun na východ o 1 h",
@@ -98,22 +98,22 @@
    "away": {
     "team": "CHA",
     "elo": 1447.0,
-    "elo_today": 1419.5,
-    "pulse": 35.8,
+    "elo_today": 1418.9,
+    "pulse": 35.7,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -58.0,
-     "roster": -30.3,
+     "roster": -30.9,
      "players": -4.8,
      "fatigue": 7.6
     },
     "reasons": [
      [
       "Sila súpisky",
-      -30
+      -31
      ]
     ]
    }
@@ -122,46 +122,50 @@
    "game_id": "0022601214",
    "kind": "regular",
    "tipoff_utc": "2026-12-08 01:00:00+00:00",
-   "locked_at": "2026-12-07T23:30:55+00:00",
+   "locked_at": "2026-12-08T00:01:05+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-07T23:30:52Z",
+   "injuries_timestamp": "2026-12-08T00:01:02Z",
    "neutral": false,
-   "p_home": 0.671,
-   "margin_home": 5.2,
+   "p_home": 0.661,
+   "margin_home": 4.8,
    "home": {
     "team": "CHI",
     "elo": 1422.9,
-    "elo_today": 1388.5,
-    "pulse": 30.6,
-    "tier": "Oslabený",
+    "elo_today": 1378.4,
+    "pulse": 28.9,
+    "tier": "Kritický",
     "normal_tier": "Oslabený",
     "dropped": false,
-    "confidence": "nízka",
+    "confidence": "vysoká",
     "layers": {
      "strength": -82.1,
-     "roster": -28.9,
-     "players": -9.5,
+     "roster": -29.5,
+     "players": -19.0,
      "fatigue": 4.0
     },
     "reasons": [
      [
       "Sila súpisky",
       -29
+     ],
+     [
+      "Bez Josh Giddey",
+      -19
      ]
     ]
    },
    "away": {
     "team": "BKN",
     "elo": 1337.1,
-    "elo_today": 1322.4,
-    "pulse": 19.6,
+    "elo_today": 1321.9,
+    "pulse": 19.5,
     "tier": "Kritický",
     "normal_tier": "Kritický",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -167.9,
-     "roster": -21.8,
+     "roster": -22.4,
      "players": 0.0,
      "fatigue": 7.2
     },
@@ -177,57 +181,57 @@
    "game_id": "0022601215",
    "kind": "regular",
    "tipoff_utc": "2026-12-08 01:00:00+00:00",
-   "locked_at": "2026-12-07T23:30:55+00:00",
+   "locked_at": "2026-12-08T00:01:05+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-07T23:30:52Z",
+   "injuries_timestamp": "2026-12-08T00:01:02Z",
    "neutral": false,
-   "p_home": 0.492,
-   "margin_home": -0.2,
+   "p_home": 0.465,
+   "margin_home": -1.0,
    "home": {
     "team": "NOP",
     "elo": 1365.8,
-    "elo_today": 1358.7,
-    "pulse": 25.6,
+    "elo_today": 1358.1,
+    "pulse": 25.5,
     "tier": "Kritický",
     "normal_tier": "Kritický",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -139.2,
-     "roster": -12.1,
+     "roster": -12.7,
      "players": 0.0,
      "fatigue": 5.0
     },
     "reasons": [
      [
       "Sila súpisky",
-      -12
+      -13
      ]
     ]
    },
    "away": {
     "team": "GSW",
     "elo": 1461.2,
-    "elo_today": 1443.4,
-    "pulse": 39.7,
+    "elo_today": 1464.5,
+    "pulse": 43.3,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -43.8,
-     "roster": 16.1,
-     "players": -42.7,
+     "roster": 15.5,
+     "players": -21.0,
      "fatigue": 8.9
     },
     "reasons": [
      [
-      "Bez Jimmy Butler III, Stephen Curry",
-      -43
+      "Bez Jimmy Butler III",
+      -21
      ],
      [
       "Sila súpisky",
-      16
+      15
      ]
     ]
    }
