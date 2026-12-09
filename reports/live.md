@@ -1,15 +1,15 @@
 # Ostrá prevádzka: vyhodnotenie predpovedí
 
-Základná časť: 2026-10-20 – 2026-12-08 · uložené predpovede 342 · s výsledkom 340 · čaká na výsledok 2
+Základná časť: 2026-10-20 – 2026-12-08 · uložené predpovede 342 · s výsledkom 342 · čaká na výsledok 0
 
 Odohrané zápasy bez uloženej predpovede: **0**
 
 | | Ostrá prevádzka | Backtest v1 |
 |:--|--:|--:|
-| Zápasy | 340 | sezóny 2023/24 – 2025/26 |
-| Presnosť | 65,6 % (± 5,0 p. b.) | 67,3 % |
-| Log loss | 0,6295 | 0,5996 |
-| Brier | 0,2200 | 0,2068 |
+| Zápasy | 342 | sezóny 2023/24 – 2025/26 |
+| Presnosť | 65,8 % (± 5,0 p. b.) | 67,3 % |
+| Log loss | 0,6285 | 0,5996 |
+| Brier | 0,2196 | 0,2068 |
 
 Log loss a Brier: nižšie = lepšie. ± je 95 % interval presnosti; pri ~100 zápasoch je asi ±9 p. b., férové porovnanie s backtestom až okolo 500 zápasov.
 
@@ -19,9 +19,9 @@ Keď model dá favoritovi X %, vyhrá favorit naozaj približne X %?
 
 | Pásmo | Zápasy | Predpoveď | Skutočnosť |
 |:--|--:|--:|--:|
-| 50 – 60 % | 77 | 55,4 % | 59,7 % |
+| 50 – 60 % | 78 | 55,3 % | 60,3 % |
 | 60 – 70 % | 102 | 64,9 % | 54,9 % |
-| 70 – 80 % | 91 | 74,5 % | 70,3 % |
+| 70 – 80 % | 92 | 74,5 % | 70,7 % |
 | 80 – 90 % | 60 | 84,4 % | 80,0 % |
 | 90 – 100 % | 10 | 91,9 % | 90,0 % |
 
@@ -29,7 +29,7 @@ Keď model dá favoritovi X %, vyhrá favorit naozaj približne X %?
 
 | Istota | Zápasy | Presnosť |
 |:--|--:|--:|
-| vysoká | 321 | 64,8 % |
+| vysoká | 323 | 65,0 % |
 | stredná | 3 | 100,0 % |
 | nízka | 16 | 75,0 % |
 
@@ -37,6 +37,8 @@ Keď model dá favoritovi X %, vyhrá favorit naozaj približne X %?
 
 | Dátum | Zápas | Šanca domácich | Skóre | Tip |
 |:--|:--|--:|:--|:--|
+| 2026-12-08 | SAS @ MEM | 24,8 % | 109 : 91 | ✓ |
+| 2026-12-08 | BOS @ ATL | 48,3 % | 111 : 97 | ✓ |
 | 2026-12-07 | GSW @ NOP | 46,5 % | 120 : 119 | ✓ |
 | 2026-12-07 | BKN @ CHI | 66,1 % | 118 : 91 | ✗ |
 | 2026-12-07 | CHA @ TOR | 67,7 % | 111 : 117 | ✓ |
@@ -55,8 +57,6 @@ Keď model dá favoritovi X %, vyhrá favorit naozaj približne X %?
 | 2026-12-03 | UTA @ POR | 83,5 % | 109 : 118 | ✓ |
 | 2026-12-03 | CLE @ CHI | 47,8 % | 116 : 104 | ✓ |
 | 2026-12-03 | WAS @ MIA | 85,1 % | 121 : 125 | ✓ |
-| 2026-12-02 | MIN @ LAC | 34,6 % | 124 : 122 | ✓ |
-| 2026-12-02 | SAC @ PHX | 75,0 % | 101 : 116 | ✓ |
 
 ## Príprava (skúška archívu, mimo G2)
 
