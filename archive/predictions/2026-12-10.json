@@ -5,9 +5,9 @@
    "game_id": "0022601216",
    "kind": "regular",
    "tipoff_utc": "2026-12-11 00:00:00+00:00",
-   "locked_at": "2026-12-10T00:30:55+00:00",
+   "locked_at": "2026-12-10T01:01:09+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-10T00:30:46Z",
+   "injuries_timestamp": "2026-12-10T01:00:58Z",
    "neutral": false,
    "p_home": 0.318,
    "margin_home": -5.5,
@@ -64,9 +64,9 @@
    "game_id": "0022601217",
    "kind": "regular",
    "tipoff_utc": "2026-12-11 00:00:00+00:00",
-   "locked_at": "2026-12-10T00:30:55+00:00",
+   "locked_at": "2026-12-10T01:01:09+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-10T00:30:46Z",
+   "injuries_timestamp": "2026-12-10T01:00:58Z",
    "neutral": false,
    "p_home": 0.787,
    "margin_home": 9.4,
@@ -168,9 +168,9 @@
    "game_id": "0022601227",
    "kind": "regular",
    "tipoff_utc": "2026-12-11 00:00:00+00:00",
-   "locked_at": "2026-12-10T00:30:55+00:00",
+   "locked_at": "2026-12-10T01:01:09+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-10T00:30:46Z",
+   "injuries_timestamp": "2026-12-10T01:00:58Z",
    "neutral": false,
    "p_home": 0.651,
    "margin_home": 4.5,
@@ -231,9 +231,9 @@
    "game_id": "0022601219",
    "kind": "regular",
    "tipoff_utc": "2026-12-11 00:30:00+00:00",
-   "locked_at": "2026-12-10T00:30:55+00:00",
+   "locked_at": "2026-12-10T01:01:09+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-10T00:30:46Z",
+   "injuries_timestamp": "2026-12-10T01:00:58Z",
    "neutral": false,
    "p_home": 0.577,
    "margin_home": 2.2,
@@ -290,9 +290,9 @@
    "game_id": "0022601220",
    "kind": "regular",
    "tipoff_utc": "2026-12-11 00:30:00+00:00",
-   "locked_at": "2026-12-10T00:30:55+00:00",
+   "locked_at": "2026-12-10T01:01:09+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-10T00:30:46Z",
+   "injuries_timestamp": "2026-12-10T01:00:58Z",
    "neutral": false,
    "p_home": 0.629,
    "margin_home": 3.8,
@@ -345,6 +345,128 @@
      [
       "Sila súpisky",
       13
+     ]
+    ]
+   }
+  },
+  "0022601221": {
+   "game_id": "0022601221",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-11 01:00:00+00:00",
+   "locked_at": "2026-12-10T01:01:09+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-10T01:00:58Z",
+   "neutral": false,
+   "p_home": 0.364,
+   "margin_home": -4.0,
+   "home": {
+    "team": "MIL",
+    "elo": 1351.1,
+    "elo_today": 1317.3,
+    "pulse": 18.7,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -153.9,
+     "roster": -26.8,
+     "players": 0.0,
+     "fatigue": -7.1
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      -27
+     ],
+     [
+      "Posun na východ o 1 h",
+      -15
+     ]
+    ]
+   },
+   "away": {
+    "team": "TOR",
+    "elo": 1501.9,
+    "elo_today": 1508.6,
+    "pulse": 50.6,
+    "tier": "Stabilný",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -3.1,
+     "roster": 54.3,
+     "players": -50.9,
+     "fatigue": 3.3
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      54
+     ],
+     [
+      "Bez Kawhi Leonard, RJ Barrett",
+      -51
+     ]
+    ]
+   }
+  },
+  "0022601228": {
+   "game_id": "0022601228",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-11 01:00:00+00:00",
+   "locked_at": "2026-12-10T01:01:09+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-10T01:00:58Z",
+   "neutral": false,
+   "p_home": 0.482,
+   "margin_home": -0.5,
+   "home": {
+    "team": "DAL",
+    "elo": 1467.7,
+    "elo_today": 1484.3,
+    "pulse": 46.5,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -37.3,
+     "roster": 10.6,
+     "players": 0.0,
+     "fatigue": 6.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      11
+     ]
+    ]
+   },
+   "away": {
+    "team": "POR",
+    "elo": 1578.1,
+    "elo_today": 1576.9,
+    "pulse": 62.0,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 73.1,
+     "roster": 19.8,
+     "players": -30.7,
+     "fatigue": 9.6
+    },
+    "reasons": [
+     [
+      "Bez Damian Lillard, Jrue Holiday",
+      -31
+     ],
+     [
+      "Sila súpisky",
+      20
      ]
     ]
    }
