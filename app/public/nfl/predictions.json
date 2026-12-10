@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T21:21:04+00:00",
+ "generated_at": "2026-12-10T00:03:13+00:00",
  "sport": "nfl",
  "beta": true,
  "model": "nfl-elo-v1",
  "model_qb": "nfl-elo-qb-v1",
- "games_commit": "87b52365b94d408054c91d00db092c9ac70fb384",
+ "games_commit": "c1c6faa7397855877d82efae7ee10d412fd0ab90",
  "last_locked": "2026-12-08T21:21:01Z",
  "days": {
   "2026-12-10": [
@@ -2105,19 +2105,6 @@
   ]
  },
  "results": [
-  {
-   "game_id": "2026_12_CAR_TB",
-   "date": "2026-11-30",
-   "week": 12,
-   "tipoff_utc": "2026-12-01T01:15Z",
-   "kind": "regular",
-   "home": "TB",
-   "away": "CAR",
-   "score_home": 20,
-   "score_away": 38,
-   "p_home": 0.6051,
-   "p_home_qb": 0.6051
-  },
   {
    "game_id": "2026_13_KC_LA",
    "date": "2026-12-03",
