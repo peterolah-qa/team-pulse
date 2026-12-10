@@ -1,6 +1,6 @@
 # Ostrá prevádzka: vyhodnotenie predpovedí
 
-Základná časť: 2026-10-20 – 2026-12-08 · uložené predpovede 342 · s výsledkom 342 · čaká na výsledok 0
+Základná časť: 2026-10-20 – 2026-12-10 · uložené predpovede 355 · s výsledkom 342 · čaká na výsledok 13
 
 Odohrané zápasy bez uloženej predpovede: **0**
 
