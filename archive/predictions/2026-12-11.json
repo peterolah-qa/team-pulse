@@ -5,16 +5,16 @@
    "game_id": "0062600001",
    "kind": "cup-final",
    "tipoff_utc": "2026-12-12 01:00:00+00:00",
-   "locked_at": "2026-12-11T08:31:09+00:00",
+   "locked_at": "2026-12-11T09:00:36+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-11T08:30:59Z",
+   "injuries_timestamp": "2026-12-11T09:00:28Z",
    "neutral": true,
    "p_home": 0.559,
    "margin_home": 1.7,
    "home": {
     "team": "BOS",
     "elo": 1668.8,
-    "elo_today": 1689.1,
+    "elo_today": 1689.0,
     "pulse": 80.7,
     "tier": "Silný",
     "normal_tier": "Silný",
@@ -22,7 +22,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 163.8,
-     "roster": 14.7,
+     "roster": 14.6,
      "players": 0.0,
      "fatigue": 5.7
     },
@@ -36,7 +36,7 @@
    "away": {
     "team": "SAS",
     "elo": 1720.3,
-    "elo_today": 1675.6,
+    "elo_today": 1675.5,
     "pulse": 78.4,
     "tier": "Silný",
     "normal_tier": "Silný",
@@ -44,7 +44,7 @@
     "confidence": "nízka",
     "layers": {
      "strength": 215.3,
-     "roster": 41.6,
+     "roster": 41.5,
      "players": -88.1,
      "fatigue": 1.8
     },
