@@ -5,9 +5,9 @@
    "game_id": "0022600349",
    "kind": "regular",
    "tipoff_utc": "2026-12-13 20:00:00+00:00",
-   "locked_at": "2026-12-12T22:30:56+00:00",
+   "locked_at": "2026-12-12T23:01:11+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-12T22:30:45Z",
+   "injuries_timestamp": "2026-12-12T23:01:06Z",
    "neutral": false,
    "p_home": 0.232,
    "margin_home": -8.6,
@@ -60,9 +60,9 @@
    "game_id": "0022600350",
    "kind": "regular",
    "tipoff_utc": "2026-12-13 20:30:00+00:00",
-   "locked_at": "2026-12-12T22:30:56+00:00",
+   "locked_at": "2026-12-12T23:01:11+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-12T22:30:45Z",
+   "injuries_timestamp": "2026-12-12T23:01:06Z",
    "neutral": false,
    "p_home": 0.642,
    "margin_home": 4.2,
@@ -127,9 +127,9 @@
    "game_id": "0022600351",
    "kind": "regular",
    "tipoff_utc": "2026-12-13 22:00:00+00:00",
-   "locked_at": "2026-12-12T22:30:56+00:00",
+   "locked_at": "2026-12-12T23:01:11+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-12T22:30:45Z",
+   "injuries_timestamp": "2026-12-12T23:01:06Z",
    "neutral": false,
    "p_home": 0.376,
    "margin_home": -3.7,
@@ -178,6 +178,61 @@
      [
       "Sila súpisky",
       20
+     ]
+    ]
+   }
+  },
+  "0022600352": {
+   "game_id": "0022600352",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-13 23:00:00+00:00",
+   "locked_at": "2026-12-12T23:01:11+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-12T23:01:06Z",
+   "neutral": false,
+   "p_home": 0.219,
+   "margin_home": -9.2,
+   "home": {
+    "team": "CHI",
+    "elo": 1403.3,
+    "elo_today": 1379.8,
+    "pulse": 29.1,
+    "tier": "Kritický",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -101.7,
+     "roster": -29.3,
+     "players": 0.0,
+     "fatigue": 5.9
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      -29
+     ]
+    ]
+   },
+   "away": {
+    "team": "HOU",
+    "elo": 1657.5,
+    "elo_today": 1716.0,
+    "pulse": 85.2,
+    "tier": "Silný",
+    "normal_tier": "Silný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 152.5,
+     "roster": 44.0,
+     "players": 0.0,
+     "fatigue": 14.5
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      44
      ]
     ]
    }
