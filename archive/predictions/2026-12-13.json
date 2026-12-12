@@ -5,9 +5,9 @@
    "game_id": "0022600349",
    "kind": "regular",
    "tipoff_utc": "2026-12-13 20:00:00+00:00",
-   "locked_at": "2026-12-12T20:01:09+00:00",
+   "locked_at": "2026-12-12T20:31:42+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-12T20:01:04Z",
+   "injuries_timestamp": "2026-12-12T20:31:31Z",
    "neutral": false,
    "p_home": 0.226,
    "margin_home": -8.9,
@@ -52,6 +52,73 @@
      [
       "Sila súpisky",
       14
+     ]
+    ]
+   }
+  },
+  "0022600350": {
+   "game_id": "0022600350",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-13 20:30:00+00:00",
+   "locked_at": "2026-12-12T20:31:42+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-12T20:31:31Z",
+   "neutral": false,
+   "p_home": 0.642,
+   "margin_home": 4.2,
+   "home": {
+    "team": "OKC",
+    "elo": 1579.3,
+    "elo_today": 1571.8,
+    "pulse": 61.1,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 74.3,
+     "roster": 20.3,
+     "players": -18.5,
+     "fatigue": -9.3
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      20
+     ],
+     [
+      "Bez Chet Holmgren, Jalen Williams",
+      -18
+     ],
+     [
+      "Posun na východ o 1 h",
+      -15
+     ]
+    ]
+   },
+   "away": {
+    "team": "TOR",
+    "elo": 1509.8,
+    "elo_today": 1532.1,
+    "pulse": 54.5,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 4.8,
+     "roster": 52.7,
+     "players": -37.9,
+     "fatigue": 7.5
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      53
+     ],
+     [
+      "Bez Kawhi Leonard",
+      -38
      ]
     ]
    }
