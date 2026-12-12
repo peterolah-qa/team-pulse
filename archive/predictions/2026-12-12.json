@@ -5,9 +5,9 @@
    "game_id": "0022600341",
    "kind": "regular",
    "tipoff_utc": "2026-12-12 22:00:00+00:00",
-   "locked_at": "2026-12-12T02:01:21+00:00",
+   "locked_at": "2026-12-12T02:30:59+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-12T02:01:10Z",
+   "injuries_timestamp": "2026-12-12T02:30:52Z",
    "neutral": false,
    "p_home": 0.758,
    "margin_home": 8.2,
@@ -64,9 +64,9 @@
    "game_id": "0022600342",
    "kind": "regular",
    "tipoff_utc": "2026-12-13 00:00:00+00:00",
-   "locked_at": "2026-12-12T02:01:21+00:00",
+   "locked_at": "2026-12-12T02:30:59+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-12T02:01:10Z",
+   "injuries_timestamp": "2026-12-12T02:30:52Z",
    "neutral": false,
    "p_home": 0.534,
    "margin_home": 1.0,
@@ -114,9 +114,9 @@
    "game_id": "0022600343",
    "kind": "regular",
    "tipoff_utc": "2026-12-13 00:30:00+00:00",
-   "locked_at": "2026-12-12T02:01:21+00:00",
+   "locked_at": "2026-12-12T02:30:59+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-12T02:01:10Z",
+   "injuries_timestamp": "2026-12-12T02:30:52Z",
    "neutral": false,
    "p_home": 0.677,
    "margin_home": 5.3,
@@ -177,9 +177,9 @@
    "game_id": "0022600344",
    "kind": "regular",
    "tipoff_utc": "2026-12-13 01:00:00+00:00",
-   "locked_at": "2026-12-12T02:01:21+00:00",
+   "locked_at": "2026-12-12T02:30:59+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-12T02:01:10Z",
+   "injuries_timestamp": "2026-12-12T02:30:52Z",
    "neutral": false,
    "p_home": 0.601,
    "margin_home": 3.0,
@@ -235,9 +235,9 @@
    "game_id": "0022600345",
    "kind": "regular",
    "tipoff_utc": "2026-12-13 01:30:00+00:00",
-   "locked_at": "2026-12-12T02:01:21+00:00",
+   "locked_at": "2026-12-12T02:30:59+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-12T02:01:10Z",
+   "injuries_timestamp": "2026-12-12T02:30:52Z",
    "neutral": false,
    "p_home": 0.533,
    "margin_home": 1.0,
@@ -294,9 +294,9 @@
    "game_id": "0022600346",
    "kind": "regular",
    "tipoff_utc": "2026-12-13 02:00:00+00:00",
-   "locked_at": "2026-12-12T02:01:21+00:00",
+   "locked_at": "2026-12-12T02:30:59+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-12T02:01:10Z",
+   "injuries_timestamp": "2026-12-12T02:30:52Z",
    "neutral": false,
    "p_home": 0.441,
    "margin_home": -1.7,
@@ -336,6 +336,65 @@
      [
       "Bez Anthony Edwards, LaMelo Ball",
       -31
+     ]
+    ]
+   }
+  },
+  "0022600347": {
+   "game_id": "0022600347",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-13 02:30:00+00:00",
+   "locked_at": "2026-12-12T02:30:59+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-12T02:30:52Z",
+   "neutral": false,
+   "p_home": 0.322,
+   "margin_home": -5.4,
+   "home": {
+    "team": "UTA",
+    "elo": 1380.0,
+    "elo_today": 1357.7,
+    "pulse": 25.4,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -125.0,
+     "roster": -10.5,
+     "players": -0.8,
+     "fatigue": -11.0
+    },
+    "reasons": [
+     [
+      "Posun na východ o 1 h",
+      -15
+     ],
+     [
+      "Sila súpisky",
+      -11
+     ]
+    ]
+   },
+   "away": {
+    "team": "DEN",
+    "elo": 1518.8,
+    "elo_today": 1587.5,
+    "pulse": 63.8,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 13.8,
+     "roster": 56.0,
+     "players": 0.0,
+     "fatigue": 12.7
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      56
      ]
     ]
    }
