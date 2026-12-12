@@ -5,9 +5,9 @@
    "game_id": "0022600341",
    "kind": "regular",
    "tipoff_utc": "2026-12-12 22:00:00+00:00",
-   "locked_at": "2026-12-12T00:01:15+00:00",
+   "locked_at": "2026-12-12T00:30:58+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-12T00:01:03Z",
+   "injuries_timestamp": "2026-12-12T00:30:55Z",
    "neutral": false,
    "p_home": 0.758,
    "margin_home": 8.2,
@@ -64,9 +64,9 @@
    "game_id": "0022600342",
    "kind": "regular",
    "tipoff_utc": "2026-12-13 00:00:00+00:00",
-   "locked_at": "2026-12-12T00:01:15+00:00",
+   "locked_at": "2026-12-12T00:30:58+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-12T00:01:03Z",
+   "injuries_timestamp": "2026-12-12T00:30:55Z",
    "neutral": false,
    "p_home": 0.534,
    "margin_home": 1.0,
@@ -105,6 +105,69 @@
     "reasons": [
      [
       "Sila súpisky",
+      -32
+     ]
+    ]
+   }
+  },
+  "0022600343": {
+   "game_id": "0022600343",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-13 00:30:00+00:00",
+   "locked_at": "2026-12-12T00:30:58+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-12T00:30:55Z",
+   "neutral": false,
+   "p_home": 0.677,
+   "margin_home": 5.3,
+   "home": {
+    "team": "PHI",
+    "elo": 1553.7,
+    "elo_today": 1599.0,
+    "pulse": 65.7,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 48.7,
+     "roster": 66.9,
+     "players": -23.6,
+     "fatigue": 2.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      67
+     ],
+     [
+      "Bez Jaylen Brown",
+      -24
+     ]
+    ]
+   },
+   "away": {
+    "team": "ORL",
+    "elo": 1522.9,
+    "elo_today": 1528.5,
+    "pulse": 53.9,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 17.9,
+     "roster": 34.4,
+     "players": -32.0,
+     "fatigue": 3.2
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      34
+     ],
+     [
+      "Bez Paolo Banchero",
       -32
      ]
     ]
