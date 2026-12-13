@@ -1070,6 +1070,479 @@
      }
     ]
    }
+  },
+  "0022600346": {
+   "game_id": "0022600346",
+   "espn_id": "401910095",
+   "date": "2026-12-12",
+   "kind": "regular",
+   "home": "PHX",
+   "away": "MIN",
+   "pts_home": 119,
+   "pts_away": 131,
+   "box": {
+    "MIN": [
+     {
+      "player": "Ayo Dosunmu",
+      "min": 36,
+      "pts": 23,
+      "reb": 2,
+      "ast": 8,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jonathan Kuminga",
+      "min": 35,
+      "pts": 25,
+      "reb": 6,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Rudy Gobert",
+      "min": 35,
+      "pts": 12,
+      "reb": 9,
+      "ast": 6,
+      "blk": 3,
+      "stl": 1
+     },
+     {
+      "player": "Bones Hyland",
+      "min": 34,
+      "pts": 28,
+      "reb": 5,
+      "ast": 6,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Jaden McDaniels",
+      "min": 30,
+      "pts": 11,
+      "reb": 4,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Trey Lyles",
+      "min": 29,
+      "pts": 2,
+      "reb": 6,
+      "ast": 0,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Zyon Pullin",
+      "min": 25,
+      "pts": 25,
+      "reb": 1,
+      "ast": 4,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Johni Broome",
+      "min": 13,
+      "pts": 5,
+      "reb": 3,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Cody Williams",
+      "min": 2,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Isaiah Evans",
+      "min": 2,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "PHX": [
+     {
+      "player": "Devin Booker",
+      "min": 36,
+      "pts": 22,
+      "reb": 0,
+      "ast": 3,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Dillon Brooks",
+      "min": 31,
+      "pts": 28,
+      "reb": 4,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Miles Bridges",
+      "min": 29,
+      "pts": 26,
+      "reb": 6,
+      "ast": 2,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Collin Gillespie",
+      "min": 27,
+      "pts": 6,
+      "reb": 3,
+      "ast": 8,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Jordan Goodwin",
+      "min": 22,
+      "pts": 10,
+      "reb": 2,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Dejounte Murray",
+      "min": 20,
+      "pts": 8,
+      "reb": 6,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Khaman Maluach",
+      "min": 19,
+      "pts": 0,
+      "reb": 5,
+      "ast": 0,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Ryan Dunn",
+      "min": 19,
+      "pts": 0,
+      "reb": 2,
+      "ast": 2,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Koa Peat",
+      "min": 14,
+      "pts": 8,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Oso Ighodaro",
+      "min": 14,
+      "pts": 2,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jamaree Bouyea",
+      "min": 3,
+      "pts": 7,
+      "reb": 0,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Rasheer Fleming",
+      "min": 3,
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Pat Spencer",
+      "min": 3,
+      "pts": 0,
+      "reb": 0,
+      "ast": 1,
+      "blk": 0,
+      "stl": 2
+     }
+    ]
+   }
+  },
+  "0022600347": {
+   "game_id": "0022600347",
+   "espn_id": "401910096",
+   "date": "2026-12-12",
+   "kind": "regular",
+   "home": "UTA",
+   "away": "DEN",
+   "pts_home": 123,
+   "pts_away": 137,
+   "box": {
+    "DEN": [
+     {
+      "player": "Jamal Murray",
+      "min": 32,
+      "pts": 31,
+      "reb": 5,
+      "ast": 4,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Nikola Jokic",
+      "min": 30,
+      "pts": 19,
+      "reb": 5,
+      "ast": 10,
+      "blk": 0,
+      "stl": 4
+     },
+     {
+      "player": "Christian Braun",
+      "min": 29,
+      "pts": 19,
+      "reb": 2,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Aaron Gordon",
+      "min": 26,
+      "pts": 5,
+      "reb": 4,
+      "ast": 3,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Cameron Johnson",
+      "min": 23,
+      "pts": 13,
+      "reb": 5,
+      "ast": 8,
+      "blk": 2,
+      "stl": 2
+     },
+     {
+      "player": "Trevon Brazile",
+      "min": 22,
+      "pts": 9,
+      "reb": 4,
+      "ast": 2,
+      "blk": 2,
+      "stl": 1
+     },
+     {
+      "player": "DeMar DeRozan",
+      "min": 21,
+      "pts": 9,
+      "reb": 1,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Julian Strawther",
+      "min": 16,
+      "pts": 17,
+      "reb": 5,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Ryan Nembhard",
+      "min": 16,
+      "pts": 5,
+      "reb": 0,
+      "ast": 3,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Marvin Bagley III",
+      "min": 15,
+      "pts": 8,
+      "reb": 2,
+      "ast": 0,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Zeke Nnaji",
+      "min": 3,
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Alpha Diallo",
+      "min": 3,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Tyus Jones",
+      "min": 3,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "UTA": [
+     {
+      "player": "Darryn Peterson",
+      "min": 34,
+      "pts": 11,
+      "reb": 1,
+      "ast": 4,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Keyonte George",
+      "min": 32,
+      "pts": 12,
+      "reb": 2,
+      "ast": 8,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Brice Sensabaugh",
+      "min": 30,
+      "pts": 35,
+      "reb": 9,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jusuf Nurkic",
+      "min": 25,
+      "pts": 15,
+      "reb": 11,
+      "ast": 6,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Lauri Markkanen",
+      "min": 23,
+      "pts": 9,
+      "reb": 4,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Jaxson Hayes",
+      "min": 19,
+      "pts": 5,
+      "reb": 9,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Svi Mykhailiuk",
+      "min": 18,
+      "pts": 9,
+      "reb": 0,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Ace Bailey",
+      "min": 18,
+      "pts": 8,
+      "reb": 3,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Josh Okogie",
+      "min": 14,
+      "pts": 0,
+      "reb": 2,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Isaiah Collier",
+      "min": 10,
+      "pts": 3,
+      "reb": 1,
+      "ast": 5,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Cam Thomas",
+      "min": 9,
+      "pts": 7,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Kyle Filipowski",
+      "min": 5,
+      "pts": 7,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Mo Bamba",
+      "min": 5,
+      "pts": 2,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
   }
  }
 }
