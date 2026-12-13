@@ -1543,6 +1543,184 @@
      }
     ]
    }
+  },
+  "0022600348": {
+   "game_id": "0022600348",
+   "espn_id": "401910097",
+   "date": "2026-12-12",
+   "kind": "regular",
+   "home": "POR",
+   "away": "ATL",
+   "pts_home": 114,
+   "pts_away": 121,
+   "box": {
+    "ATL": [
+     {
+      "player": "Kingston Flemings",
+      "min": 39,
+      "pts": 16,
+      "reb": 4,
+      "ast": 17,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Aaron Wiggins",
+      "min": 35,
+      "pts": 12,
+      "reb": 7,
+      "ast": 1,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Nickeil Alexander-Walker",
+      "min": 34,
+      "pts": 24,
+      "reb": 3,
+      "ast": 2,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Zuby Ejiofor",
+      "min": 27,
+      "pts": 13,
+      "reb": 8,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Dyson Daniels",
+      "min": 27,
+      "pts": 2,
+      "reb": 3,
+      "ast": 3,
+      "blk": 0,
+      "stl": 5
+     },
+     {
+      "player": "Onyeka Okongwu",
+      "min": 25,
+      "pts": 22,
+      "reb": 5,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jock Landale",
+      "min": 23,
+      "pts": 19,
+      "reb": 8,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Corey Kispert",
+      "min": 20,
+      "pts": 10,
+      "reb": 8,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jalen Johnson",
+      "min": 9,
+      "pts": 3,
+      "reb": 1,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "POR": [
+     {
+      "player": "Ja Morant",
+      "min": 39,
+      "pts": 20,
+      "reb": 1,
+      "ast": 7,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Toumani Camara",
+      "min": 37,
+      "pts": 20,
+      "reb": 4,
+      "ast": 2,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Deni Avdija",
+      "min": 35,
+      "pts": 25,
+      "reb": 8,
+      "ast": 11,
+      "blk": 1,
+      "stl": 4
+     },
+     {
+      "player": "Donovan Clingan",
+      "min": 31,
+      "pts": 10,
+      "reb": 12,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Sidy Cissoko",
+      "min": 29,
+      "pts": 3,
+      "reb": 7,
+      "ast": 5,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Jayson Kent",
+      "min": 26,
+      "pts": 14,
+      "reb": 4,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Scoot Henderson",
+      "min": 25,
+      "pts": 19,
+      "reb": 3,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Robert Williams III",
+      "min": 13,
+      "pts": 0,
+      "reb": 2,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Micah Potter",
+      "min": 5,
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
   }
  }
 }
