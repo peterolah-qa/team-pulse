@@ -2,7 +2,7 @@
 
 Tipy zamknuté pred začiatkom zápasu (`team_pulse.nhl.predict`), vyhodnotené po zápase. Model Elo + únava, v teste 2023/24 – 2025/26 mal presnosť 57,6 %.
 
-**Spolu: 243 z 420 (57,9 %), log loss 0,6634**
+**Spolu: 251 z 437 (57,4 %), log loss 0,6640**
 
 ## Po dňoch
 
@@ -65,21 +65,25 @@ Tipy zamknuté pred začiatkom zápasu (`team_pulse.nhl.predict`), vyhodnotené 
 | 8. 12.      |       10 |            6 | 60,0 %     |
 | 9. 12.      |        3 |            3 | 100,0 %    |
 | 10. 12.     |       11 |            5 | 45,5 %     |
+| 11. 12.     |        4 |            2 | 50,0 %     |
+| 12. 12.     |       13 |            6 | 46,2 %     |
 
-## Posledný deň (10. 12.)
+## Posledný deň (12. 12.)
 
 Výsledok je hostia : domáci, pp = po predĺžení, sn = po nájazdoch.
 
 | zápas     | tip   | šanca   | výsledok   |    |
 |:----------|:------|:--------|:-----------|:---|
-| EDM @ BUF | BUF   | 50 %    | 3:1        | ❌  |
-| ANA @ MTL | MTL   | 61 %    | 4:3 pp     | ❌  |
-| VGK @ OTT | OTT   | 54 %    | 2:5        | ✅  |
-| BOS @ TBL | TBL   | 59 %    | 5:1        | ❌  |
-| PIT @ FLA | FLA   | 61 %    | 0:2        | ✅  |
-| CGY @ NYI | NYI   | 59 %    | 3:2        | ❌  |
-| MIN @ CBJ | MIN   | 56 %    | 4:7        | ❌  |
-| CHI @ WPG | WPG   | 66 %    | 2:5        | ✅  |
-| STL @ UTA | STL   | 51 %    | 1:3        | ❌  |
-| NSH @ VAN | NSH   | 63 %    | 5:1        | ✅  |
-| WSH @ SEA | WSH   | 54 %    | 6:3        | ✅  |
+| NJD @ BOS | BOS   | 50 %    | 5:3        | ❌  |
+| MTL @ CBJ | CBJ   | 52 %    | 5:2        | ❌  |
+| PIT @ TBL | TBL   | 64 %    | 2:1 sn     | ❌  |
+| WPG @ MIN | MIN   | 62 %    | 1:3        | ✅  |
+| ANA @ BUF | BUF   | 61 %    | 2:3 pp     | ✅  |
+| VGK @ TOR | VGK   | 58 %    | 3:4 pp     | ❌  |
+| EDM @ OTT | OTT   | 54 %    | 1:0 pp     | ❌  |
+| FLA @ DET | FLA   | 63 %    | 5:4 sn     | ✅  |
+| UTA @ CHI | UTA   | 59 %    | 7:1        | ✅  |
+| STL @ DAL | DAL   | 59 %    | 4:8        | ✅  |
+| WSH @ COL | COL   | 63 %    | 2:0        | ❌  |
+| VAN @ LAK | LAK   | 62 %    | 3:2        | ❌  |
+| NSH @ SEA | NSH   | 51 %    | 3:2 pp     | ✅  |
