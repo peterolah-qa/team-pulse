@@ -5,53 +5,53 @@
    "game_id": "0022600349",
    "kind": "regular",
    "tipoff_utc": "2026-12-13 20:00:00+00:00",
-   "locked_at": "2026-12-12T23:30:57+00:00",
+   "locked_at": "2026-12-13T00:01:16+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-12T23:30:54Z",
+   "injuries_timestamp": "2026-12-13T00:01:11Z",
    "neutral": false,
    "p_home": 0.232,
    "margin_home": -8.6,
    "home": {
     "team": "BKN",
     "elo": 1375.2,
-    "elo_today": 1360.2,
-    "pulse": 25.9,
+    "elo_today": 1361.4,
+    "pulse": 26.1,
     "tier": "Kritický",
     "normal_tier": "Kritický",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -129.8,
-     "roster": -17.9,
+     "roster": -16.8,
      "players": 0.0,
      "fatigue": 3.0
     },
     "reasons": [
      [
       "Sila súpisky",
-      -18
+      -17
      ]
     ]
    },
    "away": {
     "team": "BOS",
     "elo": 1668.8,
-    "elo_today": 1681.6,
-    "pulse": 79.4,
+    "elo_today": 1682.8,
+    "pulse": 79.6,
     "tier": "Silný",
     "normal_tier": "Silný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 163.8,
-     "roster": 14.4,
+     "roster": 15.5,
      "players": -6.2,
      "fatigue": 4.7
     },
     "reasons": [
      [
       "Sila súpisky",
-      14
+      16
      ]
     ]
    }
@@ -60,31 +60,31 @@
    "game_id": "0022600350",
    "kind": "regular",
    "tipoff_utc": "2026-12-13 20:30:00+00:00",
-   "locked_at": "2026-12-12T23:30:57+00:00",
+   "locked_at": "2026-12-13T00:01:16+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-12T23:30:54Z",
+   "injuries_timestamp": "2026-12-13T00:01:11Z",
    "neutral": false,
    "p_home": 0.642,
    "margin_home": 4.2,
    "home": {
     "team": "OKC",
     "elo": 1579.3,
-    "elo_today": 1572.5,
-    "pulse": 61.3,
+    "elo_today": 1573.7,
+    "pulse": 61.4,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 74.3,
-     "roster": 21.0,
+     "roster": 22.2,
      "players": -18.5,
      "fatigue": -9.3
     },
     "reasons": [
      [
       "Sila súpisky",
-      21
+      22
      ],
      [
       "Bez Chet Holmgren, Jalen Williams",
@@ -99,22 +99,22 @@
    "away": {
     "team": "TOR",
     "elo": 1509.8,
-    "elo_today": 1532.8,
-    "pulse": 54.6,
+    "elo_today": 1534.0,
+    "pulse": 54.8,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 4.8,
-     "roster": 53.4,
+     "roster": 54.5,
      "players": -37.9,
      "fatigue": 7.5
     },
     "reasons": [
      [
       "Sila súpisky",
-      53
+      55
      ],
      [
       "Bez Kawhi Leonard",
@@ -127,24 +127,24 @@
    "game_id": "0022600351",
    "kind": "regular",
    "tipoff_utc": "2026-12-13 22:00:00+00:00",
-   "locked_at": "2026-12-12T23:30:57+00:00",
+   "locked_at": "2026-12-13T00:01:16+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-12T23:30:54Z",
+   "injuries_timestamp": "2026-12-13T00:01:11Z",
    "neutral": false,
    "p_home": 0.376,
    "margin_home": -3.7,
    "home": {
     "team": "IND",
     "elo": 1433.0,
-    "elo_today": 1420.3,
-    "pulse": 35.9,
+    "elo_today": 1421.4,
+    "pulse": 36.1,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
     "dropped": false,
     "confidence": "nízka",
     "layers": {
      "strength": -72.0,
-     "roster": 3.4,
+     "roster": 4.5,
      "players": -20.5,
      "fatigue": 4.4
     },
@@ -158,15 +158,15 @@
    "away": {
     "team": "DET",
     "elo": 1636.1,
-    "elo_today": 1601.1,
-    "pulse": 66.0,
+    "elo_today": 1602.3,
+    "pulse": 66.2,
     "tier": "Stabilný",
     "normal_tier": "Silný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 131.1,
-     "roster": 20.3,
+     "roster": 21.4,
      "players": -63.0,
      "fatigue": 7.8
     },
@@ -177,7 +177,7 @@
      ],
      [
       "Sila súpisky",
-      20
+      21
      ]
     ]
    }
@@ -186,53 +186,112 @@
    "game_id": "0022600352",
    "kind": "regular",
    "tipoff_utc": "2026-12-13 23:00:00+00:00",
-   "locked_at": "2026-12-12T23:30:57+00:00",
+   "locked_at": "2026-12-13T00:01:16+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-12T23:30:54Z",
+   "injuries_timestamp": "2026-12-13T00:01:11Z",
    "neutral": false,
    "p_home": 0.219,
    "margin_home": -9.2,
    "home": {
     "team": "CHI",
     "elo": 1403.3,
-    "elo_today": 1379.8,
-    "pulse": 29.1,
+    "elo_today": 1381.0,
+    "pulse": 29.3,
     "tier": "Kritický",
     "normal_tier": "Oslabený",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -101.7,
-     "roster": -29.3,
+     "roster": -28.2,
      "players": 0.0,
      "fatigue": 5.9
     },
     "reasons": [
      [
       "Sila súpisky",
-      -29
+      -28
      ]
     ]
    },
    "away": {
     "team": "HOU",
     "elo": 1657.5,
-    "elo_today": 1716.0,
-    "pulse": 85.2,
+    "elo_today": 1717.1,
+    "pulse": 85.4,
     "tier": "Silný",
     "normal_tier": "Silný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 152.5,
-     "roster": 44.0,
+     "roster": 45.1,
      "players": 0.0,
      "fatigue": 14.5
     },
     "reasons": [
      [
       "Sila súpisky",
-      44
+      45
+     ]
+    ]
+   }
+  },
+  "0022600353": {
+   "game_id": "0022600353",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-14 00:00:00+00:00",
+   "locked_at": "2026-12-13T00:01:16+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-13T00:01:11Z",
+   "neutral": false,
+   "p_home": 0.847,
+   "margin_home": 12.3,
+   "home": {
+    "team": "SAS",
+    "elo": 1720.3,
+    "elo_today": 1674.3,
+    "pulse": 78.2,
+    "tier": "Silný",
+    "normal_tier": "Silný",
+    "dropped": false,
+    "confidence": "nízka",
+    "layers": {
+     "strength": 215.3,
+     "roster": 42.5,
+     "players": -95.6,
+     "fatigue": 7.1
+    },
+    "reasons": [
+     [
+      "Bez Victor Wembanyama (?), Tobias Harris",
+      -96
+     ],
+     [
+      "Sila súpisky",
+      42
+     ]
+    ]
+   },
+   "away": {
+    "team": "LAC",
+    "elo": 1423.3,
+    "elo_today": 1407.3,
+    "pulse": 33.7,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -81.7,
+     "roster": -26.8,
+     "players": 0.0,
+     "fatigue": 10.8
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      -27
      ]
     ]
    }
