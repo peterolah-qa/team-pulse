@@ -1043,6 +1043,220 @@
      }
     ]
    }
+  },
+  "0022600354": {
+   "game_id": "0022600354",
+   "espn_id": "401910103",
+   "date": "2026-12-13",
+   "kind": "regular",
+   "home": "SAC",
+   "away": "NOP",
+   "pts_home": 110,
+   "pts_away": 122,
+   "box": {
+    "NOP": [
+     {
+      "player": "Zion Williamson",
+      "min": 35,
+      "pts": 23,
+      "reb": 3,
+      "ast": 3,
+      "blk": 3,
+      "stl": 0
+     },
+     {
+      "player": "Michael Porter Jr.",
+      "min": 34,
+      "pts": 28,
+      "reb": 7,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Derik Queen",
+      "min": 28,
+      "pts": 14,
+      "reb": 10,
+      "ast": 5,
+      "blk": 2,
+      "stl": 1
+     },
+     {
+      "player": "Jalen Green",
+      "min": 26,
+      "pts": 4,
+      "reb": 3,
+      "ast": 2,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Herbert Jones",
+      "min": 24,
+      "pts": 8,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Bryce McGowens",
+      "min": 23,
+      "pts": 13,
+      "reb": 2,
+      "ast": 3,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Jeremiah Fears",
+      "min": 23,
+      "pts": 12,
+      "reb": 5,
+      "ast": 4,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Yves Missi",
+      "min": 19,
+      "pts": 8,
+      "reb": 10,
+      "ast": 2,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Saddiq Bey",
+      "min": 16,
+      "pts": 7,
+      "reb": 3,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Trendon Watford",
+      "min": 11,
+      "pts": 5,
+      "reb": 3,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     }
+    ],
+    "SAC": [
+     {
+      "player": "Darius Acuff Jr.",
+      "min": 38,
+      "pts": 36,
+      "reb": 5,
+      "ast": 5,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "De'Andre Hunter",
+      "min": 34,
+      "pts": 14,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Zach LaVine",
+      "min": 32,
+      "pts": 20,
+      "reb": 8,
+      "ast": 3,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Precious Achiuwa",
+      "min": 25,
+      "pts": 8,
+      "reb": 6,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Maxime Raynaud",
+      "min": 24,
+      "pts": 16,
+      "reb": 6,
+      "ast": 5,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Domantas Sabonis",
+      "min": 19,
+      "pts": 6,
+      "reb": 7,
+      "ast": 1,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Emanuel Sharp",
+      "min": 19,
+      "pts": 2,
+      "reb": 1,
+      "ast": 1,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Leaky Black",
+      "min": 19,
+      "pts": 1,
+      "reb": 4,
+      "ast": 4,
+      "blk": 3,
+      "stl": 0
+     },
+     {
+      "player": "Gabe Vincent",
+      "min": 15,
+      "pts": 0,
+      "reb": 4,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Malik Monk",
+      "min": 8,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Dylan Cardwell",
+      "min": 5,
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Daeqwon Plowden",
+      "min": 2,
+      "pts": 5,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
   }
  }
 }
