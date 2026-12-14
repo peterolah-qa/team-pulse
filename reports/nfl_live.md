@@ -2,9 +2,9 @@
 
 Model `nfl-elo-v1` (Elo z brány G0-NFL: K 20, výhoda domáceho 48, prenos 0,6), tipy zamknuté pred výkopom (`team_pulse.nfl.predict`), výsledky z nflverse games.csv (zdroj nflverse / Lee Sharpe). Brána G2 2026-10-29 – 2027-01-10: log loss ≤ 0,6620 (`docs/gate-nfl-G2.md`).
 
-Stav k 2026-12-13 01:09 UTC: zamknutých tipov 101, vyhodnotených 87, čaká na výsledok 14.
+Stav k 2026-12-14 00:52 UTC: zamknutých tipov 101, vyhodnotených 99, čaká na výsledok 2.
 
-**Spolu: 59 z 87 (67,8 %), log loss 0,5628, Brier 0,1917**
+**Spolu: 66 z 99 (66,7 %), log loss 0,5585, Brier 0,1900**
 
 ## Po týždňoch
 
@@ -16,12 +16,24 @@ Stav k 2026-12-13 01:09 UTC: zamknutých tipov 101, vyhodnotených 87, čaká na
 |       11 |       13 |            9 | 69,2 %     | 0,5486     |
 |       12 |       16 |           10 | 62,5 %     | 0,5828     |
 |       13 |       14 |            9 | 64,3 %     | 0,5999     |
-|       14 |        1 |            0 | 0,0 %      | 0,6982     |
+|       14 |       13 |            7 | 53,8 %     | 0,5400     |
 
 ## Posledný týždeň (14.)
 
 Výsledok je hostia : domáci.
 
-| zápas    | tip   | šanca   | výsledok   |    |
-|:---------|:------|:--------|:-----------|:---|
-| MIN @ NE | NE    | 50 %    | 10:9       | ❌  |
+| zápas     | tip   | šanca   | výsledok   |    |
+|:----------|:------|:--------|:-----------|:---|
+| MIN @ NE  | NE    | 50 %    | 10:9       | ❌  |
+| ATL @ CLE | CLE   | 69 %    | 13:27      | ✅  |
+| CHI @ MIA | CHI   | 85 %    | 29:23      | ✅  |
+| DEN @ NYJ | DEN   | 74 %    | 24:22      | ✅  |
+| HOU @ WAS | HOU   | 55 %    | 19:22      | ❌  |
+| IND @ PHI | PHI   | 63 %    | 27:0       | ❌  |
+| KC @ CIN  | KC    | 50 %    | 20:30      | ❌  |
+| NO @ CAR  | CAR   | 71 %    | 35:52      | ✅  |
+| TB @ BAL  | BAL   | 53 %    | 33:32      | ❌  |
+| TEN @ DET | DET   | 88 %    | 24:31      | ✅  |
+| LAC @ LV  | LV    | 67 %    | 41:18      | ❌  |
+| LA @ SF   | SF    | 69 %    | 12:27      | ✅  |
+| NYG @ SEA | SEA   | 75 %    | 10:38      | ✅  |
