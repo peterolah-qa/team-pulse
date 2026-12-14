@@ -5,38 +5,38 @@
    "game_id": "0022600355",
    "kind": "regular",
    "tipoff_utc": "2026-12-15 00:00:00+00:00",
-   "locked_at": "2026-12-14T23:01:11+00:00",
+   "locked_at": "2026-12-14T23:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-14T23:01:01Z",
+   "injuries_timestamp": "2026-12-14T23:30:58Z",
    "neutral": false,
    "p_home": 0.461,
    "margin_home": -1.1,
    "home": {
     "team": "CHA",
     "elo": 1441.9,
-    "elo_today": 1411.5,
-    "pulse": 34.4,
+    "elo_today": 1411.7,
+    "pulse": 34.5,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -63.1,
-     "roster": -28.6,
+     "roster": -28.4,
      "players": -4.8,
      "fatigue": 3.0
     },
     "reasons": [
      [
       "Sila súpisky",
-      -29
+      -28
      ]
     ]
    },
    "away": {
     "team": "TOR",
     "elo": 1505.5,
-    "elo_today": 1521.6,
+    "elo_today": 1521.8,
     "pulse": 52.8,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
@@ -44,7 +44,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 0.5,
-     "roster": 55.8,
+     "roster": 56.1,
      "players": -7.4,
      "fatigue": -32.4
     },
@@ -68,16 +68,16 @@
    "game_id": "0022600356",
    "kind": "regular",
    "tipoff_utc": "2026-12-15 00:00:00+00:00",
-   "locked_at": "2026-12-14T23:01:11+00:00",
+   "locked_at": "2026-12-14T23:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-14T23:01:01Z",
+   "injuries_timestamp": "2026-12-14T23:30:58Z",
    "neutral": false,
    "p_home": 0.834,
    "margin_home": 11.6,
    "home": {
     "team": "DET",
     "elo": 1616.4,
-    "elo_today": 1534.1,
+    "elo_today": 1534.4,
     "pulse": 54.9,
     "tier": "Oslabený",
     "normal_tier": "Stabilný",
@@ -85,7 +85,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 111.4,
-     "roster": 23.6,
+     "roster": 23.9,
      "players": -64.6,
      "fatigue": -41.3
     },
@@ -107,7 +107,7 @@
    "away": {
     "team": "BKN",
     "elo": 1371.3,
-    "elo_today": 1287.0,
+    "elo_today": 1287.3,
     "pulse": 13.7,
     "tier": "Kritický",
     "normal_tier": "Kritický",
@@ -115,7 +115,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": -133.7,
-     "roster": -18.4,
+     "roster": -18.2,
      "players": -20.5,
      "fatigue": -45.4
     },
@@ -139,16 +139,16 @@
    "game_id": "0022600357",
    "kind": "regular",
    "tipoff_utc": "2026-12-15 00:00:00+00:00",
-   "locked_at": "2026-12-14T23:01:11+00:00",
+   "locked_at": "2026-12-14T23:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-14T23:01:01Z",
+   "injuries_timestamp": "2026-12-14T23:30:58Z",
    "neutral": false,
    "p_home": 0.508,
    "margin_home": 0.2,
    "home": {
     "team": "ORL",
     "elo": 1544.2,
-    "elo_today": 1479.6,
+    "elo_today": 1479.8,
     "pulse": 45.8,
     "tier": "Oslabený",
     "normal_tier": "Stabilný",
@@ -156,7 +156,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 39.2,
-     "roster": 36.9,
+     "roster": 37.1,
      "players": -106.0,
      "fatigue": 4.5
     },
@@ -174,7 +174,7 @@
    "away": {
     "team": "PHI",
     "elo": 1532.5,
-    "elo_today": 1551.8,
+    "elo_today": 1552.0,
     "pulse": 57.8,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
@@ -182,7 +182,7 @@
     "confidence": "nízka",
     "layers": {
      "strength": 27.5,
-     "roster": 69.7,
+     "roster": 70.0,
      "players": -53.6,
      "fatigue": 3.2
     },
@@ -202,16 +202,16 @@
    "game_id": "0022600358",
    "kind": "regular",
    "tipoff_utc": "2026-12-15 00:30:00+00:00",
-   "locked_at": "2026-12-14T23:01:11+00:00",
+   "locked_at": "2026-12-14T23:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-14T23:01:01Z",
+   "injuries_timestamp": "2026-12-14T23:30:58Z",
    "neutral": false,
    "p_home": 0.759,
    "margin_home": 8.3,
    "home": {
     "team": "BOS",
     "elo": 1672.6,
-    "elo_today": 1500.0,
+    "elo_today": 1500.2,
     "pulse": 49.2,
     "tier": "Oslabený",
     "normal_tier": "Silný",
@@ -219,7 +219,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 167.6,
-     "roster": 20.9,
+     "roster": 21.1,
      "players": -146.0,
      "fatigue": -47.4
     },
@@ -241,7 +241,7 @@
    "away": {
     "team": "WAS",
     "elo": 1335.0,
-    "elo_today": 1347.1,
+    "elo_today": 1347.4,
     "pulse": 23.7,
     "tier": "Kritický",
     "normal_tier": "Kritický",
@@ -249,7 +249,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": -170.0,
-     "roster": 8.2,
+     "roster": 8.4,
      "players": 0.0,
      "fatigue": 4.0
     },
@@ -260,16 +260,16 @@
    "game_id": "0022600359",
    "kind": "regular",
    "tipoff_utc": "2026-12-15 01:00:00+00:00",
-   "locked_at": "2026-12-14T23:01:11+00:00",
+   "locked_at": "2026-12-14T23:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-14T23:01:01Z",
+   "injuries_timestamp": "2026-12-14T23:30:58Z",
    "neutral": false,
    "p_home": 0.283,
    "margin_home": -6.7,
    "home": {
     "team": "CHI",
     "elo": 1419.1,
-    "elo_today": 1351.2,
+    "elo_today": 1351.4,
     "pulse": 24.4,
     "tier": "Kritický",
     "normal_tier": "Oslabený",
@@ -277,7 +277,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": -85.9,
-     "roster": -25.9,
+     "roster": -25.7,
      "players": 0.0,
      "fatigue": -42.0
     },
@@ -295,7 +295,7 @@
    "away": {
     "team": "MIA",
     "elo": 1577.2,
-    "elo_today": 1618.2,
+    "elo_today": 1618.4,
     "pulse": 68.9,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
@@ -303,14 +303,14 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 72.2,
-     "roster": 38.4,
+     "roster": 38.6,
      "players": 0.0,
      "fatigue": 2.6
     },
     "reasons": [
      [
       "Sila súpisky",
-      38
+      39
      ]
     ]
    }
@@ -319,31 +319,31 @@
    "game_id": "0022600360",
    "kind": "regular",
    "tipoff_utc": "2026-12-15 01:00:00+00:00",
-   "locked_at": "2026-12-14T23:01:11+00:00",
+   "locked_at": "2026-12-14T23:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-14T23:01:01Z",
+   "injuries_timestamp": "2026-12-14T23:30:58Z",
    "neutral": false,
-   "p_home": 0.777,
-   "margin_home": 9.0,
+   "p_home": 0.759,
+   "margin_home": 8.3,
    "home": {
     "team": "DAL",
     "elo": 1495.3,
-    "elo_today": 1493.9,
-    "pulse": 48.2,
+    "elo_today": 1474.0,
+    "pulse": 44.8,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
     "dropped": false,
-    "confidence": "nízka",
+    "confidence": "vysoká",
     "layers": {
      "strength": -9.7,
-     "roster": 14.8,
-     "players": -20.2,
+     "roster": 15.0,
+     "players": -40.4,
      "fatigue": 4.0
     },
     "reasons": [
      [
-      "Bez Kyrie Irving (?)",
-      -20
+      "Bez Kyrie Irving",
+      -40
      ],
      [
       "Sila súpisky",
@@ -354,7 +354,7 @@
    "away": {
     "team": "MIL",
     "elo": 1335.2,
-    "elo_today": 1320.2,
+    "elo_today": 1320.5,
     "pulse": 19.2,
     "tier": "Kritický",
     "normal_tier": "Kritický",
@@ -362,14 +362,14 @@
     "confidence": "vysoká",
     "layers": {
      "strength": -169.8,
-     "roster": -23.6,
+     "roster": -23.4,
      "players": 0.0,
      "fatigue": 8.7
     },
     "reasons": [
      [
       "Sila súpisky",
-      -24
+      -23
      ]
     ]
    }
@@ -378,24 +378,24 @@
    "game_id": "0022600361",
    "kind": "regular",
    "tipoff_utc": "2026-12-15 01:00:00+00:00",
-   "locked_at": "2026-12-14T23:01:11+00:00",
+   "locked_at": "2026-12-14T23:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-14T23:01:01Z",
+   "injuries_timestamp": "2026-12-14T23:30:58Z",
    "neutral": false,
    "p_home": 0.568,
    "margin_home": 2.0,
    "home": {
     "team": "MEM",
     "elo": 1520.6,
-    "elo_today": 1485.9,
-    "pulse": 46.8,
+    "elo_today": 1486.2,
+    "pulse": 46.9,
     "tier": "Oslabený",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 15.6,
-     "roster": -16.0,
+     "roster": -15.7,
      "players": -20.7,
      "fatigue": 2.0
     },
@@ -413,15 +413,15 @@
    "away": {
     "team": "GSW",
     "elo": 1497.4,
-    "elo_today": 1509.4,
-    "pulse": 50.7,
+    "elo_today": 1509.7,
+    "pulse": 50.8,
     "tier": "Stabilný",
     "normal_tier": "Oslabený",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -7.6,
-     "roster": 24.8,
+     "roster": 25.0,
      "players": -21.0,
      "fatigue": 8.3
     },
@@ -441,24 +441,24 @@
    "game_id": "0022600362",
    "kind": "regular",
    "tipoff_utc": "2026-12-15 01:30:00+00:00",
-   "locked_at": "2026-12-14T23:01:11+00:00",
+   "locked_at": "2026-12-14T23:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-14T23:01:01Z",
+   "injuries_timestamp": "2026-12-14T23:30:58Z",
    "neutral": false,
    "p_home": 0.558,
    "margin_home": 1.7,
    "home": {
     "team": "HOU",
     "elo": 1641.7,
-    "elo_today": 1598.8,
-    "pulse": 65.6,
+    "elo_today": 1599.1,
+    "pulse": 65.7,
     "tier": "Stabilný",
     "normal_tier": "Silný",
     "dropped": false,
     "confidence": "nízka",
     "layers": {
      "strength": 136.7,
-     "roster": 50.2,
+     "roster": 50.5,
      "players": -53.8,
      "fatigue": -39.3
     },
@@ -480,22 +480,22 @@
    "away": {
     "team": "NYK",
     "elo": 1609.0,
-    "elo_today": 1630.5,
-    "pulse": 70.9,
+    "elo_today": 1630.7,
+    "pulse": 71.0,
     "tier": "Silný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "nízka",
     "layers": {
      "strength": 104.0,
-     "roster": 51.4,
+     "roster": 51.6,
      "players": -42.3,
      "fatigue": 12.4
     },
     "reasons": [
      [
       "Sila súpisky",
-      51
+      52
      ],
      [
       "Bez Jalen Brunson (?)",
@@ -512,16 +512,16 @@
    "game_id": "0022600363",
    "kind": "regular",
    "tipoff_utc": "2026-12-15 02:00:00+00:00",
-   "locked_at": "2026-12-14T23:01:11+00:00",
+   "locked_at": "2026-12-14T23:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-14T23:01:01Z",
+   "injuries_timestamp": "2026-12-14T23:30:58Z",
    "neutral": false,
    "p_home": 0.528,
    "margin_home": 0.8,
    "home": {
     "team": "PHX",
     "elo": 1469.2,
-    "elo_today": 1466.5,
+    "elo_today": 1466.8,
     "pulse": 43.6,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
@@ -529,7 +529,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": -35.8,
-     "roster": -4.6,
+     "roster": -4.4,
      "players": 0.0,
      "fatigue": 2.0
     },
@@ -538,7 +538,7 @@
    "away": {
     "team": "ATL",
     "elo": 1580.9,
-    "elo_today": 1522.3,
+    "elo_today": 1522.6,
     "pulse": 52.9,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
@@ -546,7 +546,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 75.9,
-     "roster": -2.3,
+     "roster": -2.1,
      "players": -68.2,
      "fatigue": 12.0
     },
@@ -562,24 +562,24 @@
    "game_id": "0022600364",
    "kind": "regular",
    "tipoff_utc": "2026-12-15 02:00:00+00:00",
-   "locked_at": "2026-12-14T23:01:11+00:00",
+   "locked_at": "2026-12-14T23:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-14T23:01:01Z",
+   "injuries_timestamp": "2026-12-14T23:30:58Z",
    "neutral": false,
    "p_home": 0.343,
    "margin_home": -4.7,
    "home": {
     "team": "UTA",
     "elo": 1370.2,
-    "elo_today": 1363.0,
-    "pulse": 26.3,
+    "elo_today": 1363.3,
+    "pulse": 26.4,
     "tier": "Kritický",
     "normal_tier": "Kritický",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -134.8,
-     "roster": -9.2,
+     "roster": -9.0,
      "players": 0.0,
      "fatigue": 2.0
     },
@@ -588,7 +588,7 @@
    "away": {
     "team": "MIN",
     "elo": 1631.2,
-    "elo_today": 1573.4,
+    "elo_today": 1573.6,
     "pulse": 61.4,
     "tier": "Stabilný",
     "normal_tier": "Silný",
@@ -596,7 +596,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 126.2,
-     "roster": -1.4,
+     "roster": -1.2,
      "players": -29.2,
      "fatigue": -27.3
     },
@@ -620,16 +620,16 @@
    "game_id": "0022600365",
    "kind": "regular",
    "tipoff_utc": "2026-12-15 03:00:00+00:00",
-   "locked_at": "2026-12-14T23:01:11+00:00",
+   "locked_at": "2026-12-14T23:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-14T23:01:01Z",
+   "injuries_timestamp": "2026-12-14T23:30:58Z",
    "neutral": false,
    "p_home": 0.746,
    "margin_home": 7.8,
    "home": {
     "team": "LAL",
     "elo": 1609.7,
-    "elo_today": 1469.0,
+    "elo_today": 1469.3,
     "pulse": 44.0,
     "tier": "Oslabený",
     "normal_tier": "Stabilný",
@@ -637,7 +637,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 104.7,
-     "roster": 62.3,
+     "roster": 62.5,
      "players": -206.9,
      "fatigue": 4.0
     },
@@ -648,14 +648,14 @@
      ],
      [
       "Sila súpisky",
-      62
+      63
      ]
     ]
    },
    "away": {
     "team": "NOP",
     "elo": 1369.0,
-    "elo_today": 1329.6,
+    "elo_today": 1329.9,
     "pulse": 20.8,
     "tier": "Kritický",
     "normal_tier": "Kritický",
@@ -663,7 +663,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": -136.0,
-     "roster": -3.7,
+     "roster": -3.4,
      "players": 0.0,
      "fatigue": -35.7
     },
