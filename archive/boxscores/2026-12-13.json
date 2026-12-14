@@ -642,6 +642,193 @@
      }
     ]
    }
+  },
+  "0022600352": {
+   "game_id": "0022600352",
+   "espn_id": "401910101",
+   "date": "2026-12-13",
+   "kind": "regular",
+   "home": "CHI",
+   "away": "HOU",
+   "pts_home": 115,
+   "pts_away": 107,
+   "box": {
+    "HOU": [
+     {
+      "player": "Amen Thompson",
+      "min": 38,
+      "pts": 31,
+      "reb": 7,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Kevin Durant",
+      "min": 38,
+      "pts": 26,
+      "reb": 3,
+      "ast": 6,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Jabari Smith Jr.",
+      "min": 34,
+      "pts": 9,
+      "reb": 9,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Fred VanVleet",
+      "min": 34,
+      "pts": 3,
+      "reb": 1,
+      "ast": 7,
+      "blk": 0,
+      "stl": 5
+     },
+     {
+      "player": "Alperen Sengun",
+      "min": 33,
+      "pts": 18,
+      "reb": 8,
+      "ast": 11,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Tari Eason",
+      "min": 23,
+      "pts": 10,
+      "reb": 4,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Marcus Smart",
+      "min": 23,
+      "pts": 10,
+      "reb": 3,
+      "ast": 3,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Reed Sheppard",
+      "min": 13,
+      "pts": 0,
+      "reb": 0,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Clint Capela",
+      "min": 4,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 2,
+      "stl": 0
+     }
+    ],
+    "CHI": [
+     {
+      "player": "Matas Buzelis",
+      "min": 37,
+      "pts": 18,
+      "reb": 8,
+      "ast": 2,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Jordan Hawkins",
+      "min": 28,
+      "pts": 19,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Isaac Okoro",
+      "min": 28,
+      "pts": 18,
+      "reb": 7,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Josh Giddey",
+      "min": 26,
+      "pts": 9,
+      "reb": 3,
+      "ast": 11,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Tre Jones",
+      "min": 25,
+      "pts": 11,
+      "reb": 0,
+      "ast": 5,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Nic Claxton",
+      "min": 24,
+      "pts": 15,
+      "reb": 5,
+      "ast": 0,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Jalen Smith",
+      "min": 24,
+      "pts": 4,
+      "reb": 10,
+      "ast": 4,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Buddy Hield",
+      "min": 18,
+      "pts": 14,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Patrick Williams",
+      "min": 16,
+      "pts": 3,
+      "reb": 0,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Noa Essengue",
+      "min": 15,
+      "pts": 4,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     }
+    ]
+   }
   }
  }
 }
