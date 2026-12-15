@@ -2,7 +2,7 @@
 
 Tipy zamknuté pred začiatkom zápasu (`team_pulse.nhl.predict`), vyhodnotené po zápase. Model Elo + únava, v teste 2023/24 – 2025/26 mal presnosť 57,6 %.
 
-**Spolu: 254 z 441 (57,6 %), log loss 0,6631**
+**Spolu: 256 z 446 (57,4 %), log loss 0,6644**
 
 ## Po dňoch
 
@@ -68,14 +68,16 @@ Tipy zamknuté pred začiatkom zápasu (`team_pulse.nhl.predict`), vyhodnotené 
 | 11. 12.     |        4 |            2 | 50,0 %     |
 | 12. 12.     |       13 |            6 | 46,2 %     |
 | 13. 12.     |        4 |            3 | 75,0 %     |
+| 14. 12.     |        5 |            2 | 40,0 %     |
 
-## Posledný deň (13. 12.)
+## Posledný deň (14. 12.)
 
 Výsledok je hostia : domáci, pp = po predĺžení, sn = po nájazdoch.
 
 | zápas     | tip   | šanca   | výsledok   |    |
 |:----------|:------|:--------|:-----------|:---|
-| BOS @ CAR | CAR   | 73 %    | 1:4        | ✅  |
-| CBJ @ NYR | NYR   | 59 %    | 1:2        | ✅  |
-| ANA @ TOR | TOR   | 54 %    | 4:3        | ❌  |
-| TBL @ STL | TBL   | 52 %    | 7:2        | ✅  |
+| BUF @ OTT | OTT   | 58 %    | 4:3 pp     | ❌  |
+| FLA @ PHI | FLA   | 55 %    | 3:4 sn     | ❌  |
+| EDM @ MTL | MTL   | 50 %    | 1:4        | ✅  |
+| UTA @ COL | COL   | 66 %    | 3:2 pp     | ❌  |
+| VAN @ SJS | SJS   | 61 %    | 2:5        | ✅  |
