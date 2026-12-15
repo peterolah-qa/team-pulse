@@ -5,16 +5,16 @@
    "game_id": "0022600366",
    "kind": "regular",
    "tipoff_utc": "2026-12-16 01:00:00+00:00",
-   "locked_at": "2026-12-15T02:01:14+00:00",
+   "locked_at": "2026-12-15T02:31:08+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-15T02:01:05Z",
+   "injuries_timestamp": "2026-12-15T02:31:00Z",
    "neutral": false,
    "p_home": 0.266,
    "margin_home": -7.3,
    "home": {
     "team": "CLE",
     "elo": 1470.4,
-    "elo_today": 1484.9,
+    "elo_today": 1485.4,
     "pulse": 46.7,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
@@ -22,21 +22,21 @@
     "confidence": "vysoká",
     "layers": {
      "strength": -34.6,
-     "roster": 11.5,
+     "roster": 12.0,
      "players": 0.0,
      "fatigue": 3.0
     },
     "reasons": [
      [
       "Sila súpisky",
-      11
+      12
      ]
     ]
    },
    "away": {
     "team": "SAS",
     "elo": 1721.5,
-    "elo_today": 1769.4,
+    "elo_today": 1769.9,
     "pulse": 94.1,
     "tier": "Silný",
     "normal_tier": "Silný",
@@ -44,14 +44,14 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 216.5,
-     "roster": 48.0,
+     "roster": 48.5,
      "players": -7.0,
      "fatigue": 6.9
     },
     "reasons": [
      [
       "Sila súpisky",
-      48
+      49
      ]
     ]
    }

@@ -1,0 +1,255 @@
+{
+ "date": "2026-12-14",
+ "games": {
+  "0022600357": {
+   "game_id": "0022600357",
+   "espn_id": "401910106",
+   "date": "2026-12-14",
+   "kind": "regular",
+   "home": "ORL",
+   "away": "PHI",
+   "pts_home": 133,
+   "pts_away": 101,
+   "box": {
+    "PHI": [
+     {
+      "player": "VJ Edgecombe",
+      "min": 34,
+      "pts": 5,
+      "reb": 3,
+      "ast": 4,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Tyrese Maxey",
+      "min": 31,
+      "pts": 15,
+      "reb": 3,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Joel Embiid",
+      "min": 29,
+      "pts": 26,
+      "reb": 9,
+      "ast": 4,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "LeBron James",
+      "min": 29,
+      "pts": 14,
+      "reb": 1,
+      "ast": 6,
+      "blk": 1,
+      "stl": 3
+     },
+     {
+      "player": "Kentavious Caldwell-Pope",
+      "min": 25,
+      "pts": 6,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Anfernee Simons",
+      "min": 20,
+      "pts": 8,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Labaron Philon Jr.",
+      "min": 14,
+      "pts": 7,
+      "reb": 0,
+      "ast": 2,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Dominick Barlow",
+      "min": 14,
+      "pts": 6,
+      "reb": 2,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Adem Bona",
+      "min": 14,
+      "pts": 2,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Justin Edwards",
+      "min": 12,
+      "pts": 6,
+      "reb": 0,
+      "ast": 1,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Jabari Walker",
+      "min": 9,
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Caleb Love",
+      "min": 9,
+      "pts": 3,
+      "reb": 0,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Tacko Fall",
+      "min": 2,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     }
+    ],
+    "ORL": [
+     {
+      "player": "Tristan da Silva",
+      "min": 33,
+      "pts": 17,
+      "reb": 5,
+      "ast": 5,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jalen Suggs",
+      "min": 31,
+      "pts": 26,
+      "reb": 10,
+      "ast": 7,
+      "blk": 1,
+      "stl": 3
+     },
+     {
+      "player": "Anthony Black",
+      "min": 31,
+      "pts": 26,
+      "reb": 3,
+      "ast": 8,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Desmond Bane",
+      "min": 28,
+      "pts": 18,
+      "reb": 3,
+      "ast": 4,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Goga Bitadze",
+      "min": 28,
+      "pts": 16,
+      "reb": 7,
+      "ast": 4,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Wendell Carter Jr.",
+      "min": 26,
+      "pts": 7,
+      "reb": 7,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Kevin Porter Jr.",
+      "min": 21,
+      "pts": 10,
+      "reb": 5,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Nikola Vucevic",
+      "min": 13,
+      "pts": 4,
+      "reb": 5,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jevon Carter",
+      "min": 12,
+      "pts": 2,
+      "reb": 1,
+      "ast": 3,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Jase Richardson",
+      "min": 4,
+      "pts": 4,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Jamal Cain",
+      "min": 4,
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Colin Castleton",
+      "min": 4,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Alex Morales",
+      "min": 4,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
+  }
+ }
+}
