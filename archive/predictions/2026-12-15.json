@@ -5,46 +5,50 @@
    "game_id": "0022600366",
    "kind": "regular",
    "tipoff_utc": "2026-12-16 01:00:00+00:00",
-   "locked_at": "2026-12-15T17:31:00+00:00",
+   "locked_at": "2026-12-15T18:01:11+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-15T17:30:52Z",
+   "injuries_timestamp": "2026-12-15T18:01:03Z",
    "neutral": false,
-   "p_home": 0.266,
-   "margin_home": -7.3,
+   "p_home": 0.255,
+   "margin_home": -7.7,
    "home": {
     "team": "CLE",
     "elo": 1470.4,
-    "elo_today": 1486.4,
-    "pulse": 46.9,
+    "elo_today": 1476.0,
+    "pulse": 45.2,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
     "dropped": false,
-    "confidence": "vysoká",
+    "confidence": "stredná",
     "layers": {
      "strength": -34.6,
-     "roster": 13.0,
-     "players": 0.0,
+     "roster": 13.3,
+     "players": -10.7,
      "fatigue": 3.0
     },
     "reasons": [
      [
       "Sila súpisky",
       13
+     ],
+     [
+      "Bez Evan Mobley (?)",
+      -11
      ]
     ]
    },
    "away": {
     "team": "SAS",
     "elo": 1721.5,
-    "elo_today": 1770.9,
-    "pulse": 94.3,
+    "elo_today": 1771.2,
+    "pulse": 94.4,
     "tier": "Silný",
     "normal_tier": "Silný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 216.5,
-     "roster": 49.6,
+     "roster": 49.8,
      "players": -7.0,
      "fatigue": 6.9
     },
@@ -60,24 +64,24 @@
    "game_id": "0022600367",
    "kind": "regular",
    "tipoff_utc": "2026-12-16 04:00:00+00:00",
-   "locked_at": "2026-12-15T17:31:00+00:00",
+   "locked_at": "2026-12-15T18:01:11+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-15T17:30:52Z",
+   "injuries_timestamp": "2026-12-15T18:01:03Z",
    "neutral": false,
    "p_home": 0.511,
    "margin_home": 0.3,
    "home": {
     "team": "POR",
     "elo": 1540.5,
-    "elo_today": 1535.7,
-    "pulse": 55.1,
+    "elo_today": 1536.0,
+    "pulse": 55.2,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 35.5,
-     "roster": 18.3,
+     "roster": 18.6,
      "players": -26.1,
      "fatigue": 3.0
     },
@@ -88,14 +92,14 @@
      ],
      [
       "Sila súpisky",
-      18
+      19
      ]
     ]
    },
    "away": {
     "team": "DEN",
     "elo": 1528.6,
-    "elo_today": 1604.9,
+    "elo_today": 1605.2,
     "pulse": 66.7,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
@@ -103,7 +107,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 23.6,
-     "roster": 63.9,
+     "roster": 64.2,
      "players": 0.0,
      "fatigue": 12.4
     },
