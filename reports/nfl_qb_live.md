@@ -2,9 +2,9 @@
 
 Model `nfl-elo-qb-v1` (Elo z G0-NFL + náhradník quarterback −65 Elo), tipy zamknuté pred výkopom (`team_pulse.nfl.predict`), výsledky z nflverse games.csv (zdroj nflverse / Lee Sharpe). Brána G2 2026-11-12 – 2027-01-10: log loss ≤ 0,6602 (`docs/gate-nfl-qb-G2.md`).
 
-Stav k 2026-12-14 00:52 UTC: zamknutých tipov 72, vyhodnotených 70, čaká na výsledok 2.
+Stav k 2026-12-15 06:36 UTC: zamknutých tipov 88, vyhodnotených 72, čaká na výsledok 16.
 
-**Spolu: 47 z 70 (67,1 %), log loss 0,5769, Brier 0,1990**
+**Spolu: 49 z 72 (68,1 %), log loss 0,5723, Brier 0,1967**
 
 ## Po týždňoch
 
@@ -14,7 +14,7 @@ Stav k 2026-12-14 00:52 UTC: zamknutých tipov 72, vyhodnotených 70, čaká na 
 |       11 |       13 |            9 | 69,2 %     | 0,5661     |
 |       12 |       16 |           11 | 68,8 %     | 0,5776     |
 |       13 |       14 |            9 | 64,3 %     | 0,6539     |
-|       14 |       13 |            9 | 69,2 %     | 0,5169     |
+|       14 |       15 |           11 | 73,3 %     | 0,5027     |
 
 ## Posledný týždeň (14.)
 
@@ -35,3 +35,5 @@ Výsledok je hostia : domáci.
 | LAC @ LV  | LV    | 59 %    | 41:18      | ❌  |
 | LA @ SF   | SF    | 69 %    | 12:27      | ✅  |
 | NYG @ SEA | SEA   | 75 %    | 10:38      | ✅  |
+| BUF @ GB  | BUF   | 64 %    | 40:37      | ✅  |
+| PIT @ JAX | JAX   | 69 %    | 9:27       | ✅  |

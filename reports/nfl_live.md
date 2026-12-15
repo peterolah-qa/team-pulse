@@ -2,9 +2,9 @@
 
 Model `nfl-elo-v1` (Elo z brány G0-NFL: K 20, výhoda domáceho 48, prenos 0,6), tipy zamknuté pred výkopom (`team_pulse.nfl.predict`), výsledky z nflverse games.csv (zdroj nflverse / Lee Sharpe). Brána G2 2026-10-29 – 2027-01-10: log loss ≤ 0,6620 (`docs/gate-nfl-G2.md`).
 
-Stav k 2026-12-14 00:52 UTC: zamknutých tipov 101, vyhodnotených 99, čaká na výsledok 2.
+Stav k 2026-12-15 06:36 UTC: zamknutých tipov 117, vyhodnotených 101, čaká na výsledok 16.
 
-**Spolu: 66 z 99 (66,7 %), log loss 0,5585, Brier 0,1900**
+**Spolu: 68 z 101 (67,3 %), log loss 0,5568, Brier 0,1891**
 
 ## Po týždňoch
 
@@ -16,7 +16,7 @@ Stav k 2026-12-14 00:52 UTC: zamknutých tipov 101, vyhodnotených 99, čaká na
 |       11 |       13 |            9 | 69,2 %     | 0,5486     |
 |       12 |       16 |           10 | 62,5 %     | 0,5828     |
 |       13 |       14 |            9 | 64,3 %     | 0,5999     |
-|       14 |       13 |            7 | 53,8 %     | 0,5400     |
+|       14 |       15 |            9 | 60,0 %     | 0,5316     |
 
 ## Posledný týždeň (14.)
 
@@ -37,3 +37,5 @@ Výsledok je hostia : domáci.
 | LAC @ LV  | LV    | 67 %    | 41:18      | ❌  |
 | LA @ SF   | SF    | 69 %    | 12:27      | ✅  |
 | NYG @ SEA | SEA   | 75 %    | 10:38      | ✅  |
+| BUF @ GB  | BUF   | 64 %    | 40:37      | ✅  |
+| PIT @ JAX | JAX   | 60 %    | 9:27       | ✅  |
