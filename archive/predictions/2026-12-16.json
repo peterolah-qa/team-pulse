@@ -5,9 +5,9 @@
    "game_id": "0022600368",
    "kind": "regular",
    "tipoff_utc": "2026-12-17 00:00:00+00:00",
-   "locked_at": "2026-12-16T00:01:14+00:00",
+   "locked_at": "2026-12-16T00:31:04+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-16T00:01:12Z",
+   "injuries_timestamp": "2026-12-16T00:31:01Z",
    "neutral": false,
    "p_home": 0.888,
    "margin_home": 15.0,
@@ -55,9 +55,9 @@
    "game_id": "0022600369",
    "kind": "regular",
    "tipoff_utc": "2026-12-17 00:00:00+00:00",
-   "locked_at": "2026-12-16T00:01:14+00:00",
+   "locked_at": "2026-12-16T00:31:04+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-16T00:01:12Z",
+   "injuries_timestamp": "2026-12-16T00:31:01Z",
    "neutral": false,
    "p_home": 0.609,
    "margin_home": 3.2,
@@ -110,9 +110,9 @@
    "game_id": "0022600370",
    "kind": "regular",
    "tipoff_utc": "2026-12-17 00:00:00+00:00",
-   "locked_at": "2026-12-16T00:01:14+00:00",
+   "locked_at": "2026-12-16T00:31:04+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-16T00:01:12Z",
+   "injuries_timestamp": "2026-12-16T00:31:01Z",
    "neutral": false,
    "p_home": 0.682,
    "margin_home": 5.5,
@@ -164,9 +164,9 @@
    "game_id": "0022600371",
    "kind": "regular",
    "tipoff_utc": "2026-12-17 00:00:00+00:00",
-   "locked_at": "2026-12-16T00:01:14+00:00",
+   "locked_at": "2026-12-16T00:31:04+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-16T00:01:12Z",
+   "injuries_timestamp": "2026-12-16T00:31:01Z",
    "neutral": false,
    "p_home": 0.512,
    "margin_home": 0.3,
@@ -227,9 +227,9 @@
    "game_id": "0022600372",
    "kind": "regular",
    "tipoff_utc": "2026-12-17 00:00:00+00:00",
-   "locked_at": "2026-12-16T00:01:14+00:00",
+   "locked_at": "2026-12-16T00:31:04+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-16T00:01:12Z",
+   "injuries_timestamp": "2026-12-16T00:31:01Z",
    "neutral": false,
    "p_home": 0.676,
    "margin_home": 5.3,
@@ -282,6 +282,132 @@
      [
       "Bez Evan Mobley (?)",
       -10
+     ]
+    ]
+   }
+  },
+  "0022600373": {
+   "game_id": "0022600373",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-17 00:30:00+00:00",
+   "locked_at": "2026-12-16T00:31:04+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-16T00:31:01Z",
+   "neutral": false,
+   "p_home": 0.419,
+   "margin_home": -2.4,
+   "home": {
+    "team": "BKN",
+    "elo": 1382.5,
+    "elo_today": 1357.4,
+    "pulse": 25.4,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -122.5,
+     "roster": -22.5,
+     "players": 0.0,
+     "fatigue": -2.6
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      -22
+     ]
+    ]
+   },
+   "away": {
+    "team": "DAL",
+    "elo": 1500.1,
+    "elo_today": 1502.4,
+    "pulse": 49.6,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "nízka",
+    "layers": {
+     "strength": -4.9,
+     "roster": 14.1,
+     "players": -18.5,
+     "fatigue": 6.7
+    },
+    "reasons": [
+     [
+      "Bez Kyrie Irving (?)",
+      -19
+     ],
+     [
+      "Sila súpisky",
+      14
+     ]
+    ]
+   }
+  },
+  "0022600374": {
+   "game_id": "0022600374",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-17 00:30:00+00:00",
+   "locked_at": "2026-12-16T00:31:04+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-16T00:31:01Z",
+   "neutral": false,
+   "p_home": 0.357,
+   "margin_home": -4.3,
+   "home": {
+    "team": "TOR",
+    "elo": 1494.8,
+    "elo_today": 1507.0,
+    "pulse": 50.3,
+    "tier": "Stabilný",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -10.2,
+     "roster": 52.5,
+     "players": -37.9,
+     "fatigue": -2.3
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      52
+     ],
+     [
+      "Bez Kawhi Leonard",
+      -38
+     ]
+    ]
+   },
+   "away": {
+    "team": "SAS",
+    "elo": 1721.5,
+    "elo_today": 1705.3,
+    "pulse": 83.4,
+    "tier": "Silný",
+    "normal_tier": "Silný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 216.5,
+     "roster": 45.4,
+     "players": -14.0,
+     "fatigue": -47.5
+    },
+    "reasons": [
+     [
+      "2. zápas za 2 dni",
+      -49
+     ],
+     [
+      "Sila súpisky",
+      45
+     ],
+     [
+      "Bez Dylan Harper",
+      -14
      ]
     ]
    }
