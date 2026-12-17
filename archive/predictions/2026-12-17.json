@@ -1,0 +1,131 @@
+{
+ "date": "2026-12-17",
+ "games": {
+  "0022600381": {
+   "game_id": "0022600381",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-18 00:00:00+00:00",
+   "locked_at": "2026-12-17T00:01:23+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-17T00:01:16Z",
+   "neutral": false,
+   "p_home": 0.449,
+   "margin_home": -1.5,
+   "home": {
+    "team": "IND",
+    "elo": 1452.6,
+    "elo_today": 1415.3,
+    "pulse": 35.1,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -52.4,
+     "roster": 4.7,
+     "players": 0.0,
+     "fatigue": -42.0
+    },
+    "reasons": [
+     [
+      "2. zápas za 2 dni",
+      -43
+     ]
+    ]
+   },
+   "away": {
+    "team": "POR",
+    "elo": 1527.7,
+    "elo_today": 1535.7,
+    "pulse": 55.1,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 22.7,
+     "roster": 15.0,
+     "players": -21.6,
+     "fatigue": 14.6
+    },
+    "reasons": [
+     [
+      "Bez Damian Lillard, Jrue Holiday",
+      -22
+     ],
+     [
+      "Sila súpisky",
+      15
+     ],
+     [
+      "Posun na východ o 3 h",
+      13
+     ]
+    ]
+   }
+  },
+  "0022600382": {
+   "game_id": "0022600382",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-18 00:00:00+00:00",
+   "locked_at": "2026-12-17T00:01:23+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-17T00:01:16Z",
+   "neutral": false,
+   "p_home": 0.703,
+   "margin_home": 6.2,
+   "home": {
+    "team": "PHI",
+    "elo": 1515.9,
+    "elo_today": 1562.0,
+    "pulse": 59.5,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 10.9,
+     "roster": 64.2,
+     "players": -23.6,
+     "fatigue": 5.5
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      64
+     ],
+     [
+      "Bez Jaylen Brown",
+      -24
+     ]
+    ]
+   },
+   "away": {
+    "team": "DAL",
+    "elo": 1500.1,
+    "elo_today": 1466.9,
+    "pulse": 43.7,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -4.9,
+     "roster": 14.3,
+     "players": 0.0,
+     "fatigue": -47.5
+    },
+    "reasons": [
+     [
+      "2. zápas za 2 dni",
+      -49
+     ],
+     [
+      "Sila súpisky",
+      14
+     ]
+    ]
+   }
+  }
+ }
+}
