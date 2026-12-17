@@ -5,46 +5,50 @@
    "game_id": "0022600381",
    "kind": "regular",
    "tipoff_utc": "2026-12-18 00:00:00+00:00",
-   "locked_at": "2026-12-17T01:31:01+00:00",
+   "locked_at": "2026-12-17T02:01:21+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-17T01:31:00Z",
+   "injuries_timestamp": "2026-12-17T02:01:19Z",
    "neutral": false,
-   "p_home": 0.449,
-   "margin_home": -1.5,
+   "p_home": 0.424,
+   "margin_home": -2.2,
    "home": {
     "team": "IND",
     "elo": 1452.6,
-    "elo_today": 1412.4,
-    "pulse": 34.6,
-    "tier": "Oslabený",
+    "elo_today": 1392.4,
+    "pulse": 31.2,
+    "tier": "Kritický",
     "normal_tier": "Oslabený",
-    "dropped": false,
-    "confidence": "vysoká",
+    "dropped": true,
+    "confidence": "nízka",
     "layers": {
      "strength": -52.4,
-     "roster": 1.8,
-     "players": 0.0,
+     "roster": 2.3,
+     "players": -20.5,
      "fatigue": -42.0
     },
     "reasons": [
      [
       "2. zápas za 2 dni",
       -43
+     ],
+     [
+      "Bez Tyrese Haliburton (?)",
+      -21
      ]
     ]
    },
    "away": {
     "team": "POR",
     "elo": 1527.7,
-    "elo_today": 1532.8,
-    "pulse": 54.6,
+    "elo_today": 1533.3,
+    "pulse": 54.7,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 22.7,
-     "roster": 12.1,
+     "roster": 12.6,
      "players": -21.6,
      "fatigue": 14.6
     },
@@ -59,7 +63,7 @@
      ],
      [
       "Sila súpisky",
-      12
+      13
      ]
     ]
    }
@@ -68,31 +72,31 @@
    "game_id": "0022600382",
    "kind": "regular",
    "tipoff_utc": "2026-12-18 00:00:00+00:00",
-   "locked_at": "2026-12-17T01:31:01+00:00",
+   "locked_at": "2026-12-17T02:01:21+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-17T01:31:00Z",
+   "injuries_timestamp": "2026-12-17T02:01:19Z",
    "neutral": false,
    "p_home": 0.703,
    "margin_home": 6.2,
    "home": {
     "team": "PHI",
     "elo": 1515.9,
-    "elo_today": 1559.1,
-    "pulse": 59.0,
+    "elo_today": 1559.6,
+    "pulse": 59.1,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 10.9,
-     "roster": 61.2,
+     "roster": 61.7,
      "players": -23.6,
      "fatigue": 5.5
     },
     "reasons": [
      [
       "Sila súpisky",
-      61
+      62
      ],
      [
       "Bez Jaylen Brown",
@@ -103,7 +107,7 @@
    "away": {
     "team": "DAL",
     "elo": 1500.1,
-    "elo_today": 1464.0,
+    "elo_today": 1464.5,
     "pulse": 43.2,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
@@ -111,7 +115,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": -4.9,
-     "roster": 11.4,
+     "roster": 11.8,
      "players": 0.0,
      "fatigue": -47.5
     },
@@ -122,7 +126,74 @@
      ],
      [
       "Sila súpisky",
-      11
+      12
+     ]
+    ]
+   }
+  },
+  "0022600383": {
+   "game_id": "0022600383",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-18 02:00:00+00:00",
+   "locked_at": "2026-12-17T02:01:21+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-17T02:01:19Z",
+   "neutral": false,
+   "p_home": 0.734,
+   "margin_home": 7.3,
+   "home": {
+    "team": "DEN",
+    "elo": 1541.5,
+    "elo_today": 1589.3,
+    "pulse": 64.1,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 36.5,
+     "roster": 57.7,
+     "players": 0.0,
+     "fatigue": -9.9
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      58
+     ],
+     [
+      "Posun na východ o 1 h",
+      -15
+     ]
+    ]
+   },
+   "away": {
+    "team": "ATL",
+    "elo": 1563.2,
+    "elo_today": 1462.5,
+    "pulse": 42.9,
+    "tier": "Oslabený",
+    "normal_tier": "Stabilný",
+    "dropped": true,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 58.2,
+     "roster": -9.2,
+     "players": -63.6,
+     "fatigue": -28.0
+    },
+    "reasons": [
+     [
+      "Bez Jalen Johnson",
+      -64
+     ],
+     [
+      "Hrá vo výške",
+      -40
+     ],
+     [
+      "3. zápas výjazdu",
+      14
      ]
     ]
    }
