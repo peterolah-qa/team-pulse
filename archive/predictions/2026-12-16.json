@@ -639,57 +639,53 @@
    "game_id": "0022600379",
    "kind": "regular",
    "tipoff_utc": "2026-12-17 01:30:00+00:00",
-   "locked_at": "2026-12-17T00:30:59+00:00",
+   "locked_at": "2026-12-17T01:01:22+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-17T00:30:51Z",
+   "injuries_timestamp": "2026-12-17T01:01:19Z",
    "neutral": false,
-   "p_home": 0.871,
-   "margin_home": 13.8,
+   "p_home": 0.897,
+   "margin_home": 15.7,
    "home": {
     "team": "HOU",
     "elo": 1630.8,
-    "elo_today": 1622.6,
-    "pulse": 69.6,
-    "tier": "Stabilný",
+    "elo_today": 1673.1,
+    "pulse": 78.0,
+    "tier": "Silný",
     "normal_tier": "Silný",
     "dropped": false,
-    "confidence": "nízka",
+    "confidence": "vysoká",
     "layers": {
      "strength": 125.8,
-     "roster": 48.0,
-     "players": -52.2,
+     "roster": 46.2,
+     "players": 0.0,
      "fatigue": -4.0
     },
     "reasons": [
      [
-      "Bez Alperen Sengun (?)",
-      -52
-     ],
-     [
       "Sila súpisky",
-      48
+      46
      ]
     ]
    },
    "away": {
     "team": "MIL",
     "elo": 1330.5,
-    "elo_today": 1315.1,
-    "pulse": 18.4,
+    "elo_today": 1313.4,
+    "pulse": 18.1,
     "tier": "Kritický",
     "normal_tier": "Kritický",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -174.5,
-     "roster": -29.4,
+     "roster": -31.2,
      "players": 0.0,
      "fatigue": 14.1
     },
     "reasons": [
      [
       "Sila súpisky",
-      -29
+      -31
      ],
      [
       "3. zápas výjazdu",
@@ -702,24 +698,24 @@
    "game_id": "0022600380",
    "kind": "regular",
    "tipoff_utc": "2026-12-17 02:30:00+00:00",
-   "locked_at": "2026-12-17T00:30:59+00:00",
+   "locked_at": "2026-12-17T01:01:22+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-17T00:30:51Z",
+   "injuries_timestamp": "2026-12-17T01:01:19Z",
    "neutral": false,
-   "p_home": 0.604,
-   "margin_home": 3.0,
+   "p_home": 0.498,
+   "margin_home": -0.1,
    "home": {
     "team": "MIN",
     "elo": 1634.0,
-    "elo_today": 1600.8,
-    "pulse": 66.0,
+    "elo_today": 1599.0,
+    "pulse": 65.7,
     "tier": "Stabilný",
     "normal_tier": "Silný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 129.0,
-     "roster": -4.0,
+     "roster": -5.8,
      "players": -19.3,
      "fatigue": -9.8
     },
@@ -737,26 +733,22 @@
    "away": {
     "team": "LAL",
     "elo": 1611.8,
-    "elo_today": 1594.6,
-    "pulse": 64.9,
-    "tier": "Stabilný",
+    "elo_today": 1680.1,
+    "pulse": 79.2,
+    "tier": "Silný",
     "normal_tier": "Stabilný",
     "dropped": false,
-    "confidence": "nízka",
+    "confidence": "vysoká",
     "layers": {
      "strength": 106.8,
-     "roster": 59.3,
-     "players": -87.3,
+     "roster": 57.5,
+     "players": 0.0,
      "fatigue": 10.8
     },
     "reasons": [
      [
-      "Bez Luka Dončić (?)",
-      -87
-     ],
-     [
       "Sila súpisky",
-      59
+      57
      ]
     ]
    }

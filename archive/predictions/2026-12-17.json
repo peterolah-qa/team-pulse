@@ -5,24 +5,24 @@
    "game_id": "0022600381",
    "kind": "regular",
    "tipoff_utc": "2026-12-18 00:00:00+00:00",
-   "locked_at": "2026-12-17T00:30:59+00:00",
+   "locked_at": "2026-12-17T01:01:22+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-17T00:30:51Z",
+   "injuries_timestamp": "2026-12-17T01:01:19Z",
    "neutral": false,
    "p_home": 0.449,
    "margin_home": -1.5,
    "home": {
     "team": "IND",
     "elo": 1452.6,
-    "elo_today": 1414.2,
-    "pulse": 34.9,
+    "elo_today": 1412.4,
+    "pulse": 34.6,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -52.4,
-     "roster": 3.5,
+     "roster": 1.8,
      "players": 0.0,
      "fatigue": -42.0
     },
@@ -36,15 +36,15 @@
    "away": {
     "team": "POR",
     "elo": 1527.7,
-    "elo_today": 1534.6,
-    "pulse": 54.9,
+    "elo_today": 1532.8,
+    "pulse": 54.6,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 22.7,
-     "roster": 13.9,
+     "roster": 12.1,
      "players": -21.6,
      "fatigue": 14.6
     },
@@ -54,12 +54,12 @@
       -22
      ],
      [
-      "Sila súpisky",
-      14
-     ],
-     [
       "Posun na východ o 3 h",
       13
+     ],
+     [
+      "Sila súpisky",
+      12
      ]
     ]
    }
@@ -68,31 +68,31 @@
    "game_id": "0022600382",
    "kind": "regular",
    "tipoff_utc": "2026-12-18 00:00:00+00:00",
-   "locked_at": "2026-12-17T00:30:59+00:00",
+   "locked_at": "2026-12-17T01:01:22+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-17T00:30:51Z",
+   "injuries_timestamp": "2026-12-17T01:01:19Z",
    "neutral": false,
    "p_home": 0.703,
    "margin_home": 6.2,
    "home": {
     "team": "PHI",
     "elo": 1515.9,
-    "elo_today": 1560.8,
-    "pulse": 59.3,
+    "elo_today": 1559.1,
+    "pulse": 59.0,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 10.9,
-     "roster": 63.0,
+     "roster": 61.2,
      "players": -23.6,
      "fatigue": 5.5
     },
     "reasons": [
      [
       "Sila súpisky",
-      63
+      61
      ],
      [
       "Bez Jaylen Brown",
@@ -103,15 +103,15 @@
    "away": {
     "team": "DAL",
     "elo": 1500.1,
-    "elo_today": 1465.8,
-    "pulse": 43.5,
+    "elo_today": 1464.0,
+    "pulse": 43.2,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -4.9,
-     "roster": 13.1,
+     "roster": 11.4,
      "players": 0.0,
      "fatigue": -47.5
     },
@@ -122,7 +122,7 @@
      ],
      [
       "Sila súpisky",
-      13
+      11
      ]
     ]
    }
