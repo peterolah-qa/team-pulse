@@ -1,6 +1,211 @@
 {
  "date": "2026-12-17",
  "games": {
+  "0022600381": {
+   "game_id": "0022600381",
+   "espn_id": "401910130",
+   "date": "2026-12-17",
+   "kind": "regular",
+   "home": "IND",
+   "away": "POR",
+   "pts_home": 100,
+   "pts_away": 108,
+   "box": {
+    "POR": [
+     {
+      "player": "Toumani Camara",
+      "min": 37,
+      "pts": 18,
+      "reb": 6,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Deni Avdija",
+      "min": 36,
+      "pts": 22,
+      "reb": 10,
+      "ast": 7,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Ja Morant",
+      "min": 36,
+      "pts": 21,
+      "reb": 5,
+      "ast": 13,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Jayson Kent",
+      "min": 34,
+      "pts": 14,
+      "reb": 4,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Donovan Clingan",
+      "min": 30,
+      "pts": 9,
+      "reb": 9,
+      "ast": 3,
+      "blk": 5,
+      "stl": 1
+     },
+     {
+      "player": "Sidy Cissoko",
+      "min": 27,
+      "pts": 8,
+      "reb": 4,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Scoot Henderson",
+      "min": 22,
+      "pts": 6,
+      "reb": 1,
+      "ast": 4,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Robert Williams III",
+      "min": 15,
+      "pts": 10,
+      "reb": 7,
+      "ast": 1,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Chris Youngblood",
+      "min": 2,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "IND": [
+     {
+      "player": "Andrew Nembhard",
+      "min": 37,
+      "pts": 10,
+      "reb": 5,
+      "ast": 9,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Pascal Siakam",
+      "min": 36,
+      "pts": 18,
+      "reb": 1,
+      "ast": 3,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Aaron Nesmith",
+      "min": 33,
+      "pts": 22,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Ivica Zubac",
+      "min": 28,
+      "pts": 16,
+      "reb": 10,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Jalen Slawson",
+      "min": 27,
+      "pts": 8,
+      "reb": 9,
+      "ast": 4,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Kelly Oubre Jr.",
+      "min": 24,
+      "pts": 9,
+      "reb": 3,
+      "ast": 0,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Obi Toppin",
+      "min": 21,
+      "pts": 9,
+      "reb": 1,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "T.J. McConnell",
+      "min": 16,
+      "pts": 6,
+      "reb": 1,
+      "ast": 3,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Jay Huff",
+      "min": 10,
+      "pts": 0,
+      "reb": 1,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Braden Smith",
+      "min": 6,
+      "pts": 0,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Kobe Brown",
+      "min": 1,
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jarace Walker",
+      "min": 1,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
+  },
   "0022600382": {
    "game_id": "0022600382",
    "espn_id": "401910131",
