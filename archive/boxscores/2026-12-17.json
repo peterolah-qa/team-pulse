@@ -410,6 +410,184 @@
      }
     ]
    }
+  },
+  "0022600383": {
+   "game_id": "0022600383",
+   "espn_id": "401910132",
+   "date": "2026-12-17",
+   "kind": "regular",
+   "home": "DEN",
+   "away": "ATL",
+   "pts_home": 115,
+   "pts_away": 122,
+   "box": {
+    "ATL": [
+     {
+      "player": "Kingston Flemings",
+      "min": 35,
+      "pts": 19,
+      "reb": 6,
+      "ast": 3,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Dyson Daniels",
+      "min": 35,
+      "pts": 12,
+      "reb": 11,
+      "ast": 8,
+      "blk": 0,
+      "stl": 5
+     },
+     {
+      "player": "Nickeil Alexander-Walker",
+      "min": 33,
+      "pts": 32,
+      "reb": 4,
+      "ast": 4,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Luguentz Dort",
+      "min": 33,
+      "pts": 11,
+      "reb": 5,
+      "ast": 4,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Onyeka Okongwu",
+      "min": 29,
+      "pts": 17,
+      "reb": 8,
+      "ast": 2,
+      "blk": 3,
+      "stl": 2
+     },
+     {
+      "player": "Corey Kispert",
+      "min": 25,
+      "pts": 16,
+      "reb": 4,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Zuby Ejiofor",
+      "min": 20,
+      "pts": 9,
+      "reb": 8,
+      "ast": 1,
+      "blk": 3,
+      "stl": 0
+     },
+     {
+      "player": "Jock Landale",
+      "min": 19,
+      "pts": 4,
+      "reb": 5,
+      "ast": 1,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Aaron Wiggins",
+      "min": 11,
+      "pts": 2,
+      "reb": 0,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     }
+    ],
+    "DEN": [
+     {
+      "player": "Jamal Murray",
+      "min": 39,
+      "pts": 33,
+      "reb": 5,
+      "ast": 10,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Nikola Jokic",
+      "min": 39,
+      "pts": 29,
+      "reb": 11,
+      "ast": 9,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Christian Braun",
+      "min": 33,
+      "pts": 6,
+      "reb": 3,
+      "ast": 3,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Trevon Brazile",
+      "min": 30,
+      "pts": 11,
+      "reb": 9,
+      "ast": 0,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Cameron Johnson",
+      "min": 27,
+      "pts": 8,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Julian Strawther",
+      "min": 22,
+      "pts": 10,
+      "reb": 1,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "DeMar DeRozan",
+      "min": 21,
+      "pts": 12,
+      "reb": 4,
+      "ast": 4,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Marvin Bagley III",
+      "min": 20,
+      "pts": 6,
+      "reb": 5,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Ryan Nembhard",
+      "min": 9,
+      "pts": 0,
+      "reb": 2,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
   }
  }
 }
