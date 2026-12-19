@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-20",
+ "games": {
+  "0022600400": {
+   "game_id": "0022600400",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-20 20:00:00+00:00",
+   "locked_at": "2026-12-19T20:01:10+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-19T20:01:06Z",
+   "neutral": false,
+   "p_home": 0.648,
+   "margin_home": 4.4,
+   "home": {
+    "team": "BKN",
+    "elo": 1371.6,
+    "elo_today": 1352.2,
+    "pulse": 24.5,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -133.4,
+     "roster": -21.4,
+     "players": 0.0,
+     "fatigue": 2.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      -21
+     ]
+    ]
+   },
+   "away": {
+    "team": "WAS",
+    "elo": 1341.7,
+    "elo_today": 1308.0,
+    "pulse": 17.2,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": false,
+    "confidence": "nízka",
+    "layers": {
+     "strength": -163.3,
+     "roster": 4.1,
+     "players": -42.5,
+     "fatigue": 4.7
+    },
+    "reasons": [
+     [
+      "Bez Anthony Davis (?)",
+      -43
+     ]
+    ]
+   }
+  }
+ }
+}
