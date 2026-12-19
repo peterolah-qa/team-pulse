@@ -5,9 +5,9 @@
    "game_id": "0022600400",
    "kind": "regular",
    "tipoff_utc": "2026-12-20 20:00:00+00:00",
-   "locked_at": "2026-12-19T20:31:06+00:00",
+   "locked_at": "2026-12-19T21:01:08+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-19T20:30:58Z",
+   "injuries_timestamp": "2026-12-19T21:01:03Z",
    "neutral": false,
    "p_home": 0.648,
    "margin_home": 4.4,
@@ -60,9 +60,9 @@
    "game_id": "0022600401",
    "kind": "regular",
    "tipoff_utc": "2026-12-20 20:30:00+00:00",
-   "locked_at": "2026-12-19T20:31:06+00:00",
+   "locked_at": "2026-12-19T21:01:08+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-19T20:30:58Z",
+   "injuries_timestamp": "2026-12-19T21:01:03Z",
    "neutral": false,
    "p_home": 0.299,
    "margin_home": -6.2,
@@ -111,6 +111,65 @@
      [
       "Sila súpisky",
       44
+     ]
+    ]
+   }
+  },
+  "0022600402": {
+   "game_id": "0022600402",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-20 21:00:00+00:00",
+   "locked_at": "2026-12-19T21:01:08+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-19T21:01:03Z",
+   "neutral": false,
+   "p_home": 0.556,
+   "margin_home": 1.6,
+   "home": {
+    "team": "MEM",
+    "elo": 1515.7,
+    "elo_today": 1486.1,
+    "pulse": 46.8,
+    "tier": "Oslabený",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 10.7,
+     "roster": -12.8,
+     "players": -18.9,
+     "fatigue": 2.0
+    },
+    "reasons": [
+     [
+      "Bez Cameron Boozer, Ty Jerome",
+      -19
+     ],
+     [
+      "Sila súpisky",
+      -13
+     ]
+    ]
+   },
+   "away": {
+    "team": "PHX",
+    "elo": 1512.2,
+    "elo_today": 1519.2,
+    "pulse": 52.4,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 7.2,
+     "roster": -6.2,
+     "players": 0.0,
+     "fatigue": 13.1
+    },
+    "reasons": [
+     [
+      "3. zápas výjazdu",
+      14
      ]
     ]
    }
