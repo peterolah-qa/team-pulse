@@ -5,46 +5,46 @@
    "game_id": "0022600400",
    "kind": "regular",
    "tipoff_utc": "2026-12-20 20:00:00+00:00",
-   "locked_at": "2026-12-19T20:01:10+00:00",
+   "locked_at": "2026-12-19T20:31:06+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-19T20:01:06Z",
+   "injuries_timestamp": "2026-12-19T20:30:58Z",
    "neutral": false,
    "p_home": 0.648,
    "margin_home": 4.4,
    "home": {
     "team": "BKN",
     "elo": 1371.6,
-    "elo_today": 1352.2,
-    "pulse": 24.5,
+    "elo_today": 1354.5,
+    "pulse": 24.9,
     "tier": "Kritický",
     "normal_tier": "Kritický",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -133.4,
-     "roster": -21.4,
+     "roster": -19.1,
      "players": 0.0,
      "fatigue": 2.0
     },
     "reasons": [
      [
       "Sila súpisky",
-      -21
+      -19
      ]
     ]
    },
    "away": {
     "team": "WAS",
     "elo": 1341.7,
-    "elo_today": 1308.0,
-    "pulse": 17.2,
+    "elo_today": 1310.3,
+    "pulse": 17.5,
     "tier": "Kritický",
     "normal_tier": "Kritický",
     "dropped": false,
     "confidence": "nízka",
     "layers": {
      "strength": -163.3,
-     "roster": 4.1,
+     "roster": 6.4,
      "players": -42.5,
      "fatigue": 4.7
     },
@@ -52,6 +52,65 @@
      [
       "Bez Anthony Davis (?)",
       -43
+     ]
+    ]
+   }
+  },
+  "0022600401": {
+   "game_id": "0022600401",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-20 20:30:00+00:00",
+   "locked_at": "2026-12-19T20:31:06+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-19T20:30:58Z",
+   "neutral": false,
+   "p_home": 0.299,
+   "margin_home": -6.2,
+   "home": {
+    "team": "TOR",
+    "elo": 1492.6,
+    "elo_today": 1455.9,
+    "pulse": 41.8,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "nízka",
+    "layers": {
+     "strength": -12.4,
+     "roster": 52.0,
+     "players": -90.7,
+     "fatigue": 2.0
+    },
+    "reasons": [
+     [
+      "Bez Kawhi Leonard, Scottie Barnes (?)",
+      -91
+     ],
+     [
+      "Sila súpisky",
+      52
+     ]
+    ]
+   },
+   "away": {
+    "team": "HOU",
+    "elo": 1650.8,
+    "elo_today": 1707.4,
+    "pulse": 83.7,
+    "tier": "Silný",
+    "normal_tier": "Silný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 145.8,
+     "roster": 44.3,
+     "players": 0.0,
+     "fatigue": 12.4
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      44
      ]
     ]
    }
