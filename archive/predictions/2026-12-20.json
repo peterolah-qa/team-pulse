@@ -5,46 +5,46 @@
    "game_id": "0022600400",
    "kind": "regular",
    "tipoff_utc": "2026-12-20 20:00:00+00:00",
-   "locked_at": "2026-12-19T21:26:32+00:00",
+   "locked_at": "2026-12-19T21:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-19T21:26:22Z",
+   "injuries_timestamp": "2026-12-19T21:30:59Z",
    "neutral": false,
    "p_home": 0.648,
    "margin_home": 4.4,
    "home": {
     "team": "BKN",
     "elo": 1371.6,
-    "elo_today": 1354.5,
-    "pulse": 24.9,
+    "elo_today": 1355.2,
+    "pulse": 25.0,
     "tier": "Kritický",
     "normal_tier": "Kritický",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -133.4,
-     "roster": -19.1,
+     "roster": -18.4,
      "players": 0.0,
      "fatigue": 2.0
     },
     "reasons": [
      [
       "Sila súpisky",
-      -19
+      -18
      ]
     ]
    },
    "away": {
     "team": "WAS",
     "elo": 1341.7,
-    "elo_today": 1310.3,
-    "pulse": 17.5,
+    "elo_today": 1310.9,
+    "pulse": 17.7,
     "tier": "Kritický",
     "normal_tier": "Kritický",
     "dropped": false,
     "confidence": "nízka",
     "layers": {
      "strength": -163.3,
-     "roster": 6.4,
+     "roster": 7.0,
      "players": -42.5,
      "fatigue": 4.7
     },
@@ -60,57 +60,57 @@
    "game_id": "0022600401",
    "kind": "regular",
    "tipoff_utc": "2026-12-20 20:30:00+00:00",
-   "locked_at": "2026-12-19T21:26:32+00:00",
+   "locked_at": "2026-12-19T21:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-19T21:26:22Z",
+   "injuries_timestamp": "2026-12-19T21:30:59Z",
    "neutral": false,
-   "p_home": 0.299,
-   "margin_home": -6.2,
+   "p_home": 0.247,
+   "margin_home": -8.0,
    "home": {
     "team": "TOR",
     "elo": 1492.6,
-    "elo_today": 1455.9,
-    "pulse": 41.8,
-    "tier": "Oslabený",
+    "elo_today": 1403.8,
+    "pulse": 33.1,
+    "tier": "Kritický",
     "normal_tier": "Oslabený",
-    "dropped": false,
-    "confidence": "nízka",
+    "dropped": true,
+    "confidence": "vysoká",
     "layers": {
      "strength": -12.4,
-     "roster": 52.0,
-     "players": -90.7,
+     "roster": 52.7,
+     "players": -143.4,
      "fatigue": 2.0
     },
     "reasons": [
      [
-      "Bez Kawhi Leonard, Scottie Barnes (?)",
-      -91
+      "Bez Kawhi Leonard, Scottie Barnes",
+      -143
      ],
      [
       "Sila súpisky",
-      52
+      53
      ]
     ]
    },
    "away": {
     "team": "HOU",
     "elo": 1650.8,
-    "elo_today": 1707.4,
-    "pulse": 83.7,
+    "elo_today": 1708.1,
+    "pulse": 83.8,
     "tier": "Silný",
     "normal_tier": "Silný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 145.8,
-     "roster": 44.3,
+     "roster": 44.9,
      "players": 0.0,
      "fatigue": 12.4
     },
     "reasons": [
      [
       "Sila súpisky",
-      44
+      45
      ]
     ]
    }
@@ -119,24 +119,24 @@
    "game_id": "0022600402",
    "kind": "regular",
    "tipoff_utc": "2026-12-20 21:00:00+00:00",
-   "locked_at": "2026-12-19T21:26:32+00:00",
+   "locked_at": "2026-12-19T21:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-19T21:26:22Z",
+   "injuries_timestamp": "2026-12-19T21:30:59Z",
    "neutral": false,
    "p_home": 0.556,
    "margin_home": 1.6,
    "home": {
     "team": "MEM",
     "elo": 1515.7,
-    "elo_today": 1486.1,
-    "pulse": 46.8,
+    "elo_today": 1486.7,
+    "pulse": 47.0,
     "tier": "Oslabený",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 10.7,
-     "roster": -12.8,
+     "roster": -12.1,
      "players": -18.9,
      "fatigue": 2.0
     },
@@ -147,22 +147,22 @@
      ],
      [
       "Sila súpisky",
-      -13
+      -12
      ]
     ]
    },
    "away": {
     "team": "PHX",
     "elo": 1512.2,
-    "elo_today": 1519.2,
-    "pulse": 52.4,
+    "elo_today": 1519.8,
+    "pulse": 52.5,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 7.2,
-     "roster": -6.2,
+     "roster": -5.5,
      "players": 0.0,
      "fatigue": 13.1
     },
