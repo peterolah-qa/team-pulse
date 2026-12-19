@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19T00:28:03+00:00",
+ "generated_at": "2026-12-19T14:58:19+00:00",
  "sport": "nfl",
  "beta": true,
  "model": "nfl-elo-v1",
  "model_qb": "nfl-elo-qb-v1",
- "games_commit": "386dfa2cd53b0fe19630e987932b5fe777818921",
+ "games_commit": "69f9f94b697975b69d99bc7c7b856b04e8ce08d7",
  "last_locked": "2026-12-15T06:36:17Z",
  "days": {
   "2026-12-19": [
