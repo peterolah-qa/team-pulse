@@ -1,0 +1,415 @@
+{
+ "date": "2026-12-18",
+ "games": {
+  "0022600384": {
+   "game_id": "0022600384",
+   "espn_id": "401910133",
+   "date": "2026-12-18",
+   "kind": "regular",
+   "home": "CHA",
+   "away": "OKC",
+   "pts_home": 121,
+   "pts_away": 109,
+   "box": {
+    "OKC": [
+     {
+      "player": "Shai Gilgeous-Alexander",
+      "min": 35,
+      "pts": 20,
+      "reb": 2,
+      "ast": 4,
+      "blk": 2,
+      "stl": 2
+     },
+     {
+      "player": "Jared McCain",
+      "min": 31,
+      "pts": 23,
+      "reb": 1,
+      "ast": 5,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Kenrich Williams",
+      "min": 30,
+      "pts": 12,
+      "reb": 4,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Isaiah Hartenstein",
+      "min": 30,
+      "pts": 11,
+      "reb": 5,
+      "ast": 4,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Bennett Stirtz",
+      "min": 26,
+      "pts": 7,
+      "reb": 3,
+      "ast": 0,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Aday Mara",
+      "min": 26,
+      "pts": 6,
+      "reb": 4,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Nikola Topic",
+      "min": 22,
+      "pts": 15,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Jaylin Williams",
+      "min": 17,
+      "pts": 3,
+      "reb": 5,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Ajay Mitchell",
+      "min": 15,
+      "pts": 12,
+      "reb": 2,
+      "ast": 4,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Nique Clifford",
+      "min": 8,
+      "pts": 0,
+      "reb": 2,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Brooks Barnhizer",
+      "min": 1,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "CHA": [
+     {
+      "player": "Grayson Allen",
+      "min": 36,
+      "pts": 28,
+      "reb": 1,
+      "ast": 4,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Naz Reid",
+      "min": 36,
+      "pts": 14,
+      "reb": 8,
+      "ast": 6,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Grant Williams",
+      "min": 29,
+      "pts": 11,
+      "reb": 4,
+      "ast": 1,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Ryan Kalkbrenner",
+      "min": 26,
+      "pts": 16,
+      "reb": 13,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Christian Anderson",
+      "min": 25,
+      "pts": 16,
+      "reb": 3,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Dennis Schroder",
+      "min": 23,
+      "pts": 6,
+      "reb": 1,
+      "ast": 6,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Tidjane Salaun",
+      "min": 18,
+      "pts": 12,
+      "reb": 3,
+      "ast": 3,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Brandon Miller",
+      "min": 17,
+      "pts": 7,
+      "reb": 5,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Moussa Diabate",
+      "min": 16,
+      "pts": 7,
+      "reb": 4,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Sion James",
+      "min": 14,
+      "pts": 4,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Coby White",
+      "min": 0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
+  },
+  "0022600386": {
+   "game_id": "0022600386",
+   "espn_id": "401910135",
+   "date": "2026-12-18",
+   "kind": "regular",
+   "home": "WAS",
+   "away": "NYK",
+   "pts_home": 108,
+   "pts_away": 105,
+   "box": {
+    "NYK": [
+     {
+      "player": "Jalen Brunson",
+      "min": 37,
+      "pts": 28,
+      "reb": 1,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Mikal Bridges",
+      "min": 35,
+      "pts": 18,
+      "reb": 5,
+      "ast": 4,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Karl-Anthony Towns",
+      "min": 33,
+      "pts": 23,
+      "reb": 15,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "OG Anunoby",
+      "min": 33,
+      "pts": 10,
+      "reb": 2,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Josh Hart",
+      "min": 32,
+      "pts": 5,
+      "reb": 7,
+      "ast": 8,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Jose Alvarado",
+      "min": 17,
+      "pts": 8,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Tyler Kolek",
+      "min": 17,
+      "pts": 6,
+      "reb": 2,
+      "ast": 4,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Dalton Knecht",
+      "min": 17,
+      "pts": 3,
+      "reb": 3,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "James Wiseman",
+      "min": 15,
+      "pts": 4,
+      "reb": 8,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Pacome Dadiet",
+      "min": 4,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "WAS": [
+     {
+      "player": "AJ Dybantsa",
+      "min": 36,
+      "pts": 18,
+      "reb": 6,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Kyshawn George",
+      "min": 34,
+      "pts": 18,
+      "reb": 6,
+      "ast": 6,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Trae Young",
+      "min": 33,
+      "pts": 13,
+      "reb": 2,
+      "ast": 10,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Alex Sarr",
+      "min": 28,
+      "pts": 18,
+      "reb": 5,
+      "ast": 2,
+      "blk": 2,
+      "stl": 1
+     },
+     {
+      "player": "Will Riley",
+      "min": 28,
+      "pts": 10,
+      "reb": 2,
+      "ast": 1,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Tre Johnson",
+      "min": 20,
+      "pts": 9,
+      "reb": 3,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Deandre Ayton",
+      "min": 20,
+      "pts": 8,
+      "reb": 11,
+      "ast": 0,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Bilal Coulibaly",
+      "min": 20,
+      "pts": 6,
+      "reb": 4,
+      "ast": 0,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Khris Middleton",
+      "min": 16,
+      "pts": 5,
+      "reb": 0,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Bub Carrington",
+      "min": 6,
+      "pts": 3,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
+  }
+ }
+}
