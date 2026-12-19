@@ -410,6 +410,416 @@
      }
     ]
    }
+  },
+  "0022600387": {
+   "game_id": "0022600387",
+   "espn_id": "401910136",
+   "date": "2026-12-18",
+   "kind": "regular",
+   "home": "BOS",
+   "away": "UTA",
+   "pts_home": 144,
+   "pts_away": 129,
+   "box": {
+    "UTA": [
+     {
+      "player": "Ace Bailey",
+      "min": 30,
+      "pts": 18,
+      "reb": 3,
+      "ast": 5,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Lauri Markkanen",
+      "min": 27,
+      "pts": 13,
+      "reb": 4,
+      "ast": 3,
+      "blk": 2,
+      "stl": 1
+     },
+     {
+      "player": "Keyonte George",
+      "min": 27,
+      "pts": 9,
+      "reb": 1,
+      "ast": 5,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Jusuf Nurkic",
+      "min": 26,
+      "pts": 9,
+      "reb": 12,
+      "ast": 8,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Cam Thomas",
+      "min": 23,
+      "pts": 19,
+      "reb": 4,
+      "ast": 5,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Brice Sensabaugh",
+      "min": 21,
+      "pts": 20,
+      "reb": 1,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Isaiah Collier",
+      "min": 21,
+      "pts": 8,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Svi Mykhailiuk",
+      "min": 18,
+      "pts": 6,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jaxson Hayes",
+      "min": 18,
+      "pts": 1,
+      "reb": 5,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jaren Jackson Jr.",
+      "min": 17,
+      "pts": 17,
+      "reb": 2,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Josh Okogie",
+      "min": 13,
+      "pts": 9,
+      "reb": 4,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     }
+    ],
+    "BOS": [
+     {
+      "player": "Payton Pritchard",
+      "min": 31,
+      "pts": 16,
+      "reb": 2,
+      "ast": 6,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Jayson Tatum",
+      "min": 30,
+      "pts": 35,
+      "reb": 6,
+      "ast": 11,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Hugo Gonzalez",
+      "min": 29,
+      "pts": 15,
+      "reb": 3,
+      "ast": 2,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Derrick White",
+      "min": 27,
+      "pts": 11,
+      "reb": 6,
+      "ast": 5,
+      "blk": 2,
+      "stl": 2
+     },
+     {
+      "player": "Sam Hauser",
+      "min": 24,
+      "pts": 14,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Paul George",
+      "min": 22,
+      "pts": 23,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Luka Garza",
+      "min": 18,
+      "pts": 10,
+      "reb": 5,
+      "ast": 5,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Mitchell Robinson",
+      "min": 18,
+      "pts": 4,
+      "reb": 7,
+      "ast": 0,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Jordan Walsh",
+      "min": 17,
+      "pts": 8,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Ron Harper Jr.",
+      "min": 12,
+      "pts": 6,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Neemias Queta",
+      "min": 12,
+      "pts": 2,
+      "reb": 5,
+      "ast": 3,
+      "blk": 0,
+      "stl": 1
+     }
+    ]
+   }
+  },
+  "0022600390": {
+   "game_id": "0022600390",
+   "espn_id": "401910139",
+   "date": "2026-12-18",
+   "kind": "regular",
+   "home": "TOR",
+   "away": "GSW",
+   "pts_home": 115,
+   "pts_away": 112,
+   "box": {
+    "GSW": [
+     {
+      "player": "Brandin Podziemski",
+      "min": 37,
+      "pts": 14,
+      "reb": 6,
+      "ast": 4,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Stephen Curry",
+      "min": 34,
+      "pts": 19,
+      "reb": 7,
+      "ast": 7,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Yaxel Lendeborg",
+      "min": 29,
+      "pts": 6,
+      "reb": 2,
+      "ast": 6,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Gui Santos",
+      "min": 27,
+      "pts": 12,
+      "reb": 4,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Gary Payton II",
+      "min": 24,
+      "pts": 18,
+      "reb": 3,
+      "ast": 3,
+      "blk": 1,
+      "stl": 3
+     },
+     {
+      "player": "Charles Bassey",
+      "min": 24,
+      "pts": 8,
+      "reb": 4,
+      "ast": 4,
+      "blk": 2,
+      "stl": 1
+     },
+     {
+      "player": "Al Horford",
+      "min": 22,
+      "pts": 9,
+      "reb": 6,
+      "ast": 4,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Brandon Williams",
+      "min": 18,
+      "pts": 12,
+      "reb": 0,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Georges Niang",
+      "min": 14,
+      "pts": 2,
+      "reb": 1,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Will Richard",
+      "min": 13,
+      "pts": 12,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     }
+    ],
+    "TOR": [
+     {
+      "player": "RJ Barrett",
+      "min": 39,
+      "pts": 19,
+      "reb": 8,
+      "ast": 6,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Immanuel Quickley",
+      "min": 38,
+      "pts": 30,
+      "reb": 1,
+      "ast": 6,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Ja'Kobe Walter",
+      "min": 34,
+      "pts": 16,
+      "reb": 8,
+      "ast": 3,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Jamal Shead",
+      "min": 31,
+      "pts": 4,
+      "reb": 1,
+      "ast": 8,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Collin Murray-Boyles",
+      "min": 28,
+      "pts": 17,
+      "reb": 7,
+      "ast": 6,
+      "blk": 3,
+      "stl": 5
+     },
+     {
+      "player": "Allen Graves",
+      "min": 27,
+      "pts": 12,
+      "reb": 9,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Alijah Martin",
+      "min": 17,
+      "pts": 9,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jakob Poeltl",
+      "min": 15,
+      "pts": 8,
+      "reb": 5,
+      "ast": 0,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Malachi Smith",
+      "min": 8,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Kyle Anderson",
+      "min": 3,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
   }
  }
 }
