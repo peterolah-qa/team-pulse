@@ -2,7 +2,7 @@
 
 Tipy zamknuté pred začiatkom zápasu (`team_pulse.nhl.predict`), vyhodnotené po zápase. Model Elo + únava, v teste 2023/24 – 2025/26 mal presnosť 57,6 %.
 
-**Spolu: 272 z 477 (57,0 %), log loss 0,6662**
+**Spolu: 278 z 486 (57,2 %), log loss 0,6656**
 
 ## Po dňoch
 
@@ -73,18 +73,20 @@ Tipy zamknuté pred začiatkom zápasu (`team_pulse.nhl.predict`), vyhodnotené 
 | 16. 12.     |        4 |            3 | 75,0 %     |
 | 17. 12.     |        8 |            4 | 50,0 %     |
 | 18. 12.     |        8 |            4 | 50,0 %     |
+| 19. 12.     |        9 |            6 | 66,7 %     |
 
-## Posledný deň (18. 12.)
+## Posledný deň (19. 12.)
 
 Výsledok je hostia : domáci, pp = po predĺžení, sn = po nájazdoch.
 
 | zápas     | tip   | šanca   | výsledok   |    |
 |:----------|:------|:--------|:-----------|:---|
-| CHI @ OTT | OTT   | 68 %    | 5:1        | ❌  |
-| NSH @ NYR | NYR   | 52 %    | 5:1        | ❌  |
-| DET @ PHI | PHI   | 62 %    | 2:5        | ✅  |
-| SEA @ PIT | PIT   | 56 %    | 4:5 pp     | ✅  |
-| MTL @ BUF | BUF   | 54 %    | 3:4 pp     | ✅  |
-| ANA @ MIN | MIN   | 66 %    | 2:3        | ✅  |
-| CAR @ COL | COL   | 54 %    | 4:3 pp     | ❌  |
-| NYI @ VGK | VGK   | 63 %    | 3:2 pp     | ❌  |
+| BOS @ NJD | NJD   | 60 %    | 2:5        | ✅  |
+| CGY @ FLA | FLA   | 65 %    | 1:4        | ✅  |
+| UTA @ EDM | EDM   | 61 %    | 2:3 pp     | ✅  |
+| TBL @ TOR | TBL   | 58 %    | 5:1        | ✅  |
+| STL @ WSH | WSH   | 57 %    | 5:2        | ❌  |
+| LAK @ CBJ | CBJ   | 57 %    | 5:6 sn     | ✅  |
+| MTL @ MIN | MIN   | 60 %    | 4:3 pp     | ❌  |
+| DAL @ WPG | DAL   | 53 %    | 2:4        | ❌  |
+| SJS @ VAN | SJS   | 56 %    | 2:1        | ✅  |
