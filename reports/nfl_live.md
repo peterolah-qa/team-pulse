@@ -2,9 +2,9 @@
 
 Model `nfl-elo-v1` (Elo z brány G0-NFL: K 20, výhoda domáceho 48, prenos 0,6), tipy zamknuté pred výkopom (`team_pulse.nfl.predict`), výsledky z nflverse games.csv (zdroj nflverse / Lee Sharpe). Brána G2 2026-10-29 – 2027-01-10: log loss ≤ 0,6620 (`docs/gate-nfl-G2.md`).
 
-Stav k 2026-12-19 23:51 UTC: zamknutých tipov 117, vyhodnotených 102, čaká na výsledok 15.
+Stav k 2026-12-20 15:14 UTC: zamknutých tipov 117, vyhodnotených 104, čaká na výsledok 13.
 
-**Spolu: 69 z 102 (67,6 %), log loss 0,5531, Brier 0,1875**
+**Spolu: 71 z 104 (68,3 %), log loss 0,5496, Brier 0,1858**
 
 ## Po týždňoch
 
@@ -17,12 +17,14 @@ Stav k 2026-12-19 23:51 UTC: zamknutých tipov 117, vyhodnotených 102, čaká n
 |       12 |       16 |           10 | 62,5 %     | 0,5828     |
 |       13 |       14 |            9 | 64,3 %     | 0,5999     |
 |       14 |       15 |            9 | 60,0 %     | 0,5316     |
-|       15 |        1 |            1 | 100,0 %    | 0,1802     |
+|       15 |        3 |            3 | 100,0 %    | 0,3061     |
 
 ## Posledný týždeň (15.)
 
 Výsledok je hostia : domáci.
 
-| zápas    | tip   | šanca   | výsledok   |    |
-|:---------|:------|:--------|:-----------|:---|
-| SF @ LAC | SF    | 84 %    | 31:21      | ✅  |
+| zápas     | tip   | šanca   | výsledok   |    |
+|:----------|:------|:--------|:-----------|:---|
+| SF @ LAC  | SF    | 84 %    | 31:21      | ✅  |
+| SEA @ PHI | SEA   | 80 %    | 25:17      | ✅  |
+| CHI @ BUF | BUF   | 60 %    | 28:34      | ✅  |
