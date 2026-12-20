@@ -588,6 +588,193 @@
      }
     ]
    }
+  },
+  "0022600399": {
+   "game_id": "0022600399",
+   "espn_id": "401910148",
+   "date": "2026-12-19",
+   "kind": "regular",
+   "home": "DEN",
+   "away": "LAL",
+   "pts_home": 106,
+   "pts_away": 114,
+   "box": {
+    "LAL": [
+     {
+      "player": "Quentin Grimes",
+      "min": 37,
+      "pts": 25,
+      "reb": 3,
+      "ast": 7,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Jake LaRavia",
+      "min": 37,
+      "pts": 13,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Austin Reaves",
+      "min": 36,
+      "pts": 27,
+      "reb": 4,
+      "ast": 8,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Walker Kessler",
+      "min": 35,
+      "pts": 12,
+      "reb": 13,
+      "ast": 0,
+      "blk": 3,
+      "stl": 1
+     },
+     {
+      "player": "Ziaire Williams",
+      "min": 32,
+      "pts": 14,
+      "reb": 6,
+      "ast": 3,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Collin Sexton",
+      "min": 23,
+      "pts": 14,
+      "reb": 2,
+      "ast": 4,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Sandro Mamukelashvili",
+      "min": 19,
+      "pts": 6,
+      "reb": 6,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jarred Vanderbilt",
+      "min": 11,
+      "pts": 0,
+      "reb": 5,
+      "ast": 1,
+      "blk": 0,
+      "stl": 4
+     },
+     {
+      "player": "Cameron Carr",
+      "min": 8,
+      "pts": 3,
+      "reb": 2,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "DEN": [
+     {
+      "player": "Jamal Murray",
+      "min": 39,
+      "pts": 29,
+      "reb": 7,
+      "ast": 10,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Nikola Jokic",
+      "min": 37,
+      "pts": 18,
+      "reb": 4,
+      "ast": 7,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Rui Hachimura",
+      "min": 33,
+      "pts": 9,
+      "reb": 6,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Christian Braun",
+      "min": 33,
+      "pts": 9,
+      "reb": 5,
+      "ast": 4,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Cameron Johnson",
+      "min": 29,
+      "pts": 14,
+      "reb": 5,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Derrick Jones Jr.",
+      "min": 21,
+      "pts": 12,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Kris Dunn",
+      "min": 16,
+      "pts": 5,
+      "reb": 1,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "DeMar DeRozan",
+      "min": 13,
+      "pts": 4,
+      "reb": 4,
+      "ast": 1,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Marvin Bagley III",
+      "min": 11,
+      "pts": 6,
+      "reb": 2,
+      "ast": 0,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Julian Strawther",
+      "min": 9,
+      "pts": 0,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
   }
  }
 }
