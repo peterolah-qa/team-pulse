@@ -187,6 +187,184 @@
      }
     ]
    }
+  },
+  "0022600397": {
+   "game_id": "0022600397",
+   "espn_id": "401910146",
+   "date": "2026-12-19",
+   "kind": "regular",
+   "home": "ATL",
+   "away": "ORL",
+   "pts_home": 99,
+   "pts_away": 91,
+   "box": {
+    "ORL": [
+     {
+      "player": "Tristan da Silva",
+      "min": 36,
+      "pts": 17,
+      "reb": 4,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Desmond Bane",
+      "min": 35,
+      "pts": 22,
+      "reb": 2,
+      "ast": 4,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Wendell Carter Jr.",
+      "min": 35,
+      "pts": 7,
+      "reb": 10,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Jalen Suggs",
+      "min": 32,
+      "pts": 21,
+      "reb": 9,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Nikola Vucevic",
+      "min": 31,
+      "pts": 3,
+      "reb": 9,
+      "ast": 6,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Anthony Black",
+      "min": 26,
+      "pts": 4,
+      "reb": 5,
+      "ast": 4,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Kevin Porter Jr.",
+      "min": 23,
+      "pts": 13,
+      "reb": 4,
+      "ast": 1,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Goga Bitadze",
+      "min": 23,
+      "pts": 4,
+      "reb": 12,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "ATL": [
+     {
+      "player": "Kingston Flemings",
+      "min": 33,
+      "pts": 12,
+      "reb": 2,
+      "ast": 6,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Dyson Daniels",
+      "min": 33,
+      "pts": 8,
+      "reb": 9,
+      "ast": 7,
+      "blk": 1,
+      "stl": 4
+     },
+     {
+      "player": "Nickeil Alexander-Walker",
+      "min": 32,
+      "pts": 24,
+      "reb": 7,
+      "ast": 6,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Corey Kispert",
+      "min": 31,
+      "pts": 15,
+      "reb": 3,
+      "ast": 5,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Luguentz Dort",
+      "min": 30,
+      "pts": 6,
+      "reb": 4,
+      "ast": 0,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Onyeka Okongwu",
+      "min": 26,
+      "pts": 9,
+      "reb": 8,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jock Landale",
+      "min": 22,
+      "pts": 9,
+      "reb": 5,
+      "ast": 4,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Zuby Ejiofor",
+      "min": 18,
+      "pts": 8,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "RayJ Dennis",
+      "min": 9,
+      "pts": 5,
+      "reb": 0,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jalen Wilson",
+      "min": 6,
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
   }
  }
 }
