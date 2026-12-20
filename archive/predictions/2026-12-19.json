@@ -202,16 +202,16 @@
    "game_id": "0022600399",
    "kind": "regular",
    "tipoff_utc": "2026-12-20 02:00:00+00:00",
-   "locked_at": "2026-12-20T00:30:55+00:00",
+   "locked_at": "2026-12-20T01:01:08+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-20T00:30:44Z",
+   "injuries_timestamp": "2026-12-20T01:01:01Z",
    "neutral": false,
    "p_home": 0.756,
    "margin_home": 8.2,
    "home": {
     "team": "DEN",
     "elo": 1531.5,
-    "elo_today": 1597.5,
+    "elo_today": 1597.3,
     "pulse": 65.4,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
@@ -219,7 +219,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 26.5,
-     "roster": 64.0,
+     "roster": 63.8,
      "players": 0.0,
      "fatigue": 2.0
     },
@@ -233,7 +233,7 @@
    "away": {
     "team": "LAL",
     "elo": 1636.8,
-    "elo_today": 1447.3,
+    "elo_today": 1447.1,
     "pulse": 40.4,
     "tier": "Oslabený",
     "normal_tier": "Silný",
@@ -241,7 +241,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 131.8,
-     "roster": 65.0,
+     "roster": 64.8,
      "players": -170.0,
      "fatigue": -84.5
     },
