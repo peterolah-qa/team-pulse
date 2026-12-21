@@ -526,46 +526,46 @@
    "game_id": "0022600409",
    "kind": "regular",
    "tipoff_utc": "2026-12-21 03:00:00+00:00",
-   "locked_at": "2026-12-21T01:01:21+00:00",
+   "locked_at": "2026-12-21T01:31:03+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-21T01:01:17Z",
+   "injuries_timestamp": "2026-12-21T01:30:57Z",
    "neutral": false,
    "p_home": 0.55,
    "margin_home": 1.5,
    "home": {
     "team": "LAC",
     "elo": 1406.3,
-    "elo_today": 1387.7,
-    "pulse": 30.5,
+    "elo_today": 1385.4,
+    "pulse": 30.1,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
     "dropped": false,
     "confidence": "nízka",
     "layers": {
      "strength": -98.7,
-     "roster": -24.2,
+     "roster": -26.5,
      "players": -3.1,
      "fatigue": 8.8
     },
     "reasons": [
      [
       "Sila súpisky",
-      -24
+      -27
      ]
     ]
    },
    "away": {
     "team": "IND",
     "elo": 1459.3,
-    "elo_today": 1425.2,
-    "pulse": 36.7,
+    "elo_today": 1422.9,
+    "pulse": 36.3,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -45.7,
-     "roster": 4.2,
+     "roster": 1.9,
      "players": -39.1,
      "fatigue": 0.9
     },

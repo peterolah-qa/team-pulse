@@ -615,6 +615,211 @@
      }
     ]
    }
+  },
+  "0022600404": {
+   "game_id": "0022600404",
+   "espn_id": "401910153",
+   "date": "2026-12-20",
+   "kind": "regular",
+   "home": "MIA",
+   "away": "SAC",
+   "pts_home": 119,
+   "pts_away": 107,
+   "box": {
+    "SAC": [
+     {
+      "player": "De'Andre Hunter",
+      "min": 38,
+      "pts": 18,
+      "reb": 4,
+      "ast": 3,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Domantas Sabonis",
+      "min": 36,
+      "pts": 20,
+      "reb": 15,
+      "ast": 3,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Zach LaVine",
+      "min": 34,
+      "pts": 19,
+      "reb": 4,
+      "ast": 3,
+      "blk": 2,
+      "stl": 2
+     },
+     {
+      "player": "Precious Achiuwa",
+      "min": 34,
+      "pts": 8,
+      "reb": 5,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Darius Acuff Jr.",
+      "min": 33,
+      "pts": 25,
+      "reb": 3,
+      "ast": 13,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Gabe Vincent",
+      "min": 13,
+      "pts": 5,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Emanuel Sharp",
+      "min": 13,
+      "pts": 2,
+      "reb": 2,
+      "ast": 2,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Maxime Raynaud",
+      "min": 12,
+      "pts": 4,
+      "reb": 4,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Leaky Black",
+      "min": 12,
+      "pts": 0,
+      "reb": 3,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Malik Monk",
+      "min": 10,
+      "pts": 6,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Dylan Cardwell",
+      "min": 5,
+      "pts": 0,
+      "reb": 4,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Daeqwon Plowden",
+      "min": 2,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "MIA": [
+     {
+      "player": "Bam Adebayo",
+      "min": 34,
+      "pts": 30,
+      "reb": 15,
+      "ast": 2,
+      "blk": 2,
+      "stl": 2
+     },
+     {
+      "player": "Giannis Antetokounmpo",
+      "min": 33,
+      "pts": 33,
+      "reb": 10,
+      "ast": 6,
+      "blk": 6,
+      "stl": 3
+     },
+     {
+      "player": "Davion Mitchell",
+      "min": 32,
+      "pts": 9,
+      "reb": 4,
+      "ast": 9,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Pelle Larsson",
+      "min": 30,
+      "pts": 8,
+      "reb": 4,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Klay Thompson",
+      "min": 27,
+      "pts": 11,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Nikola Jovic",
+      "min": 25,
+      "pts": 15,
+      "reb": 4,
+      "ast": 5,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Ryan Conwell",
+      "min": 24,
+      "pts": 3,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Bobby Portis",
+      "min": 19,
+      "pts": 6,
+      "reb": 9,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Tim Hardaway Jr.",
+      "min": 16,
+      "pts": 4,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     }
+    ]
+   }
   }
  }
 }
