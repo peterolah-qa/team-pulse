@@ -1809,6 +1809,202 @@
      }
     ]
    }
+  },
+  "0022600409": {
+   "game_id": "0022600409",
+   "espn_id": "401910158",
+   "date": "2026-12-20",
+   "kind": "regular",
+   "home": "LAC",
+   "away": "IND",
+   "pts_home": 124,
+   "pts_away": 132,
+   "box": {
+    "IND": [
+     {
+      "player": "Pascal Siakam",
+      "min": 36,
+      "pts": 24,
+      "reb": 5,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Andrew Nembhard",
+      "min": 33,
+      "pts": 21,
+      "reb": 5,
+      "ast": 10,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Aaron Nesmith",
+      "min": 31,
+      "pts": 16,
+      "reb": 4,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Ivica Zubac",
+      "min": 29,
+      "pts": 16,
+      "reb": 13,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Kelly Oubre Jr.",
+      "min": 26,
+      "pts": 12,
+      "reb": 1,
+      "ast": 2,
+      "blk": 2,
+      "stl": 1
+     },
+     {
+      "player": "Obi Toppin",
+      "min": 17,
+      "pts": 16,
+      "reb": 7,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "T.J. McConnell",
+      "min": 16,
+      "pts": 13,
+      "reb": 2,
+      "ast": 6,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Larry Nance Jr.",
+      "min": 16,
+      "pts": 7,
+      "reb": 3,
+      "ast": 2,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Blake Wesley",
+      "min": 16,
+      "pts": 7,
+      "reb": 1,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Jalen Slawson",
+      "min": 13,
+      "pts": 0,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Johnny Furphy",
+      "min": 7,
+      "pts": 0,
+      "reb": 3,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "LAC": [
+     {
+      "player": "Darius Garland",
+      "min": 37,
+      "pts": 18,
+      "reb": 3,
+      "ast": 13,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Max Strus",
+      "min": 36,
+      "pts": 25,
+      "reb": 5,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Brandon Ingram",
+      "min": 30,
+      "pts": 22,
+      "reb": 3,
+      "ast": 2,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Kobe Sanders",
+      "min": 29,
+      "pts": 9,
+      "reb": 0,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Brook Lopez",
+      "min": 28,
+      "pts": 21,
+      "reb": 8,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Keaton Wagler",
+      "min": 28,
+      "pts": 9,
+      "reb": 3,
+      "ast": 2,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Baba Miller",
+      "min": 26,
+      "pts": 15,
+      "reb": 9,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Gradey Dick",
+      "min": 17,
+      "pts": 5,
+      "reb": 6,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Isaiah Jackson",
+      "min": 8,
+      "pts": 0,
+      "reb": 3,
+      "ast": 0,
+      "blk": 1,
+      "stl": 2
+     }
+    ]
+   }
   }
  }
 }
