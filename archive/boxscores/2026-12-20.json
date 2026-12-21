@@ -1007,6 +1007,416 @@
      }
     ]
    }
+  },
+  "0022600405": {
+   "game_id": "0022600405",
+   "espn_id": "401910154",
+   "date": "2026-12-20",
+   "kind": "regular",
+   "home": "ATL",
+   "away": "OKC",
+   "pts_home": 110,
+   "pts_away": 120,
+   "box": {
+    "OKC": [
+     {
+      "player": "Shai Gilgeous-Alexander",
+      "min": 38,
+      "pts": 34,
+      "reb": 6,
+      "ast": 6,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Jared McCain",
+      "min": 30,
+      "pts": 25,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Isaiah Hartenstein",
+      "min": 30,
+      "pts": 10,
+      "reb": 16,
+      "ast": 3,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Bennett Stirtz",
+      "min": 29,
+      "pts": 13,
+      "reb": 2,
+      "ast": 5,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Kenrich Williams",
+      "min": 28,
+      "pts": 14,
+      "reb": 2,
+      "ast": 2,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Aday Mara",
+      "min": 25,
+      "pts": 12,
+      "reb": 7,
+      "ast": 2,
+      "blk": 1,
+      "stl": 3
+     },
+     {
+      "player": "Nique Clifford",
+      "min": 24,
+      "pts": 9,
+      "reb": 3,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Nikola Topic",
+      "min": 18,
+      "pts": 3,
+      "reb": 2,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Josh Dix",
+      "min": 14,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Brooks Barnhizer",
+      "min": 6,
+      "pts": 0,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "ATL": [
+     {
+      "player": "Onyeka Okongwu",
+      "min": 36,
+      "pts": 28,
+      "reb": 10,
+      "ast": 5,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Nickeil Alexander-Walker",
+      "min": 36,
+      "pts": 22,
+      "reb": 3,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Kingston Flemings",
+      "min": 36,
+      "pts": 14,
+      "reb": 6,
+      "ast": 8,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Dyson Daniels",
+      "min": 34,
+      "pts": 6,
+      "reb": 6,
+      "ast": 7,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Luguentz Dort",
+      "min": 33,
+      "pts": 15,
+      "reb": 5,
+      "ast": 2,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Corey Kispert",
+      "min": 21,
+      "pts": 9,
+      "reb": 2,
+      "ast": 2,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Zuby Ejiofor",
+      "min": 18,
+      "pts": 12,
+      "reb": 1,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Jock Landale",
+      "min": 12,
+      "pts": 0,
+      "reb": 3,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "RayJ Dennis",
+      "min": 11,
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Dorian Finney-Smith",
+      "min": 4,
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     }
+    ]
+   }
+  },
+  "0022600406": {
+   "game_id": "0022600406",
+   "espn_id": "401910155",
+   "date": "2026-12-20",
+   "kind": "regular",
+   "home": "NOP",
+   "away": "SAS",
+   "pts_home": 96,
+   "pts_away": 109,
+   "box": {
+    "SAS": [
+     {
+      "player": "Victor Wembanyama",
+      "min": 35,
+      "pts": 27,
+      "reb": 12,
+      "ast": 1,
+      "blk": 4,
+      "stl": 0
+     },
+     {
+      "player": "Dylan Harper",
+      "min": 34,
+      "pts": 13,
+      "reb": 7,
+      "ast": 7,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Julian Champagnie",
+      "min": 33,
+      "pts": 24,
+      "reb": 9,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Stephon Castle",
+      "min": 32,
+      "pts": 16,
+      "reb": 4,
+      "ast": 9,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Devin Vassell",
+      "min": 31,
+      "pts": 21,
+      "reb": 6,
+      "ast": 5,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Carter Bryant",
+      "min": 30,
+      "pts": 5,
+      "reb": 7,
+      "ast": 2,
+      "blk": 1,
+      "stl": 3
+     },
+     {
+      "player": "Harrison Barnes",
+      "min": 20,
+      "pts": 3,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Luke Kornet",
+      "min": 13,
+      "pts": 0,
+      "reb": 3,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jordan McLaughlin",
+      "min": 8,
+      "pts": 0,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Ja'Kobi Gillespie",
+      "min": 4,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "David Jones Garcia",
+      "min": 1,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Tarris Reed Jr.",
+      "min": 1,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "NOP": [
+     {
+      "player": "Zion Williamson",
+      "min": 40,
+      "pts": 17,
+      "reb": 4,
+      "ast": 3,
+      "blk": 2,
+      "stl": 1
+     },
+     {
+      "player": "Jeremiah Fears",
+      "min": 37,
+      "pts": 12,
+      "reb": 3,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jalen Green",
+      "min": 32,
+      "pts": 15,
+      "reb": 5,
+      "ast": 5,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Michael Porter Jr.",
+      "min": 30,
+      "pts": 12,
+      "reb": 11,
+      "ast": 3,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Derik Queen",
+      "min": 24,
+      "pts": 8,
+      "reb": 10,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Bryce McGowens",
+      "min": 23,
+      "pts": 13,
+      "reb": 3,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Yves Missi",
+      "min": 19,
+      "pts": 9,
+      "reb": 9,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Saddiq Bey",
+      "min": 17,
+      "pts": 8,
+      "reb": 2,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Terance Mann",
+      "min": 10,
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Herbert Jones",
+      "min": 9,
+      "pts": 0,
+      "reb": 0,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
   }
  }
 }
