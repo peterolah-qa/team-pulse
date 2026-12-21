@@ -616,6 +616,193 @@
     ]
    }
   },
+  "0022600403": {
+   "game_id": "0022600403",
+   "espn_id": "401910152",
+   "date": "2026-12-20",
+   "kind": "regular",
+   "home": "CLE",
+   "away": "UTA",
+   "pts_home": 119,
+   "pts_away": 115,
+   "box": {
+    "UTA": [
+     {
+      "player": "Keyonte George",
+      "min": 36,
+      "pts": 21,
+      "reb": 6,
+      "ast": 12,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Lauri Markkanen",
+      "min": 35,
+      "pts": 20,
+      "reb": 9,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Ace Bailey",
+      "min": 34,
+      "pts": 24,
+      "reb": 4,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Jaxson Hayes",
+      "min": 28,
+      "pts": 19,
+      "reb": 7,
+      "ast": 5,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Svi Mykhailiuk",
+      "min": 22,
+      "pts": 3,
+      "reb": 3,
+      "ast": 3,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Jaren Jackson Jr.",
+      "min": 21,
+      "pts": 10,
+      "reb": 7,
+      "ast": 2,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Jusuf Nurkic",
+      "min": 20,
+      "pts": 4,
+      "reb": 8,
+      "ast": 6,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Brice Sensabaugh",
+      "min": 19,
+      "pts": 9,
+      "reb": 2,
+      "ast": 0,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Josh Okogie",
+      "min": 14,
+      "pts": 0,
+      "reb": 4,
+      "ast": 0,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Cam Thomas",
+      "min": 12,
+      "pts": 5,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "CLE": [
+     {
+      "player": "Donovan Mitchell",
+      "min": 37,
+      "pts": 28,
+      "reb": 2,
+      "ast": 4,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Evan Mobley",
+      "min": 36,
+      "pts": 13,
+      "reb": 9,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "James Harden",
+      "min": 34,
+      "pts": 22,
+      "reb": 4,
+      "ast": 8,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jarrett Allen",
+      "min": 27,
+      "pts": 11,
+      "reb": 5,
+      "ast": 0,
+      "blk": 3,
+      "stl": 1
+     },
+     {
+      "player": "Peyton Watson",
+      "min": 26,
+      "pts": 16,
+      "reb": 3,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Craig Porter Jr.",
+      "min": 26,
+      "pts": 6,
+      "reb": 7,
+      "ast": 8,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Sam Merrill",
+      "min": 22,
+      "pts": 6,
+      "reb": 3,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Meleek Thomas",
+      "min": 20,
+      "pts": 5,
+      "reb": 2,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Thomas Bryant",
+      "min": 12,
+      "pts": 12,
+      "reb": 3,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
+  },
   "0022600404": {
    "game_id": "0022600404",
    "espn_id": "401910153",
