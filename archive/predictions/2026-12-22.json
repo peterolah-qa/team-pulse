@@ -5,9 +5,9 @@
    "game_id": "0022600420",
    "kind": "regular",
    "tipoff_utc": "2026-12-23 00:00:00+00:00",
-   "locked_at": "2026-12-22T03:13:39+00:00",
+   "locked_at": "2026-12-22T03:31:04+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-22T03:13:27Z",
+   "injuries_timestamp": "2026-12-22T03:30:57Z",
    "neutral": false,
    "p_home": 0.5,
    "margin_home": -0.0,
@@ -64,9 +64,9 @@
    "game_id": "0022600421",
    "kind": "regular",
    "tipoff_utc": "2026-12-23 01:00:00+00:00",
-   "locked_at": "2026-12-22T03:13:39+00:00",
+   "locked_at": "2026-12-22T03:31:04+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-22T03:13:27Z",
+   "injuries_timestamp": "2026-12-22T03:30:57Z",
    "neutral": false,
    "p_home": 0.63,
    "margin_home": 3.9,
@@ -119,6 +119,69 @@
      [
       "Sila súpisky",
       24
+     ]
+    ]
+   }
+  },
+  "0022600422": {
+   "game_id": "0022600422",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-23 03:30:00+00:00",
+   "locked_at": "2026-12-22T03:31:04+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-22T03:30:57Z",
+   "neutral": false,
+   "p_home": 0.572,
+   "margin_home": 2.1,
+   "home": {
+    "team": "GSW",
+    "elo": 1481.8,
+    "elo_today": 1488.2,
+    "pulse": 47.2,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -23.2,
+     "roster": 20.1,
+     "players": -21.0,
+     "fatigue": 7.3
+    },
+    "reasons": [
+     [
+      "Bez Jimmy Butler III",
+      -21
+     ],
+     [
+      "Sila súpisky",
+      20
+     ]
+    ]
+   },
+   "away": {
+    "team": "DAL",
+    "elo": 1512.5,
+    "elo_today": 1508.3,
+    "pulse": 50.6,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 7.5,
+     "roster": 22.8,
+     "players": -28.4,
+     "fatigue": 1.5
+    },
+    "reasons": [
+     [
+      "Bez Kyrie Irving",
+      -28
+     ],
+     [
+      "Sila súpisky",
+      23
      ]
     ]
    }
