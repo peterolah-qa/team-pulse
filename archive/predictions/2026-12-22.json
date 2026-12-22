@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-22",
+ "games": {
+  "0022600420": {
+   "game_id": "0022600420",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-23 00:00:00+00:00",
+   "locked_at": "2026-12-22T00:01:14+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-22T00:01:06Z",
+   "neutral": false,
+   "p_home": 0.5,
+   "margin_home": -0.0,
+   "home": {
+    "team": "WAS",
+    "elo": 1338.0,
+    "elo_today": 1351.4,
+    "pulse": 24.4,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -167.0,
+     "roster": 10.8,
+     "players": 0.0,
+     "fatigue": 2.6
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      11
+     ]
+    ]
+   },
+   "away": {
+    "team": "TOR",
+    "elo": 1499.1,
+    "elo_today": 1430.1,
+    "pulse": 37.5,
+    "tier": "Kritický",
+    "normal_tier": "Oslabený",
+    "dropped": true,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -5.9,
+     "roster": 54.5,
+     "players": -127.5,
+     "fatigue": 4.1
+    },
+    "reasons": [
+     [
+      "Bez Kawhi Leonard, Scottie Barnes",
+      -128
+     ],
+     [
+      "Sila súpisky",
+      54
+     ]
+    ]
+   }
+  }
+ }
+}
