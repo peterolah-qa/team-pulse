@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-22T16:43:16+00:00",
+ "generated_at": "2026-12-23T01:22:25+00:00",
  "sport": "nfl",
  "beta": true,
  "model": "nfl-elo-v1",
  "model_qb": "nfl-elo-qb-v1",
- "games_commit": "800e1f13708fee609219246c4d67d3f0f96bb3b0",
+ "games_commit": "8a1986339547276864aeed757c0f5a0bef9a4b53",
  "last_locked": "2026-12-22T16:43:13Z",
  "days": {
   "2026-12-24": [
@@ -2236,19 +2236,6 @@
   ]
  },
  "results": [
-  {
-   "game_id": "2026_14_PIT_JAX",
-   "date": "2026-12-14",
-   "week": 14,
-   "tipoff_utc": "2026-12-15T01:15Z",
-   "kind": "regular",
-   "home": "JAX",
-   "away": "PIT",
-   "score_home": 27,
-   "score_away": 9,
-   "p_home": 0.6035,
-   "p_home_qb": 0.6887
-  },
   {
    "game_id": "2026_15_SF_LAC",
    "date": "2026-12-17",
