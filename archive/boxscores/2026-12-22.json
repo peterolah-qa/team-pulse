@@ -196,6 +196,202 @@
      }
     ]
    }
+  },
+  "0022600421": {
+   "game_id": "0022600421",
+   "espn_id": "401910170",
+   "date": "2026-12-22",
+   "kind": "regular",
+   "home": "OKC",
+   "away": "DET",
+   "pts_home": 117,
+   "pts_away": 127,
+   "box": {
+    "DET": [
+     {
+      "player": "Daniss Jenkins",
+      "min": 36,
+      "pts": 21,
+      "reb": 5,
+      "ast": 6,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Duncan Robinson",
+      "min": 33,
+      "pts": 22,
+      "reb": 5,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "John Collins",
+      "min": 31,
+      "pts": 17,
+      "reb": 5,
+      "ast": 0,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Ausar Thompson",
+      "min": 31,
+      "pts": 12,
+      "reb": 5,
+      "ast": 13,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Isaiah Joe",
+      "min": 30,
+      "pts": 14,
+      "reb": 0,
+      "ast": 8,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Kevin Huerter",
+      "min": 25,
+      "pts": 8,
+      "reb": 3,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Paul Reed",
+      "min": 21,
+      "pts": 12,
+      "reb": 8,
+      "ast": 2,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Ronald Holland II",
+      "min": 12,
+      "pts": 9,
+      "reb": 2,
+      "ast": 1,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Ebuka Okorie",
+      "min": 12,
+      "pts": 6,
+      "reb": 0,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Javonte Green",
+      "min": 9,
+      "pts": 6,
+      "reb": 0,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "OKC": [
+     {
+      "player": "Shai Gilgeous-Alexander",
+      "min": 36,
+      "pts": 31,
+      "reb": 2,
+      "ast": 4,
+      "blk": 2,
+      "stl": 3
+     },
+     {
+      "player": "Isaiah Hartenstein",
+      "min": 34,
+      "pts": 19,
+      "reb": 12,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jared McCain",
+      "min": 31,
+      "pts": 15,
+      "reb": 4,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Aday Mara",
+      "min": 30,
+      "pts": 16,
+      "reb": 7,
+      "ast": 6,
+      "blk": 2,
+      "stl": 1
+     },
+     {
+      "player": "Kenrich Williams",
+      "min": 26,
+      "pts": 14,
+      "reb": 2,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Bennett Stirtz",
+      "min": 25,
+      "pts": 5,
+      "reb": 2,
+      "ast": 3,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Nique Clifford",
+      "min": 20,
+      "pts": 12,
+      "reb": 1,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Nikola Topic",
+      "min": 17,
+      "pts": 5,
+      "reb": 2,
+      "ast": 3,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Josh Dix",
+      "min": 16,
+      "pts": 0,
+      "reb": 5,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Brooks Barnhizer",
+      "min": 4,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
   }
  }
 }
