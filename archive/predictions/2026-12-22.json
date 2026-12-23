@@ -127,16 +127,16 @@
    "game_id": "0022600422",
    "kind": "regular",
    "tipoff_utc": "2026-12-23 03:30:00+00:00",
-   "locked_at": "2026-12-23T01:01:17+00:00",
+   "locked_at": "2026-12-23T01:31:09+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-23T01:01:06Z",
+   "injuries_timestamp": "2026-12-23T01:31:00Z",
    "neutral": false,
    "p_home": 0.505,
    "margin_home": 0.1,
    "home": {
     "team": "GSW",
     "elo": 1481.8,
-    "elo_today": 1433.4,
+    "elo_today": 1433.8,
     "pulse": 38.1,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
@@ -144,7 +144,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": -23.2,
-     "roster": 19.9,
+     "roster": 20.3,
      "players": -75.7,
      "fatigue": 7.3
     },
@@ -162,15 +162,15 @@
    "away": {
     "team": "DAL",
     "elo": 1512.5,
-    "elo_today": 1508.2,
-    "pulse": 50.5,
+    "elo_today": 1508.5,
+    "pulse": 50.6,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 7.5,
-     "roster": 22.6,
+     "roster": 23.0,
      "players": -28.4,
      "fatigue": 1.5
     },
