@@ -5,9 +5,9 @@
    "game_id": "0022600010",
    "kind": "regular",
    "tipoff_utc": "2026-12-25 17:00:00+00:00",
-   "locked_at": "2026-12-24T21:31:06+00:00",
+   "locked_at": "2026-12-24T22:01:14+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-24T21:31:03Z",
+   "injuries_timestamp": "2026-12-24T22:01:09Z",
    "neutral": false,
    "p_home": 0.392,
    "margin_home": -3.2,
@@ -60,9 +60,9 @@
    "game_id": "0022600011",
    "kind": "regular",
    "tipoff_utc": "2026-12-25 19:30:00+00:00",
-   "locked_at": "2026-12-24T21:31:06+00:00",
+   "locked_at": "2026-12-24T22:01:14+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-24T21:31:03Z",
+   "injuries_timestamp": "2026-12-24T22:01:09Z",
    "neutral": false,
    "p_home": 0.736,
    "margin_home": 7.4,
@@ -107,6 +107,69 @@
      [
       "Sila súpisky",
       36
+     ]
+    ]
+   }
+  },
+  "0022600012": {
+   "game_id": "0022600012",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-25 22:00:00+00:00",
+   "locked_at": "2026-12-24T22:01:14+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-24T22:01:09Z",
+   "neutral": false,
+   "p_home": 0.738,
+   "margin_home": 7.5,
+   "home": {
+    "team": "LAL",
+    "elo": 1616.5,
+    "elo_today": 1594.9,
+    "pulse": 65.0,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "nízka",
+    "layers": {
+     "strength": 111.5,
+     "roster": 57.9,
+     "players": -81.5,
+     "fatigue": 2.0
+    },
+    "reasons": [
+     [
+      "Bez Luka Dončić (?)",
+      -81
+     ],
+     [
+      "Sila súpisky",
+      58
+     ]
+    ]
+   },
+   "away": {
+    "team": "PHI",
+    "elo": 1494.0,
+    "elo_today": 1463.8,
+    "pulse": 43.1,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "nízka",
+    "layers": {
+     "strength": -11.0,
+     "roster": 64.5,
+     "players": -95.1,
+     "fatigue": 0.5
+    },
+    "reasons": [
+     [
+      "Bez Joel Embiid, LeBron James (?)",
+      -95
+     ],
+     [
+      "Sila súpisky",
+      64
      ]
     ]
    }
