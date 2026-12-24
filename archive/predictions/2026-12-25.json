@@ -5,9 +5,9 @@
    "game_id": "0022600010",
    "kind": "regular",
    "tipoff_utc": "2026-12-25 17:00:00+00:00",
-   "locked_at": "2026-12-24T19:01:11+00:00",
+   "locked_at": "2026-12-24T19:31:08+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-24T19:01:01Z",
+   "injuries_timestamp": "2026-12-24T19:31:01Z",
    "neutral": false,
    "p_home": 0.392,
    "margin_home": -3.2,
@@ -52,6 +52,61 @@
      [
       "Sila súpisky",
       56
+     ]
+    ]
+   }
+  },
+  "0022600011": {
+   "game_id": "0022600011",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-25 19:30:00+00:00",
+   "locked_at": "2026-12-24T19:31:08+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-24T19:31:01Z",
+   "neutral": false,
+   "p_home": 0.736,
+   "margin_home": 7.4,
+   "home": {
+    "team": "BOS",
+    "elo": 1683.2,
+    "elo_today": 1705.6,
+    "pulse": 83.4,
+    "tier": "Silný",
+    "normal_tier": "Silný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 178.2,
+     "roster": 20.4,
+     "players": 0.0,
+     "fatigue": 2.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      20
+     ]
+    ]
+   },
+   "away": {
+    "team": "MIA",
+    "elo": 1538.7,
+    "elo_today": 1577.3,
+    "pulse": 62.0,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 33.7,
+     "roster": 36.1,
+     "players": 0.0,
+     "fatigue": 2.5
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      36
      ]
     ]
    }
