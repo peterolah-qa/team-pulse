@@ -5,9 +5,9 @@
    "game_id": "0022600438",
    "kind": "regular",
    "tipoff_utc": "2026-12-26 18:00:00+00:00",
-   "locked_at": "2026-12-25T22:31:08+00:00",
+   "locked_at": "2026-12-25T23:01:11+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-25T22:30:58Z",
+   "injuries_timestamp": "2026-12-25T23:01:05Z",
    "neutral": false,
    "p_home": 0.301,
    "margin_home": -6.1,
@@ -72,9 +72,9 @@
    "game_id": "0022600439",
    "kind": "regular",
    "tipoff_utc": "2026-12-26 20:30:00+00:00",
-   "locked_at": "2026-12-25T22:31:08+00:00",
+   "locked_at": "2026-12-25T23:01:11+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-25T22:30:58Z",
+   "injuries_timestamp": "2026-12-25T23:01:05Z",
    "neutral": false,
    "p_home": 0.668,
    "margin_home": 5.1,
@@ -127,9 +127,9 @@
    "game_id": "0022600440",
    "kind": "regular",
    "tipoff_utc": "2026-12-26 22:00:00+00:00",
-   "locked_at": "2026-12-25T22:31:08+00:00",
+   "locked_at": "2026-12-25T23:01:11+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-25T22:30:58Z",
+   "injuries_timestamp": "2026-12-25T23:01:05Z",
    "neutral": false,
    "p_home": 0.509,
    "margin_home": 0.3,
@@ -182,6 +182,61 @@
      [
       "4. zápas výjazdu",
       19
+     ]
+    ]
+   }
+  },
+  "0022600441": {
+   "game_id": "0022600441",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-26 23:00:00+00:00",
+   "locked_at": "2026-12-25T23:01:11+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-25T23:01:05Z",
+   "neutral": false,
+   "p_home": 0.68,
+   "margin_home": 5.4,
+   "home": {
+    "team": "BKN",
+    "elo": 1393.9,
+    "elo_today": 1382.6,
+    "pulse": 29.6,
+    "tier": "Kritický",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -111.1,
+     "roster": -14.3,
+     "players": 0.0,
+     "fatigue": 3.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      -14
+     ]
+    ]
+   },
+   "away": {
+    "team": "NOP",
+    "elo": 1331.2,
+    "elo_today": 1308.7,
+    "pulse": 17.3,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": false,
+    "confidence": "nízka",
+    "layers": {
+     "strength": -173.8,
+     "roster": -6.8,
+     "players": -22.1,
+     "fatigue": 6.4
+    },
+    "reasons": [
+     [
+      "Bez Zion Williamson (?)",
+      -22
      ]
     ]
    }
