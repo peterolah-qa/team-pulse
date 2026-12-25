@@ -5,9 +5,9 @@
    "game_id": "0022600438",
    "kind": "regular",
    "tipoff_utc": "2026-12-26 18:00:00+00:00",
-   "locked_at": "2026-12-25T21:31:03+00:00",
+   "locked_at": "2026-12-25T22:01:13+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-25T21:30:58Z",
+   "injuries_timestamp": "2026-12-25T22:01:11Z",
    "neutral": false,
    "p_home": 0.306,
    "margin_home": -5.9,
@@ -72,9 +72,9 @@
    "game_id": "0022600439",
    "kind": "regular",
    "tipoff_utc": "2026-12-26 20:30:00+00:00",
-   "locked_at": "2026-12-25T21:31:03+00:00",
+   "locked_at": "2026-12-25T22:01:13+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-25T21:30:58Z",
+   "injuries_timestamp": "2026-12-25T22:01:11Z",
    "neutral": false,
    "p_home": 0.668,
    "margin_home": 5.0,
@@ -119,6 +119,69 @@
      [
       "Sila súpisky",
       -27
+     ]
+    ]
+   }
+  },
+  "0022600440": {
+   "game_id": "0022600440",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-26 22:00:00+00:00",
+   "locked_at": "2026-12-25T22:01:13+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-25T22:01:11Z",
+   "neutral": false,
+   "p_home": 0.509,
+   "margin_home": 0.3,
+   "home": {
+    "team": "UTA",
+    "elo": 1376.5,
+    "elo_today": 1372.9,
+    "pulse": 28.0,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -128.5,
+     "roster": -12.3,
+     "players": 0.0,
+     "fatigue": 8.7
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      -12
+     ]
+    ]
+   },
+   "away": {
+    "team": "IND",
+    "elo": 1500.8,
+    "elo_today": 1444.0,
+    "pulse": 39.8,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -4.2,
+     "roster": 5.5,
+     "players": -39.1,
+     "fatigue": -23.2
+    },
+    "reasons": [
+     [
+      "Hrá vo výške",
+      -40
+     ],
+     [
+      "Bez Tyrese Haliburton",
+      -39
+     ],
+     [
+      "4. zápas výjazdu",
+      19
      ]
     ]
    }
