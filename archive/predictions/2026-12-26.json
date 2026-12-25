@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-26",
+ "games": {
+  "0022600438": {
+   "game_id": "0022600438",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-26 18:00:00+00:00",
+   "locked_at": "2026-12-25T18:01:15+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-25T18:01:10Z",
+   "neutral": false,
+   "p_home": 0.306,
+   "margin_home": -5.9,
+   "home": {
+    "team": "WAS",
+    "elo": 1340.5,
+    "elo_today": 1307.5,
+    "pulse": 17.1,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": false,
+    "confidence": "nízka",
+    "layers": {
+     "strength": -164.5,
+     "roster": 14.5,
+     "players": -50.5,
+     "fatigue": 3.0
+    },
+    "reasons": [
+     [
+      "Bez Anthony Davis (?)",
+      -51
+     ],
+     [
+      "Sila súpisky",
+      15
+     ]
+    ]
+   },
+   "away": {
+    "team": "POR",
+    "elo": 1526.0,
+    "elo_today": 1551.0,
+    "pulse": 57.7,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 21.0,
+     "roster": 20.9,
+     "players": -18.1,
+     "fatigue": 22.2
+    },
+    "reasons": [
+     [
+      "5. zápas výjazdu",
+      24
+     ],
+     [
+      "Sila súpisky",
+      21
+     ],
+     [
+      "Bez Damian Lillard, Ja Morant (?)",
+      -18
+     ]
+    ]
+   }
+  }
+ }
+}
