@@ -5,24 +5,24 @@
    "game_id": "0022600438",
    "kind": "regular",
    "tipoff_utc": "2026-12-26 18:00:00+00:00",
-   "locked_at": "2026-12-25T21:01:09+00:00",
+   "locked_at": "2026-12-25T21:31:03+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-25T21:01:07Z",
+   "injuries_timestamp": "2026-12-25T21:30:58Z",
    "neutral": false,
    "p_home": 0.306,
    "margin_home": -5.9,
    "home": {
     "team": "WAS",
     "elo": 1340.5,
-    "elo_today": 1307.5,
-    "pulse": 17.1,
+    "elo_today": 1307.0,
+    "pulse": 17.0,
     "tier": "Kritický",
     "normal_tier": "Kritický",
     "dropped": false,
     "confidence": "nízka",
     "layers": {
      "strength": -164.5,
-     "roster": 14.5,
+     "roster": 14.0,
      "players": -50.5,
      "fatigue": 3.0
     },
@@ -33,22 +33,22 @@
      ],
      [
       "Sila súpisky",
-      15
+      14
      ]
     ]
    },
    "away": {
     "team": "POR",
     "elo": 1526.0,
-    "elo_today": 1551.0,
-    "pulse": 57.7,
+    "elo_today": 1550.5,
+    "pulse": 57.6,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 21.0,
-     "roster": 20.9,
+     "roster": 20.4,
      "players": -18.1,
      "fatigue": 22.2
     },
@@ -59,7 +59,7 @@
      ],
      [
       "Sila súpisky",
-      21
+      20
      ],
      [
       "Bez Damian Lillard, Ja Morant (?)",
@@ -72,24 +72,24 @@
    "game_id": "0022600439",
    "kind": "regular",
    "tipoff_utc": "2026-12-26 20:30:00+00:00",
-   "locked_at": "2026-12-25T21:01:09+00:00",
+   "locked_at": "2026-12-25T21:31:03+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-25T21:01:07Z",
+   "injuries_timestamp": "2026-12-25T21:30:58Z",
    "neutral": false,
    "p_home": 0.668,
    "margin_home": 5.0,
    "home": {
     "team": "ATL",
     "elo": 1583.3,
-    "elo_today": 1537.1,
-    "pulse": 55.4,
+    "elo_today": 1536.6,
+    "pulse": 55.3,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 78.3,
-     "roster": -0.5,
+     "roster": -1.0,
      "players": -48.7,
      "fatigue": 3.0
     },
@@ -103,15 +103,15 @@
    "away": {
     "team": "CHA",
     "elo": 1497.9,
-    "elo_today": 1474.1,
-    "pulse": 44.9,
+    "elo_today": 1473.6,
+    "pulse": 44.8,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -7.1,
-     "roster": -27.0,
+     "roster": -27.5,
      "players": -4.9,
      "fatigue": 8.1
     },
