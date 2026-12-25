@@ -5,9 +5,9 @@
    "game_id": "0022600438",
    "kind": "regular",
    "tipoff_utc": "2026-12-26 18:00:00+00:00",
-   "locked_at": "2026-12-25T20:01:12+00:00",
+   "locked_at": "2026-12-25T20:30:59+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-25T20:01:02Z",
+   "injuries_timestamp": "2026-12-25T20:30:49Z",
    "neutral": false,
    "p_home": 0.306,
    "margin_home": -5.9,
@@ -64,6 +64,61 @@
      [
       "Bez Damian Lillard, Ja Morant (?)",
       -18
+     ]
+    ]
+   }
+  },
+  "0022600439": {
+   "game_id": "0022600439",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-26 20:30:00+00:00",
+   "locked_at": "2026-12-25T20:30:59+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-25T20:30:49Z",
+   "neutral": false,
+   "p_home": 0.668,
+   "margin_home": 5.0,
+   "home": {
+    "team": "ATL",
+    "elo": 1583.3,
+    "elo_today": 1537.1,
+    "pulse": 55.4,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 78.3,
+     "roster": -0.5,
+     "players": -48.7,
+     "fatigue": 3.0
+    },
+    "reasons": [
+     [
+      "Bez Jalen Johnson",
+      -49
+     ]
+    ]
+   },
+   "away": {
+    "team": "CHA",
+    "elo": 1497.9,
+    "elo_today": 1474.1,
+    "pulse": 44.9,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -7.1,
+     "roster": -27.0,
+     "players": -4.9,
+     "fatigue": 8.1
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      -27
      ]
     ]
    }
