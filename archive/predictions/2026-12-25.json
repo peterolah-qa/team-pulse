@@ -178,16 +178,16 @@
    "game_id": "0022600013",
    "kind": "regular",
    "tipoff_utc": "2026-12-26 01:00:00+00:00",
-   "locked_at": "2026-12-25T22:01:13+00:00",
+   "locked_at": "2026-12-25T22:31:08+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-25T22:01:11Z",
+   "injuries_timestamp": "2026-12-25T22:30:58Z",
    "neutral": false,
    "p_home": 0.607,
    "margin_home": 3.1,
    "home": {
     "team": "MIN",
     "elo": 1599.9,
-    "elo_today": 1592.2,
+    "elo_today": 1592.0,
     "pulse": 64.5,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
@@ -195,7 +195,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 94.9,
-     "roster": 8.7,
+     "roster": 8.6,
      "players": -19.3,
      "fatigue": 2.9
     },
@@ -209,15 +209,15 @@
    "away": {
     "team": "OKC",
     "elo": 1577.0,
-    "elo_today": 1582.7,
-    "pulse": 63.0,
+    "elo_today": 1582.6,
+    "pulse": 62.9,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 72.0,
-     "roster": 24.4,
+     "roster": 24.2,
      "players": -18.5,
      "fatigue": -0.2
     },
@@ -237,16 +237,16 @@
    "game_id": "0022600014",
    "kind": "regular",
    "tipoff_utc": "2026-12-26 03:30:00+00:00",
-   "locked_at": "2026-12-25T22:01:13+00:00",
+   "locked_at": "2026-12-25T22:31:08+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-25T22:01:11Z",
+   "injuries_timestamp": "2026-12-25T22:30:58Z",
    "neutral": false,
    "p_home": 0.334,
    "margin_home": -5.0,
    "home": {
     "team": "GSW",
     "elo": 1462.2,
-    "elo_today": 1430.7,
+    "elo_today": 1430.6,
     "pulse": 37.6,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
@@ -254,7 +254,7 @@
     "confidence": "nízka",
     "layers": {
      "strength": -42.8,
-     "roster": 23.1,
+     "roster": 22.9,
      "players": -51.6,
      "fatigue": -3.0
     },
@@ -272,7 +272,7 @@
    "away": {
     "team": "DEN",
     "elo": 1574.0,
-    "elo_today": 1649.5,
+    "elo_today": 1649.4,
     "pulse": 74.1,
     "tier": "Silný",
     "normal_tier": "Stabilný",
@@ -280,7 +280,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 69.0,
-     "roster": 62.1,
+     "roster": 61.9,
      "players": 0.0,
      "fatigue": 13.5
     },
