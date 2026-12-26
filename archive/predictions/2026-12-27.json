@@ -5,16 +5,16 @@
    "game_id": "0022600446",
    "kind": "regular",
    "tipoff_utc": "2026-12-27 20:30:00+00:00",
-   "locked_at": "2026-12-26T22:28:45+00:00",
+   "locked_at": "2026-12-26T22:30:59+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-26T22:28:38Z",
+   "injuries_timestamp": "2026-12-26T22:30:49Z",
    "neutral": false,
    "p_home": 0.71,
    "margin_home": 6.4,
    "home": {
     "team": "HOU",
     "elo": 1660.0,
-    "elo_today": 1708.5,
+    "elo_today": 1708.6,
     "pulse": 83.9,
     "tier": "Silný",
     "normal_tier": "Silný",
@@ -22,7 +22,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 155.0,
-     "roster": 41.2,
+     "roster": 41.4,
      "players": -0.6,
      "fatigue": 7.9
     },
@@ -36,7 +36,7 @@
    "away": {
     "team": "OKC",
     "elo": 1588.5,
-    "elo_today": 1606.5,
+    "elo_today": 1606.7,
     "pulse": 66.9,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
@@ -44,7 +44,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 83.5,
-     "roster": 24.3,
+     "roster": 24.5,
      "players": -18.5,
      "fatigue": 12.2
     },
