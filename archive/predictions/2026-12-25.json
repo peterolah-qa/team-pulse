@@ -237,42 +237,42 @@
    "game_id": "0022600014",
    "kind": "regular",
    "tipoff_utc": "2026-12-26 03:30:00+00:00",
-   "locked_at": "2026-12-26T02:01:18+00:00",
+   "locked_at": "2026-12-26T02:31:04+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-26T02:01:10Z",
+   "injuries_timestamp": "2026-12-26T02:30:55Z",
    "neutral": false,
-   "p_home": 0.334,
-   "margin_home": -5.0,
+   "p_home": 0.368,
+   "margin_home": -3.9,
    "home": {
     "team": "GSW",
     "elo": 1462.2,
-    "elo_today": 1430.5,
-    "pulse": 37.6,
+    "elo_today": 1460.6,
+    "pulse": 42.6,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
     "dropped": false,
-    "confidence": "nízka",
+    "confidence": "vysoká",
     "layers": {
      "strength": -42.8,
-     "roster": 22.8,
-     "players": -51.6,
+     "roster": 22.4,
+     "players": -21.0,
      "fatigue": -3.0
     },
     "reasons": [
      [
-      "Bez Jimmy Butler III, Stephen Curry (?)",
-      -52
+      "Sila súpisky",
+      22
      ],
      [
-      "Sila súpisky",
-      23
+      "Bez Jimmy Butler III",
+      -21
      ]
     ]
    },
    "away": {
     "team": "DEN",
     "elo": 1574.0,
-    "elo_today": 1649.3,
+    "elo_today": 1648.9,
     "pulse": 74.0,
     "tier": "Silný",
     "normal_tier": "Stabilný",
@@ -280,14 +280,14 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 69.0,
-     "roster": 61.8,
+     "roster": 61.4,
      "players": 0.0,
      "fatigue": 13.5
     },
     "reasons": [
      [
       "Sila súpisky",
-      62
+      61
      ],
      [
       "3. zápas výjazdu",
