@@ -1,0 +1,210 @@
+{
+ "date": "2026-12-26",
+ "games": {
+  "0022600438": {
+   "game_id": "0022600438",
+   "espn_id": "401910187",
+   "date": "2026-12-26",
+   "kind": "regular",
+   "home": "WAS",
+   "away": "POR",
+   "pts_home": 123,
+   "pts_away": 113,
+   "box": {
+    "POR": [
+     {
+      "player": "Ja Morant",
+      "min": 36,
+      "pts": 35,
+      "reb": 8,
+      "ast": 9,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Toumani Camara",
+      "min": 35,
+      "pts": 16,
+      "reb": 7,
+      "ast": 2,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Deni Avdija",
+      "min": 34,
+      "pts": 9,
+      "reb": 6,
+      "ast": 4,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Jrue Holiday",
+      "min": 29,
+      "pts": 13,
+      "reb": 4,
+      "ast": 4,
+      "blk": 0,
+      "stl": 5
+     },
+     {
+      "player": "Scoot Henderson",
+      "min": 25,
+      "pts": 9,
+      "reb": 3,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Donovan Clingan",
+      "min": 24,
+      "pts": 22,
+      "reb": 14,
+      "ast": 1,
+      "blk": 4,
+      "stl": 1
+     },
+     {
+      "player": "Robert Williams III",
+      "min": 17,
+      "pts": 6,
+      "reb": 10,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Jayson Kent",
+      "min": 14,
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Sidy Cissoko",
+      "min": 12,
+      "pts": 0,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Gary Trent Jr.",
+      "min": 11,
+      "pts": 0,
+      "reb": 2,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Yang Hansen",
+      "min": 3,
+      "pts": 0,
+      "reb": 0,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "WAS": [
+     {
+      "player": "Will Riley",
+      "min": 42,
+      "pts": 24,
+      "reb": 9,
+      "ast": 2,
+      "blk": 2,
+      "stl": 2
+     },
+     {
+      "player": "AJ Dybantsa",
+      "min": 34,
+      "pts": 25,
+      "reb": 3,
+      "ast": 5,
+      "blk": 2,
+      "stl": 2
+     },
+     {
+      "player": "Trae Young",
+      "min": 34,
+      "pts": 13,
+      "reb": 5,
+      "ast": 10,
+      "blk": 0,
+      "stl": 4
+     },
+     {
+      "player": "Alex Sarr",
+      "min": 32,
+      "pts": 24,
+      "reb": 10,
+      "ast": 0,
+      "blk": 4,
+      "stl": 4
+     },
+     {
+      "player": "Tre Johnson",
+      "min": 23,
+      "pts": 13,
+      "reb": 2,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Bub Carrington",
+      "min": 23,
+      "pts": 9,
+      "reb": 2,
+      "ast": 5,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Bilal Coulibaly",
+      "min": 19,
+      "pts": 0,
+      "reb": 1,
+      "ast": 4,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "John Ukomadu",
+      "min": 17,
+      "pts": 7,
+      "reb": 6,
+      "ast": 1,
+      "blk": 2,
+      "stl": 1
+     },
+     {
+      "player": "Deandre Ayton",
+      "min": 15,
+      "pts": 8,
+      "reb": 5,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Felix Okpara",
+      "min": 2,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
+  }
+ }
+}
