@@ -5,53 +5,53 @@
    "game_id": "0022600446",
    "kind": "regular",
    "tipoff_utc": "2026-12-27 20:30:00+00:00",
-   "locked_at": "2026-12-26T22:30:59+00:00",
+   "locked_at": "2026-12-26T23:01:14+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-26T22:30:49Z",
+   "injuries_timestamp": "2026-12-26T23:01:12Z",
    "neutral": false,
    "p_home": 0.71,
    "margin_home": 6.4,
    "home": {
     "team": "HOU",
     "elo": 1660.0,
-    "elo_today": 1708.6,
-    "pulse": 83.9,
+    "elo_today": 1709.6,
+    "pulse": 84.1,
     "tier": "Silný",
     "normal_tier": "Silný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 155.0,
-     "roster": 41.4,
+     "roster": 42.4,
      "players": -0.6,
      "fatigue": 7.9
     },
     "reasons": [
      [
       "Sila súpisky",
-      41
+      42
      ]
     ]
    },
    "away": {
     "team": "OKC",
     "elo": 1588.5,
-    "elo_today": 1606.7,
-    "pulse": 66.9,
+    "elo_today": 1607.7,
+    "pulse": 67.1,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 83.5,
-     "roster": 24.5,
+     "roster": 25.4,
      "players": -18.5,
      "fatigue": 12.2
     },
     "reasons": [
      [
       "Sila súpisky",
-      24
+      25
      ],
      [
       "Bez Chet Holmgren, Jalen Williams",
@@ -60,6 +60,308 @@
      [
       "3. zápas výjazdu",
       14
+     ]
+    ]
+   }
+  },
+  "0022600447": {
+   "game_id": "0022600447",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-27 23:00:00+00:00",
+   "locked_at": "2026-12-26T23:01:14+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-26T23:01:12Z",
+   "neutral": false,
+   "p_home": 0.876,
+   "margin_home": 14.1,
+   "home": {
+    "team": "CLE",
+    "elo": 1509.3,
+    "elo_today": 1533.6,
+    "pulse": 54.8,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 4.3,
+     "roster": 19.4,
+     "players": 0.0,
+     "fatigue": 4.9
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      19
+     ]
+    ]
+   },
+   "away": {
+    "team": "WAS",
+    "elo": 1340.5,
+    "elo_today": 1216.6,
+    "pulse": 1.9,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": true,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -164.5,
+     "roster": 13.9,
+     "players": -92.9,
+     "fatigue": -45.0
+    },
+    "reasons": [
+     [
+      "Bez Anthony Davis",
+      -93
+     ],
+     [
+      "2. zápas za 2 dni",
+      -49
+     ],
+     [
+      "Sila súpisky",
+      14
+     ]
+    ]
+   }
+  },
+  "0022600448": {
+   "game_id": "0022600448",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-27 23:00:00+00:00",
+   "locked_at": "2026-12-26T23:01:14+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-26T23:01:12Z",
+   "neutral": false,
+   "p_home": 0.743,
+   "margin_home": 7.7,
+   "home": {
+    "team": "MIA",
+    "elo": 1527.2,
+    "elo_today": 1565.2,
+    "pulse": 60.0,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 22.2,
+     "roster": 32.4,
+     "players": 0.0,
+     "fatigue": 5.6
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      32
+     ]
+    ]
+   },
+   "away": {
+    "team": "CHA",
+    "elo": 1497.9,
+    "elo_today": 1429.2,
+    "pulse": 37.4,
+    "tier": "Kritický",
+    "normal_tier": "Oslabený",
+    "dropped": true,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -7.1,
+     "roster": -27.6,
+     "players": -5.0,
+     "fatigue": -36.2
+    },
+    "reasons": [
+     [
+      "2. zápas za 2 dni",
+      -49
+     ],
+     [
+      "Sila súpisky",
+      -28
+     ],
+     [
+      "3. zápas výjazdu",
+      14
+     ]
+    ]
+   }
+  },
+  "0022600449": {
+   "game_id": "0022600449",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-27 23:00:00+00:00",
+   "locked_at": "2026-12-26T23:01:14+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-26T23:01:12Z",
+   "neutral": false,
+   "p_home": 0.855,
+   "margin_home": 12.8,
+   "home": {
+    "team": "NYK",
+    "elo": 1568.9,
+    "elo_today": 1614.7,
+    "pulse": 68.3,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 63.9,
+     "roster": 43.8,
+     "players": 0.0,
+     "fatigue": 2.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      44
+     ]
+    ]
+   },
+   "away": {
+    "team": "BKN",
+    "elo": 1393.9,
+    "elo_today": 1335.1,
+    "pulse": 21.7,
+    "tier": "Kritický",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -111.1,
+     "roster": -14.3,
+     "players": 0.0,
+     "fatigue": -44.5
+    },
+    "reasons": [
+     [
+      "2. zápas za 2 dni",
+      -49
+     ],
+     [
+      "Sila súpisky",
+      -14
+     ]
+    ]
+   }
+  },
+  "0022600450": {
+   "game_id": "0022600450",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-27 23:00:00+00:00",
+   "locked_at": "2026-12-26T23:01:14+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-26T23:01:12Z",
+   "neutral": false,
+   "p_home": 0.748,
+   "margin_home": 7.9,
+   "home": {
+    "team": "ORL",
+    "elo": 1519.0,
+    "elo_today": 1429.8,
+    "pulse": 37.5,
+    "tier": "Oslabený",
+    "normal_tier": "Stabilný",
+    "dropped": true,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 14.0,
+     "roster": 28.5,
+     "players": -75.7,
+     "fatigue": -42.0
+    },
+    "reasons": [
+     [
+      "Bez Paolo Banchero, Franz Wagner",
+      -76
+     ],
+     [
+      "2. zápas za 2 dni",
+      -43
+     ],
+     [
+      "Sila súpisky",
+      28
+     ]
+    ]
+   },
+   "away": {
+    "team": "MIL",
+    "elo": 1309.1,
+    "elo_today": 1287.9,
+    "pulse": 13.8,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -195.9,
+     "roster": -27.7,
+     "players": 0.0,
+     "fatigue": 6.4
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      -28
+     ]
+    ]
+   }
+  },
+  "0022600451": {
+   "game_id": "0022600451",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-27 23:00:00+00:00",
+   "locked_at": "2026-12-26T23:01:14+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-26T23:01:12Z",
+   "neutral": false,
+   "p_home": 0.566,
+   "margin_home": 1.9,
+   "home": {
+    "team": "SAC",
+    "elo": 1289.7,
+    "elo_today": 1291.6,
+    "pulse": 14.4,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -215.3,
+     "roster": -2.1,
+     "players": 0.0,
+     "fatigue": 4.0
+    },
+    "reasons": []
+   },
+   "away": {
+    "team": "UTA",
+    "elo": 1376.5,
+    "elo_today": 1316.8,
+    "pulse": 18.6,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -128.5,
+     "roster": -12.3,
+     "players": -1.9,
+     "fatigue": -45.4
+    },
+    "reasons": [
+     [
+      "2. zápas za 2 dni",
+      -49
+     ],
+     [
+      "Sila súpisky",
+      -12
      ]
     ]
    }
