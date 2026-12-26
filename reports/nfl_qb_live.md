@@ -2,9 +2,9 @@
 
 Model `nfl-elo-qb-v1` (Elo z G0-NFL + náhradník quarterback −65 Elo), tipy zamknuté pred výkopom (`team_pulse.nfl.predict`), výsledky z nflverse games.csv (zdroj nflverse / Lee Sharpe). Brána G2 2026-11-12 – 2027-01-10: log loss ≤ 0,6602 (`docs/gate-nfl-qb-G2.md`).
 
-Stav k 2026-12-25 16:33 UTC: zamknutých tipov 104, vyhodnotených 88, čaká na výsledok 16.
+Stav k 2026-12-26 01:08 UTC: zamknutých tipov 104, vyhodnotených 90, čaká na výsledok 14.
 
-**Spolu: 60 z 88 (68,2 %), log loss 0,5833, Brier 0,2012**
+**Spolu: 62 z 90 (68,9 %), log loss 0,5803, Brier 0,1997**
 
 ## Po týždňoch
 
@@ -16,7 +16,7 @@ Stav k 2026-12-25 16:33 UTC: zamknutých tipov 104, vyhodnotených 88, čaká na
 |       13 |       14 |            9 | 64,3 %     | 0,6539     |
 |       14 |       15 |           11 | 73,3 %     | 0,5027     |
 |       15 |       15 |           10 | 66,7 %     | 0,6444     |
-|       16 |        1 |            1 | 100,0 %    | 0,4624     |
+|       16 |        3 |            3 | 100,0 %    | 0,4528     |
 
 ## Posledný týždeň (16.)
 
@@ -25,3 +25,5 @@ Výsledok je hostia : domáci.
 | zápas     | tip   | šanca   | výsledok   |    |
 |:----------|:------|:--------|:-----------|:---|
 | HOU @ PHI | HOU   | 63 %    | 17:13      | ✅  |
+| GB @ CHI  | CHI   | 72 %    | 19:21      | ✅  |
+| BUF @ DEN | BUF   | 56 %    | 24:20      | ✅  |
