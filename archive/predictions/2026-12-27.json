@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-27",
+ "games": {
+  "0022600446": {
+   "game_id": "0022600446",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-27 20:30:00+00:00",
+   "locked_at": "2026-12-26T20:31:01+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-26T20:30:51Z",
+   "neutral": false,
+   "p_home": 0.71,
+   "margin_home": 6.4,
+   "home": {
+    "team": "HOU",
+    "elo": 1660.0,
+    "elo_today": 1708.8,
+    "pulse": 84.0,
+    "tier": "Silný",
+    "normal_tier": "Silný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 155.0,
+     "roster": 41.6,
+     "players": -0.6,
+     "fatigue": 7.9
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      42
+     ]
+    ]
+   },
+   "away": {
+    "team": "OKC",
+    "elo": 1588.5,
+    "elo_today": 1606.9,
+    "pulse": 67.0,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 83.5,
+     "roster": 24.7,
+     "players": -18.5,
+     "fatigue": 12.2
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      25
+     ],
+     [
+      "Bez Chet Holmgren, Jalen Williams",
+      -18
+     ],
+     [
+      "3. zápas výjazdu",
+      14
+     ]
+    ]
+   }
+  }
+ }
+}
