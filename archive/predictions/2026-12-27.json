@@ -5,9 +5,9 @@
    "game_id": "0022600446",
    "kind": "regular",
    "tipoff_utc": "2026-12-27 20:30:00+00:00",
-   "locked_at": "2026-12-27T00:31:04+00:00",
+   "locked_at": "2026-12-27T01:01:12+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-27T00:30:53Z",
+   "injuries_timestamp": "2026-12-27T01:01:11Z",
    "neutral": false,
    "p_home": 0.809,
    "margin_home": 10.4,
@@ -68,9 +68,9 @@
    "game_id": "0022600447",
    "kind": "regular",
    "tipoff_utc": "2026-12-27 23:00:00+00:00",
-   "locked_at": "2026-12-27T00:31:04+00:00",
+   "locked_at": "2026-12-27T01:01:12+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-27T00:30:53Z",
+   "injuries_timestamp": "2026-12-27T01:01:11Z",
    "neutral": false,
    "p_home": 0.849,
    "margin_home": 12.5,
@@ -131,9 +131,9 @@
    "game_id": "0022600448",
    "kind": "regular",
    "tipoff_utc": "2026-12-27 23:00:00+00:00",
-   "locked_at": "2026-12-27T00:31:04+00:00",
+   "locked_at": "2026-12-27T01:01:12+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-27T00:30:53Z",
+   "injuries_timestamp": "2026-12-27T01:01:11Z",
    "neutral": false,
    "p_home": 0.743,
    "margin_home": 7.7,
@@ -194,9 +194,9 @@
    "game_id": "0022600449",
    "kind": "regular",
    "tipoff_utc": "2026-12-27 23:00:00+00:00",
-   "locked_at": "2026-12-27T00:31:04+00:00",
+   "locked_at": "2026-12-27T01:01:12+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-27T00:30:53Z",
+   "injuries_timestamp": "2026-12-27T01:01:11Z",
    "neutral": false,
    "p_home": 0.855,
    "margin_home": 12.8,
@@ -253,9 +253,9 @@
    "game_id": "0022600450",
    "kind": "regular",
    "tipoff_utc": "2026-12-27 23:00:00+00:00",
-   "locked_at": "2026-12-27T00:31:04+00:00",
+   "locked_at": "2026-12-27T01:01:12+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-27T00:30:53Z",
+   "injuries_timestamp": "2026-12-27T01:01:11Z",
    "neutral": false,
    "p_home": 0.748,
    "margin_home": 7.9,
@@ -316,9 +316,9 @@
    "game_id": "0022600451",
    "kind": "regular",
    "tipoff_utc": "2026-12-27 23:00:00+00:00",
-   "locked_at": "2026-12-27T00:31:04+00:00",
+   "locked_at": "2026-12-27T01:01:12+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-27T00:30:53Z",
+   "injuries_timestamp": "2026-12-27T01:01:11Z",
    "neutral": false,
    "p_home": 0.566,
    "margin_home": 1.9,
@@ -370,9 +370,9 @@
    "game_id": "0022600452",
    "kind": "regular",
    "tipoff_utc": "2026-12-28 00:00:00+00:00",
-   "locked_at": "2026-12-27T00:31:04+00:00",
+   "locked_at": "2026-12-27T01:01:12+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-27T00:30:53Z",
+   "injuries_timestamp": "2026-12-27T01:01:11Z",
    "neutral": false,
    "p_home": 0.581,
    "margin_home": 2.4,
@@ -441,9 +441,9 @@
    "game_id": "0022600453",
    "kind": "regular",
    "tipoff_utc": "2026-12-28 00:00:00+00:00",
-   "locked_at": "2026-12-27T00:31:04+00:00",
+   "locked_at": "2026-12-27T01:01:12+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-27T00:30:53Z",
+   "injuries_timestamp": "2026-12-27T01:01:11Z",
    "neutral": false,
    "p_home": 0.794,
    "margin_home": 9.7,
@@ -496,6 +496,73 @@
      [
       "Bez Jalen Johnson",
       -46
+     ]
+    ]
+   }
+  },
+  "0022600454": {
+   "game_id": "0022600454",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-28 01:00:00+00:00",
+   "locked_at": "2026-12-27T01:01:12+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-27T01:01:11Z",
+   "neutral": false,
+   "p_home": 0.822,
+   "margin_home": 11.0,
+   "home": {
+    "team": "DEN",
+    "elo": 1581.7,
+    "elo_today": 1631.8,
+    "pulse": 71.1,
+    "tier": "Silný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 76.7,
+     "roster": 60.1,
+     "players": 0.0,
+     "fatigue": -10.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      60
+     ],
+     [
+      "Posun na východ o 1 h",
+      -15
+     ]
+    ]
+   },
+   "away": {
+    "team": "IND",
+    "elo": 1500.8,
+    "elo_today": 1400.9,
+    "pulse": 32.7,
+    "tier": "Kritický",
+    "normal_tier": "Oslabený",
+    "dropped": true,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -4.2,
+     "roster": 6.1,
+     "players": -39.1,
+     "fatigue": -66.9
+    },
+    "reasons": [
+     [
+      "2. zápas za 2 dni",
+      -49
+     ],
+     [
+      "Hrá vo výške",
+      -40
+     ],
+     [
+      "Bez Tyrese Haliburton",
+      -39
      ]
     ]
    }
