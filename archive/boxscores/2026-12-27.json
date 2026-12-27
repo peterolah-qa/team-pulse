@@ -1,0 +1,219 @@
+{
+ "date": "2026-12-27",
+ "games": {
+  "0022600446": {
+   "game_id": "0022600446",
+   "espn_id": "401910195",
+   "date": "2026-12-27",
+   "kind": "regular",
+   "home": "HOU",
+   "away": "OKC",
+   "pts_home": 102,
+   "pts_away": 119,
+   "box": {
+    "OKC": [
+     {
+      "player": "Bennett Stirtz",
+      "min": 36,
+      "pts": 19,
+      "reb": 5,
+      "ast": 8,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jared McCain",
+      "min": 31,
+      "pts": 29,
+      "reb": 5,
+      "ast": 5,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Micah Peavy",
+      "min": 31,
+      "pts": 8,
+      "reb": 7,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Aday Mara",
+      "min": 29,
+      "pts": 13,
+      "reb": 6,
+      "ast": 2,
+      "blk": 3,
+      "stl": 0
+     },
+     {
+      "player": "Josh Dix",
+      "min": 26,
+      "pts": 8,
+      "reb": 6,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Kenrich Williams",
+      "min": 24,
+      "pts": 10,
+      "reb": 3,
+      "ast": 3,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Brooks Barnhizer",
+      "min": 23,
+      "pts": 10,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Nikola Topic",
+      "min": 22,
+      "pts": 20,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Nique Clifford",
+      "min": 18,
+      "pts": 2,
+      "reb": 4,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     }
+    ],
+    "HOU": [
+     {
+      "player": "Alperen Sengun",
+      "min": 40,
+      "pts": 36,
+      "reb": 18,
+      "ast": 4,
+      "blk": 2,
+      "stl": 2
+     },
+     {
+      "player": "Kevin Durant",
+      "min": 36,
+      "pts": 18,
+      "reb": 4,
+      "ast": 3,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Amen Thompson",
+      "min": 32,
+      "pts": 11,
+      "reb": 10,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Fred VanVleet",
+      "min": 31,
+      "pts": 8,
+      "reb": 0,
+      "ast": 5,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Jabari Smith Jr.",
+      "min": 29,
+      "pts": 13,
+      "reb": 3,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Tari Eason",
+      "min": 25,
+      "pts": 11,
+      "reb": 7,
+      "ast": 1,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Reed Sheppard",
+      "min": 16,
+      "pts": 4,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Marcus Smart",
+      "min": 16,
+      "pts": 0,
+      "reb": 1,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Steven Adams",
+      "min": 6,
+      "pts": 1,
+      "reb": 2,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Bogdan Bogdanovic",
+      "min": 5,
+      "pts": 0,
+      "reb": 0,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jae'Sean Tate",
+      "min": 1,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Isaiah Crawford",
+      "min": 1,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Oscar Tshiebwe",
+      "min": 1,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
+  }
+ }
+}
