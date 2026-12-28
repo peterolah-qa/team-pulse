@@ -5,24 +5,24 @@
    "game_id": "0022600458",
    "kind": "regular",
    "tipoff_utc": "2026-12-29 00:30:00+00:00",
-   "locked_at": "2026-12-28T00:31:03+00:00",
+   "locked_at": "2026-12-28T01:01:15+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-28T00:30:57Z",
+   "injuries_timestamp": "2026-12-28T01:01:09Z",
    "neutral": false,
    "p_home": 0.681,
    "margin_home": 5.5,
    "home": {
     "team": "TOR",
     "elo": 1463.9,
-    "elo_today": 1409.3,
-    "pulse": 34.1,
+    "elo_today": 1409.0,
+    "pulse": 34.0,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -41.1,
-     "roster": 57.8,
+     "roster": 57.4,
      "players": -117.4,
      "fatigue": 5.0
     },
@@ -33,26 +33,85 @@
      ],
      [
       "Sila súpisky",
-      58
+      57
      ]
     ]
    },
    "away": {
     "team": "NOP",
     "elo": 1328.0,
-    "elo_today": 1335.0,
-    "pulse": 21.7,
+    "elo_today": 1334.6,
+    "pulse": 21.6,
     "tier": "Kritický",
     "normal_tier": "Kritický",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -177.0,
-     "roster": -1.8,
+     "roster": -2.1,
      "players": 0.0,
      "fatigue": 8.8
     },
     "reasons": []
+   }
+  },
+  "0022600459": {
+   "game_id": "0022600459",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-29 01:00:00+00:00",
+   "locked_at": "2026-12-28T01:01:15+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-28T01:01:09Z",
+   "neutral": false,
+   "p_home": 0.825,
+   "margin_home": 11.2,
+   "home": {
+    "team": "BOS",
+    "elo": 1694.8,
+    "elo_today": 1721.8,
+    "pulse": 86.1,
+    "tier": "Silný",
+    "normal_tier": "Silný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 189.8,
+     "roster": 24.0,
+     "players": 0.0,
+     "fatigue": 3.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      24
+     ]
+    ]
+   },
+   "away": {
+    "team": "CLE",
+    "elo": 1509.3,
+    "elo_today": 1486.9,
+    "pulse": 47.0,
+    "tier": "Oslabený",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 4.3,
+     "roster": 23.0,
+     "players": 0.0,
+     "fatigue": -45.5
+    },
+    "reasons": [
+     [
+      "2. zápas za 2 dni",
+      -49
+     ],
+     [
+      "Sila súpisky",
+      23
+     ]
+    ]
    }
   }
  }
