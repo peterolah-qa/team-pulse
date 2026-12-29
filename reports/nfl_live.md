@@ -2,7 +2,7 @@
 
 Model `nfl-elo-v1` (Elo z brány G0-NFL: K 20, výhoda domáceho 48, prenos 0,6), tipy zamknuté pred výkopom (`team_pulse.nfl.predict`), výsledky z nflverse games.csv (zdroj nflverse / Lee Sharpe). Brána G2 2026-10-29 – 2027-01-10: log loss ≤ 0,6620 (`docs/gate-nfl-G2.md`).
 
-Stav k 2026-12-28 19:59 UTC: zamknutých tipov 133, vyhodnotených 131, čaká na výsledok 2.
+Stav k 2026-12-29 03:41 UTC: zamknutých tipov 133, vyhodnotených 131, čaká na výsledok 2.
 
 **Spolu: 85 z 131 (64,9 %), log loss 0,5768, Brier 0,1980**
 
