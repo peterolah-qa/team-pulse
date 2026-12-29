@@ -1,0 +1,113 @@
+{
+ "games": {
+  "2026020637": {
+   "game_id": "2026020637",
+   "date": "2026-12-30",
+   "tipoff_utc": "2026-12-30T21:00:00Z",
+   "kind": "regular",
+   "neutral": false,
+   "p_home": 0.47,
+   "tip": "WSH",
+   "home": {
+    "team": "NYI",
+    "elo": 1490.5,
+    "reasons": {}
+   },
+   "away": {
+    "team": "WSH",
+    "elo": 1537.1,
+    "reasons": {}
+   },
+   "model": "nhl-v1",
+   "locked_at": "2026-12-29T09:15:24+00:00"
+  },
+  "2026020638": {
+   "game_id": "2026020638",
+   "date": "2026-12-30",
+   "tipoff_utc": "2026-12-31T00:00:00Z",
+   "kind": "regular",
+   "neutral": false,
+   "p_home": 0.542,
+   "tip": "FLA",
+   "home": {
+    "team": "FLA",
+    "elo": 1534.9,
+    "reasons": {}
+   },
+   "away": {
+    "team": "BUF",
+    "elo": 1534.8,
+    "reasons": {}
+   },
+   "model": "nhl-v1",
+   "locked_at": "2026-12-29T09:15:24+00:00"
+  },
+  "2026020639": {
+   "game_id": "2026020639",
+   "date": "2026-12-30",
+   "tipoff_utc": "2026-12-31T00:30:00Z",
+   "kind": "regular",
+   "neutral": false,
+   "p_home": 0.476,
+   "tip": "EDM",
+   "home": {
+    "team": "BOS",
+    "elo": 1512.9,
+    "reasons": {}
+   },
+   "away": {
+    "team": "EDM",
+    "elo": 1559.8,
+    "reasons": {}
+   },
+   "model": "nhl-v1",
+   "locked_at": "2026-12-29T09:15:24+00:00"
+  },
+  "2026020640": {
+   "game_id": "2026020640",
+   "date": "2026-12-30",
+   "tipoff_utc": "2026-12-31T02:30:00Z",
+   "kind": "regular",
+   "neutral": false,
+   "p_home": 0.482,
+   "tip": "SEA",
+   "home": {
+    "team": "VAN",
+    "elo": 1371.7,
+    "reasons": {}
+   },
+   "away": {
+    "team": "SEA",
+    "elo": 1453.7,
+    "reasons": {
+     "back-to-back": -38.5
+    }
+   },
+   "model": "nhl-v1",
+   "locked_at": "2026-12-29T09:15:24+00:00"
+  },
+  "2026020641": {
+   "game_id": "2026020641",
+   "date": "2026-12-30",
+   "tipoff_utc": "2026-12-31T03:00:00Z",
+   "kind": "regular",
+   "neutral": false,
+   "p_home": 0.661,
+   "tip": "LAK",
+   "home": {
+    "team": "LAK",
+    "elo": 1485.6,
+    "reasons": {}
+   },
+   "away": {
+    "team": "TOR",
+    "elo": 1442.7,
+    "reasons": {
+     "back-to-back": -38.5
+    }
+   },
+   "model": "nhl-v1",
+   "locked_at": "2026-12-29T09:15:24+00:00"
+  }
+ }
+}
