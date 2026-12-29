@@ -1,0 +1,186 @@
+{
+ "date": "2026-12-29",
+ "games": {
+  "0022600462": {
+   "game_id": "0022600462",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-30 00:00:00+00:00",
+   "locked_at": "2026-12-29T00:01:10+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-29T00:01:04Z",
+   "neutral": false,
+   "p_home": 0.668,
+   "margin_home": 5.1,
+   "home": {
+    "team": "ATL",
+    "elo": 1563.8,
+    "elo_today": 1510.4,
+    "pulse": 50.9,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 58.8,
+     "roster": 0.3,
+     "players": -37.5,
+     "fatigue": -16.2
+    },
+    "reasons": [
+     [
+      "Bez Jalen Johnson",
+      -38
+     ],
+     [
+      "Posun na východ o 1 h",
+      -15
+     ]
+    ]
+   },
+   "away": {
+    "team": "CHI",
+    "elo": 1468.4,
+    "elo_today": 1447.3,
+    "pulse": 40.4,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -36.6,
+     "roster": -28.5,
+     "players": 0.0,
+     "fatigue": 7.5
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      -28
+     ]
+    ]
+   }
+  },
+  "0022600463": {
+   "game_id": "0022600463",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-30 00:00:00+00:00",
+   "locked_at": "2026-12-29T00:01:10+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-29T00:01:04Z",
+   "neutral": false,
+   "p_home": 0.589,
+   "margin_home": 2.6,
+   "home": {
+    "team": "CHA",
+    "elo": 1518.6,
+    "elo_today": 1482.5,
+    "pulse": 46.3,
+    "tier": "Oslabený",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 13.6,
+     "roster": -27.2,
+     "players": -6.8,
+     "fatigue": -2.1
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      -27
+     ]
+    ]
+   },
+   "away": {
+    "team": "ORL",
+    "elo": 1529.8,
+    "elo_today": 1488.8,
+    "pulse": 47.3,
+    "tier": "Oslabený",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 24.8,
+     "roster": 26.7,
+     "players": -63.9,
+     "fatigue": -3.8
+    },
+    "reasons": [
+     [
+      "Bez Paolo Banchero, Franz Wagner",
+      -64
+     ],
+     [
+      "Sila súpisky",
+      27
+     ]
+    ]
+   }
+  },
+  "0022600464": {
+   "game_id": "0022600464",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-30 00:00:00+00:00",
+   "locked_at": "2026-12-29T00:01:10+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-29T00:01:04Z",
+   "neutral": false,
+   "p_home": 0.682,
+   "margin_home": 5.5,
+   "home": {
+    "team": "IND",
+    "elo": 1496.2,
+    "elo_today": 1415.5,
+    "pulse": 35.1,
+    "tier": "Kritický",
+    "normal_tier": "Oslabený",
+    "dropped": true,
+    "confidence": "stredná",
+    "layers": {
+     "strength": -8.8,
+     "roster": 4.2,
+     "players": -54.3,
+     "fatigue": -30.5
+    },
+    "reasons": [
+     [
+      "Bez Tyrese Haliburton, Pascal Siakam (?)",
+      -54
+     ],
+     [
+      "Posun na východ o 2 h",
+      -29
+     ]
+    ]
+   },
+   "away": {
+    "team": "LAC",
+    "elo": 1367.1,
+    "elo_today": 1340.4,
+    "pulse": 22.6,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -137.9,
+     "roster": -29.5,
+     "players": -4.2,
+     "fatigue": 7.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      -30
+     ],
+     [
+      "Posun na východ o 3 h",
+      13
+     ]
+    ]
+   }
+  }
+ }
+}
