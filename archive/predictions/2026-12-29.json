@@ -5,9 +5,9 @@
    "game_id": "0022600462",
    "kind": "regular",
    "tipoff_utc": "2026-12-30 00:00:00+00:00",
-   "locked_at": "2026-12-29T02:31:05+00:00",
+   "locked_at": "2026-12-29T03:01:14+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-29T02:30:56Z",
+   "injuries_timestamp": "2026-12-29T03:01:04Z",
    "neutral": false,
    "p_home": 0.668,
    "margin_home": 5.1,
@@ -64,9 +64,9 @@
    "game_id": "0022600463",
    "kind": "regular",
    "tipoff_utc": "2026-12-30 00:00:00+00:00",
-   "locked_at": "2026-12-29T02:31:05+00:00",
+   "locked_at": "2026-12-29T03:01:14+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-29T02:30:56Z",
+   "injuries_timestamp": "2026-12-29T03:01:04Z",
    "neutral": false,
    "p_home": 0.589,
    "margin_home": 2.6,
@@ -123,9 +123,9 @@
    "game_id": "0022600464",
    "kind": "regular",
    "tipoff_utc": "2026-12-30 00:00:00+00:00",
-   "locked_at": "2026-12-29T02:31:05+00:00",
+   "locked_at": "2026-12-29T03:01:14+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-29T02:30:56Z",
+   "injuries_timestamp": "2026-12-29T03:01:04Z",
    "neutral": false,
    "p_home": 0.682,
    "margin_home": 5.5,
@@ -186,9 +186,9 @@
    "game_id": "0022600465",
    "kind": "regular",
    "tipoff_utc": "2026-12-30 01:00:00+00:00",
-   "locked_at": "2026-12-29T02:31:05+00:00",
+   "locked_at": "2026-12-29T03:01:14+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-29T02:30:56Z",
+   "injuries_timestamp": "2026-12-29T03:01:04Z",
    "neutral": false,
    "p_home": 0.585,
    "margin_home": 2.5,
@@ -245,9 +245,9 @@
    "game_id": "0022600466",
    "kind": "regular",
    "tipoff_utc": "2026-12-30 01:00:00+00:00",
-   "locked_at": "2026-12-29T02:31:05+00:00",
+   "locked_at": "2026-12-29T03:01:14+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-29T02:30:56Z",
+   "injuries_timestamp": "2026-12-29T03:01:04Z",
    "neutral": false,
    "p_home": 0.34,
    "margin_home": -4.8,
@@ -308,9 +308,9 @@
    "game_id": "0022600467",
    "kind": "regular",
    "tipoff_utc": "2026-12-30 01:00:00+00:00",
-   "locked_at": "2026-12-29T02:31:05+00:00",
+   "locked_at": "2026-12-29T03:01:14+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-29T02:30:56Z",
+   "injuries_timestamp": "2026-12-29T03:01:04Z",
    "neutral": false,
    "p_home": 0.887,
    "margin_home": 14.9,
@@ -359,6 +359,123 @@
      [
       "Sila súpisky",
       -29
+     ]
+    ]
+   }
+  },
+  "0022600468": {
+   "game_id": "0022600468",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-30 03:00:00+00:00",
+   "locked_at": "2026-12-29T03:01:14+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-29T03:01:04Z",
+   "neutral": false,
+   "p_home": 0.737,
+   "margin_home": 7.4,
+   "home": {
+    "team": "POR",
+    "elo": 1506.4,
+    "elo_today": 1506.1,
+    "pulse": 50.2,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "nízka",
+    "layers": {
+     "strength": 1.4,
+     "roster": 16.9,
+     "players": -18.8,
+     "fatigue": 1.7
+    },
+    "reasons": [
+     [
+      "Bez Damian Lillard, Donovan Clingan (?)",
+      -19
+     ],
+     [
+      "Sila súpisky",
+      17
+     ]
+    ]
+   },
+   "away": {
+    "team": "BKN",
+    "elo": 1393.9,
+    "elo_today": 1376.2,
+    "pulse": 28.5,
+    "tier": "Kritický",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -111.1,
+     "roster": -15.1,
+     "players": 0.0,
+     "fatigue": -2.6
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      -15
+     ]
+    ]
+   }
+  },
+  "0022600469": {
+   "game_id": "0022600469",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-30 03:00:00+00:00",
+   "locked_at": "2026-12-29T03:01:14+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-29T03:01:04Z",
+   "neutral": false,
+   "p_home": 0.292,
+   "margin_home": -6.4,
+   "home": {
+    "team": "SAC",
+    "elo": 1283.0,
+    "elo_today": 1284.6,
+    "pulse": 13.3,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -222.0,
+     "roster": -0.4,
+     "players": 0.0,
+     "fatigue": 2.0
+    },
+    "reasons": []
+   },
+   "away": {
+    "team": "PHI",
+    "elo": 1528.5,
+    "elo_today": 1542.2,
+    "pulse": 56.2,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "nízka",
+    "layers": {
+     "strength": 23.5,
+     "roster": 62.9,
+     "players": -62.6,
+     "fatigue": 13.5
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      63
+     ],
+     [
+      "Bez LeBron James (?), Joel Embiid (?)",
+      -63
+     ],
+     [
+      "3. zápas výjazdu",
+      14
      ]
     ]
    }
