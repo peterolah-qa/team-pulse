@@ -1,0 +1,264 @@
+{
+ "date": "2026-12-28",
+ "games": {
+  "0022600458": {
+   "game_id": "0022600458",
+   "espn_id": "401910207",
+   "date": "2026-12-28",
+   "kind": "regular",
+   "home": "TOR",
+   "away": "NOP",
+   "pts_home": 108,
+   "pts_away": 95,
+   "box": {
+    "NOP": [
+     {
+      "player": "Zion Williamson",
+      "min": 30,
+      "pts": 12,
+      "reb": 3,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jeremiah Fears",
+      "min": 29,
+      "pts": 14,
+      "reb": 4,
+      "ast": 6,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Jalen Green",
+      "min": 27,
+      "pts": 14,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Michael Porter Jr.",
+      "min": 25,
+      "pts": 10,
+      "reb": 0,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Saddiq Bey",
+      "min": 23,
+      "pts": 16,
+      "reb": 3,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Herbert Jones",
+      "min": 21,
+      "pts": 4,
+      "reb": 5,
+      "ast": 0,
+      "blk": 3,
+      "stl": 5
+     },
+     {
+      "player": "Derik Queen",
+      "min": 20,
+      "pts": 6,
+      "reb": 9,
+      "ast": 5,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Trendon Watford",
+      "min": 16,
+      "pts": 3,
+      "reb": 2,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "DeAndre Jordan",
+      "min": 15,
+      "pts": 0,
+      "reb": 6,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Bennedict Mathurin",
+      "min": 10,
+      "pts": 6,
+      "reb": 1,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Terance Mann",
+      "min": 8,
+      "pts": 6,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Bryce McGowens",
+      "min": 7,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Yves Missi",
+      "min": 6,
+      "pts": 2,
+      "reb": 2,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Karlo Matkovic",
+      "min": 3,
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "TOR": [
+     {
+      "player": "RJ Barrett",
+      "min": 36,
+      "pts": 27,
+      "reb": 4,
+      "ast": 5,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Immanuel Quickley",
+      "min": 30,
+      "pts": 23,
+      "reb": 4,
+      "ast": 10,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Collin Murray-Boyles",
+      "min": 30,
+      "pts": 14,
+      "reb": 13,
+      "ast": 2,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Jakob Poeltl",
+      "min": 29,
+      "pts": 20,
+      "reb": 9,
+      "ast": 4,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Jamal Shead",
+      "min": 25,
+      "pts": 2,
+      "reb": 3,
+      "ast": 5,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Jamison Battle",
+      "min": 22,
+      "pts": 5,
+      "reb": 5,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Ja'Kobe Walter",
+      "min": 21,
+      "pts": 9,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Allen Graves",
+      "min": 18,
+      "pts": 2,
+      "reb": 5,
+      "ast": 0,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Alijah Martin",
+      "min": 17,
+      "pts": 6,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Nate Bittle",
+      "min": 5,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Kyle Anderson",
+      "min": 3,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Malachi Smith",
+      "min": 3,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jaden Bradley",
+      "min": 3,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
+  }
+ }
+}
