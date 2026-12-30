@@ -1,6 +1,202 @@
 {
  "date": "2026-12-29",
  "games": {
+  "0022600462": {
+   "game_id": "0022600462",
+   "espn_id": "401910211",
+   "date": "2026-12-29",
+   "kind": "regular",
+   "home": "ATL",
+   "away": "CHI",
+   "pts_home": 112,
+   "pts_away": 111,
+   "box": {
+    "CHI": [
+     {
+      "player": "Matas Buzelis",
+      "min": 32,
+      "pts": 14,
+      "reb": 10,
+      "ast": 3,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Josh Giddey",
+      "min": 30,
+      "pts": 15,
+      "reb": 11,
+      "ast": 12,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Norman Powell",
+      "min": 27,
+      "pts": 17,
+      "reb": 3,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Nic Claxton",
+      "min": 27,
+      "pts": 12,
+      "reb": 10,
+      "ast": 5,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Buddy Hield",
+      "min": 23,
+      "pts": 12,
+      "reb": 1,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Isaac Okoro",
+      "min": 22,
+      "pts": 6,
+      "reb": 0,
+      "ast": 2,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Tre Jones",
+      "min": 21,
+      "pts": 13,
+      "reb": 1,
+      "ast": 2,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Caleb Wilson",
+      "min": 19,
+      "pts": 8,
+      "reb": 4,
+      "ast": 2,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Zach Collins",
+      "min": 18,
+      "pts": 6,
+      "reb": 4,
+      "ast": 2,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Noa Essengue",
+      "min": 16,
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Patrick Williams",
+      "min": 6,
+      "pts": 6,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "ATL": [
+     {
+      "player": "Dyson Daniels",
+      "min": 36,
+      "pts": 18,
+      "reb": 15,
+      "ast": 7,
+      "blk": 1,
+      "stl": 5
+     },
+     {
+      "player": "Nickeil Alexander-Walker",
+      "min": 32,
+      "pts": 28,
+      "reb": 3,
+      "ast": 3,
+      "blk": 2,
+      "stl": 1
+     },
+     {
+      "player": "Kingston Flemings",
+      "min": 30,
+      "pts": 16,
+      "reb": 3,
+      "ast": 5,
+      "blk": 0,
+      "stl": 4
+     },
+     {
+      "player": "Onyeka Okongwu",
+      "min": 29,
+      "pts": 15,
+      "reb": 8,
+      "ast": 0,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Luguentz Dort",
+      "min": 29,
+      "pts": 8,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Zuby Ejiofor",
+      "min": 26,
+      "pts": 9,
+      "reb": 5,
+      "ast": 1,
+      "blk": 2,
+      "stl": 1
+     },
+     {
+      "player": "Corey Kispert",
+      "min": 23,
+      "pts": 11,
+      "reb": 6,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jock Landale",
+      "min": 18,
+      "pts": 5,
+      "reb": 3,
+      "ast": 5,
+      "blk": 1,
+      "stl": 3
+     },
+     {
+      "player": "CJ McCollum",
+      "min": 18,
+      "pts": 2,
+      "reb": 3,
+      "ast": 1,
+      "blk": 1,
+      "stl": 1
+     }
+    ]
+   }
+  },
   "0022600463": {
    "game_id": "0022600463",
    "espn_id": "401910212",
@@ -227,6 +423,220 @@
       "pts": 0,
       "reb": 0,
       "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
+  },
+  "0022600464": {
+   "game_id": "0022600464",
+   "espn_id": "401910213",
+   "date": "2026-12-29",
+   "kind": "regular",
+   "home": "IND",
+   "away": "LAC",
+   "pts_home": 120,
+   "pts_away": 118,
+   "box": {
+    "LAC": [
+     {
+      "player": "Brandon Ingram",
+      "min": 35,
+      "pts": 18,
+      "reb": 4,
+      "ast": 6,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Max Strus",
+      "min": 31,
+      "pts": 14,
+      "reb": 5,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Aaron Gordon",
+      "min": 29,
+      "pts": 21,
+      "reb": 10,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Keaton Wagler",
+      "min": 29,
+      "pts": 21,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Kobe Sanders",
+      "min": 27,
+      "pts": 6,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Brook Lopez",
+      "min": 23,
+      "pts": 3,
+      "reb": 7,
+      "ast": 2,
+      "blk": 2,
+      "stl": 1
+     },
+     {
+      "player": "Baba Miller",
+      "min": 19,
+      "pts": 19,
+      "reb": 5,
+      "ast": 2,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Yanic Konan Niederhauser",
+      "min": 17,
+      "pts": 6,
+      "reb": 7,
+      "ast": 0,
+      "blk": 2,
+      "stl": 1
+     },
+     {
+      "player": "Jalen Pickett",
+      "min": 15,
+      "pts": 7,
+      "reb": 3,
+      "ast": 6,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Gradey Dick",
+      "min": 15,
+      "pts": 3,
+      "reb": 0,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "IND": [
+     {
+      "player": "Aaron Nesmith",
+      "min": 35,
+      "pts": 14,
+      "reb": 5,
+      "ast": 5,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Pascal Siakam",
+      "min": 33,
+      "pts": 26,
+      "reb": 3,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Kelly Oubre Jr.",
+      "min": 33,
+      "pts": 19,
+      "reb": 2,
+      "ast": 3,
+      "blk": 1,
+      "stl": 2
+     },
+     {
+      "player": "Andrew Nembhard",
+      "min": 33,
+      "pts": 10,
+      "reb": 0,
+      "ast": 9,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Ivica Zubac",
+      "min": 25,
+      "pts": 11,
+      "reb": 11,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Obi Toppin",
+      "min": 21,
+      "pts": 18,
+      "reb": 3,
+      "ast": 4,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "T.J. McConnell",
+      "min": 15,
+      "pts": 0,
+      "reb": 3,
+      "ast": 5,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Blake Wesley",
+      "min": 14,
+      "pts": 12,
+      "reb": 3,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jalen Slawson",
+      "min": 12,
+      "pts": 6,
+      "reb": 4,
+      "ast": 0,
+      "blk": 2,
+      "stl": 0
+     },
+     {
+      "player": "Johnny Furphy",
+      "min": 9,
+      "pts": 4,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Larry Nance Jr.",
+      "min": 8,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jay Huff",
+      "min": 3,
+      "pts": 0,
+      "reb": 1,
+      "ast": 1,
       "blk": 0,
       "stl": 0
      }
