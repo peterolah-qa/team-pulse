@@ -1730,6 +1730,238 @@
      }
     ]
    }
+  },
+  "0022600470": {
+   "game_id": "0022600470",
+   "espn_id": "401910219",
+   "date": "2026-12-29",
+   "kind": "regular",
+   "home": "LAL",
+   "away": "HOU",
+   "pts_home": 131,
+   "pts_away": 113,
+   "box": {
+    "HOU": [
+     {
+      "player": "Alperen Sengun",
+      "min": 38,
+      "pts": 28,
+      "reb": 8,
+      "ast": 6,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Amen Thompson",
+      "min": 37,
+      "pts": 15,
+      "reb": 8,
+      "ast": 8,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Kevin Durant",
+      "min": 33,
+      "pts": 16,
+      "reb": 3,
+      "ast": 5,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Jabari Smith Jr.",
+      "min": 33,
+      "pts": 13,
+      "reb": 5,
+      "ast": 0,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Fred VanVleet",
+      "min": 30,
+      "pts": 8,
+      "reb": 2,
+      "ast": 3,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Reed Sheppard",
+      "min": 23,
+      "pts": 23,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Marcus Smart",
+      "min": 16,
+      "pts": 6,
+      "reb": 0,
+      "ast": 2,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Steven Adams",
+      "min": 13,
+      "pts": 2,
+      "reb": 3,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Isaiah Crawford",
+      "min": 11,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Jae'Sean Tate",
+      "min": 4,
+      "pts": 2,
+      "reb": 3,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Clint Capela",
+      "min": 4,
+      "pts": 0,
+      "reb": 2,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "LAL": [
+     {
+      "player": "Luka Doncic",
+      "min": 35,
+      "pts": 40,
+      "reb": 3,
+      "ast": 10,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Austin Reaves",
+      "min": 35,
+      "pts": 19,
+      "reb": 2,
+      "ast": 7,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Walker Kessler",
+      "min": 33,
+      "pts": 13,
+      "reb": 14,
+      "ast": 3,
+      "blk": 3,
+      "stl": 0
+     },
+     {
+      "player": "Quentin Grimes",
+      "min": 30,
+      "pts": 21,
+      "reb": 6,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Matisse Thybulle",
+      "min": 24,
+      "pts": 0,
+      "reb": 2,
+      "ast": 2,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Sandro Mamukelashvili",
+      "min": 20,
+      "pts": 8,
+      "reb": 5,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jake LaRavia",
+      "min": 18,
+      "pts": 15,
+      "reb": 4,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Ziaire Williams",
+      "min": 16,
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Carson Cooper",
+      "min": 15,
+      "pts": 4,
+      "reb": 1,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Collin Sexton",
+      "min": 8,
+      "pts": 6,
+      "reb": 0,
+      "ast": 3,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Jaden Hardy",
+      "min": 2,
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Adou Thiero",
+      "min": 2,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Bronny James",
+      "min": 2,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
   }
  }
 }
