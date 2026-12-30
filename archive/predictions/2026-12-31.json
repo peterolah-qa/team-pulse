@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-31",
+ "games": {
+  "0022600477": {
+   "game_id": "0022600477",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-31 18:00:00+00:00",
+   "locked_at": "2026-12-30T18:01:21+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-30T18:01:09Z",
+   "neutral": false,
+   "p_home": 0.247,
+   "margin_home": -8.0,
+   "home": {
+    "team": "CHA",
+    "elo": 1533.0,
+    "elo_today": 1506.8,
+    "pulse": 50.3,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 28.0,
+     "roster": -23.4,
+     "players": -4.8,
+     "fatigue": 2.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      -23
+     ]
+    ]
+   },
+   "away": {
+    "team": "SAS",
+    "elo": 1742.8,
+    "elo_today": 1810.7,
+    "pulse": 100.0,
+    "tier": "Silný",
+    "normal_tier": "Silný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 237.8,
+     "roster": 55.0,
+     "players": 0.0,
+     "fatigue": 12.9
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      55
+     ]
+    ]
+   }
+  }
+ }
+}
