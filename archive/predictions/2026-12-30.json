@@ -5,24 +5,24 @@
    "game_id": "0022600471",
    "kind": "regular",
    "tipoff_utc": "2026-12-31 00:00:00+00:00",
-   "locked_at": "2026-12-30T00:01:17+00:00",
+   "locked_at": "2026-12-30T00:31:04+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-30T00:01:06Z",
+   "injuries_timestamp": "2026-12-30T00:30:53Z",
    "neutral": false,
    "p_home": 0.831,
    "margin_home": 11.5,
    "home": {
     "team": "DET",
     "elo": 1595.2,
-    "elo_today": 1571.3,
-    "pulse": 61.0,
+    "elo_today": 1570.1,
+    "pulse": 60.9,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 90.2,
-     "roster": 24.4,
+     "roster": 23.3,
      "players": -51.4,
      "fatigue": 3.0
     },
@@ -33,22 +33,22 @@
      ],
      [
       "Sila súpisky",
-      24
+      23
      ]
     ]
    },
    "away": {
     "team": "NOP",
     "elo": 1323.0,
-    "elo_today": 1329.1,
-    "pulse": 20.7,
+    "elo_today": 1328.0,
+    "pulse": 20.5,
     "tier": "Kritický",
     "normal_tier": "Kritický",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -182.0,
-     "roster": -8.1,
+     "roster": -9.2,
      "players": 0.0,
      "fatigue": 14.1
     },
@@ -56,6 +56,69 @@
      [
       "3. zápas výjazdu",
       14
+     ]
+    ]
+   }
+  },
+  "0022600472": {
+   "game_id": "0022600472",
+   "kind": "regular",
+   "tipoff_utc": "2026-12-31 00:30:00+00:00",
+   "locked_at": "2026-12-30T00:31:04+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2026-12-30T00:30:53Z",
+   "neutral": false,
+   "p_home": 0.726,
+   "margin_home": 7.0,
+   "home": {
+    "team": "TOR",
+    "elo": 1468.8,
+    "elo_today": 1406.7,
+    "pulse": 33.6,
+    "tier": "Kritický",
+    "normal_tier": "Oslabený",
+    "dropped": true,
+    "confidence": "nízka",
+    "layers": {
+     "strength": -36.2,
+     "roster": 53.5,
+     "players": -117.6,
+     "fatigue": 2.0
+    },
+    "reasons": [
+     [
+      "Bez Kawhi Leonard, Scottie Barnes",
+      -118
+     ],
+     [
+      "Sila súpisky",
+      54
+     ]
+    ]
+   },
+   "away": {
+    "team": "WAS",
+    "elo": 1349.8,
+    "elo_today": 1288.4,
+    "pulse": 13.9,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": true,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -155.2,
+     "roster": 11.7,
+     "players": -81.9,
+     "fatigue": 8.8
+    },
+    "reasons": [
+     [
+      "Bez Anthony Davis",
+      -82
+     ],
+     [
+      "Sila súpisky",
+      12
      ]
     ]
    }
