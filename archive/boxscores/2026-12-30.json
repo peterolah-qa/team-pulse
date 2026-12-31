@@ -1,0 +1,237 @@
+{
+ "date": "2026-12-30",
+ "games": {
+  "0022600471": {
+   "game_id": "0022600471",
+   "espn_id": "401910220",
+   "date": "2026-12-30",
+   "kind": "regular",
+   "home": "DET",
+   "away": "NOP",
+   "pts_home": 115,
+   "pts_away": 97,
+   "box": {
+    "NOP": [
+     {
+      "player": "Zion Williamson",
+      "min": 32,
+      "pts": 17,
+      "reb": 5,
+      "ast": 0,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Jeremiah Fears",
+      "min": 30,
+      "pts": 8,
+      "reb": 3,
+      "ast": 3,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Jalen Green",
+      "min": 28,
+      "pts": 19,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Bryce McGowens",
+      "min": 27,
+      "pts": 2,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Bennedict Mathurin",
+      "min": 25,
+      "pts": 20,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Derik Queen",
+      "min": 21,
+      "pts": 15,
+      "reb": 10,
+      "ast": 6,
+      "blk": 0,
+      "stl": 3
+     },
+     {
+      "player": "Trendon Watford",
+      "min": 20,
+      "pts": 2,
+      "reb": 5,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "DeAndre Jordan",
+      "min": 19,
+      "pts": 7,
+      "reb": 5,
+      "ast": 3,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Herbert Jones",
+      "min": 17,
+      "pts": 1,
+      "reb": 1,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Karlo Matkovic",
+      "min": 7,
+      "pts": 2,
+      "reb": 1,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Yves Missi",
+      "min": 7,
+      "pts": 2,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Terance Mann",
+      "min": 7,
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "DET": [
+     {
+      "player": "Daniss Jenkins",
+      "min": 33,
+      "pts": 15,
+      "reb": 4,
+      "ast": 7,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Isaiah Joe",
+      "min": 31,
+      "pts": 20,
+      "reb": 4,
+      "ast": 4,
+      "blk": 0,
+      "stl": 4
+     },
+     {
+      "player": "Duncan Robinson",
+      "min": 26,
+      "pts": 11,
+      "reb": 1,
+      "ast": 0,
+      "blk": 3,
+      "stl": 0
+     },
+     {
+      "player": "Kevin Huerter",
+      "min": 24,
+      "pts": 12,
+      "reb": 0,
+      "ast": 2,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Ronald Holland II",
+      "min": 24,
+      "pts": 11,
+      "reb": 6,
+      "ast": 0,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Ausar Thompson",
+      "min": 23,
+      "pts": 10,
+      "reb": 6,
+      "ast": 5,
+      "blk": 3,
+      "stl": 1
+     },
+     {
+      "player": "Paul Reed",
+      "min": 22,
+      "pts": 2,
+      "reb": 5,
+      "ast": 2,
+      "blk": 3,
+      "stl": 2
+     },
+     {
+      "player": "Ebuka Okorie",
+      "min": 17,
+      "pts": 12,
+      "reb": 0,
+      "ast": 5,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Jalen Duren",
+      "min": 16,
+      "pts": 12,
+      "reb": 11,
+      "ast": 1,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Tolu Smith",
+      "min": 10,
+      "pts": 1,
+      "reb": 1,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Javonte Green",
+      "min": 7,
+      "pts": 6,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Chaz Lanier",
+      "min": 6,
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ]
+   }
+  }
+ }
+}
