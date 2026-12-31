@@ -5,24 +5,24 @@
    "game_id": "0022600486",
    "kind": "regular",
    "tipoff_utc": "2027-01-01 22:00:00+00:00",
-   "locked_at": "2026-12-31T22:31:00+00:00",
+   "locked_at": "2026-12-31T23:01:15+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-31T22:30:55Z",
+   "injuries_timestamp": "2026-12-31T23:01:12Z",
    "neutral": false,
    "p_home": 0.122,
    "margin_home": -14.2,
    "home": {
     "team": "WAS",
     "elo": 1344.5,
-    "elo_today": 1277.7,
-    "pulse": 12.1,
+    "elo_today": 1277.3,
+    "pulse": 12.0,
     "tier": "Kritický",
     "normal_tier": "Kritický",
     "dropped": true,
     "confidence": "vysoká",
     "layers": {
      "strength": -160.5,
-     "roster": 11.6,
+     "roster": 11.2,
      "players": -81.4,
      "fatigue": 3.0
     },
@@ -33,29 +33,29 @@
      ],
      [
       "Sila súpisky",
-      12
+      11
      ]
     ]
    },
    "away": {
     "team": "SAS",
     "elo": 1742.8,
-    "elo_today": 1755.2,
-    "pulse": 91.7,
+    "elo_today": 1754.8,
+    "pulse": 91.6,
     "tier": "Silný",
     "normal_tier": "Silný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 237.8,
-     "roster": 55.8,
+     "roster": 55.5,
      "players": 0.0,
      "fatigue": -43.4
     },
     "reasons": [
      [
       "Sila súpisky",
-      56
+      55
      ],
      [
       "2. zápas za 2 dni",
