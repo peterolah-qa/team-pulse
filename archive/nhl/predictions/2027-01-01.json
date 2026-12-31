@@ -1,0 +1,112 @@
+{
+ "games": {
+  "2026020650": {
+   "game_id": "2026020650",
+   "date": "2027-01-01",
+   "tipoff_utc": "2027-01-01T19:00:00Z",
+   "kind": "regular",
+   "neutral": false,
+   "p_home": 0.492,
+   "tip": "FLA",
+   "home": {
+    "team": "NSH",
+    "elo": 1505.7,
+    "reasons": {}
+   },
+   "away": {
+    "team": "FLA",
+    "elo": 1537.1,
+    "reasons": {}
+   },
+   "model": "nhl-v1",
+   "locked_at": "2026-12-31T09:15:24+00:00"
+  },
+  "2026020651": {
+   "game_id": "2026020651",
+   "date": "2027-01-01",
+   "tipoff_utc": "2027-01-01T20:00:00Z",
+   "kind": "regular",
+   "neutral": false,
+   "p_home": 0.401,
+   "tip": "BOS",
+   "home": {
+    "team": "CHI",
+    "elo": 1412.2,
+    "reasons": {}
+   },
+   "away": {
+    "team": "BOS",
+    "elo": 1508.5,
+    "reasons": {}
+   },
+   "model": "nhl-v1",
+   "locked_at": "2026-12-31T09:15:24+00:00"
+  },
+  "2026020652": {
+   "game_id": "2026020652",
+   "date": "2027-01-01",
+   "tipoff_utc": "2027-01-01T21:00:00Z",
+   "kind": "regular",
+   "neutral": false,
+   "p_home": 0.452,
+   "tip": "NJD",
+   "home": {
+    "team": "ANA",
+    "elo": 1477.0,
+    "reasons": {}
+   },
+   "away": {
+    "team": "NJD",
+    "elo": 1536.9,
+    "reasons": {}
+   },
+   "model": "nhl-v1",
+   "locked_at": "2026-12-31T09:15:24+00:00"
+  },
+  "2026020653": {
+   "game_id": "2026020653",
+   "date": "2027-01-01",
+   "tipoff_utc": "2027-01-01T21:00:00Z",
+   "kind": "regular",
+   "neutral": false,
+   "p_home": 0.496,
+   "tip": "PHI",
+   "home": {
+    "team": "SJS",
+    "elo": 1449.8,
+    "reasons": {}
+   },
+   "away": {
+    "team": "PHI",
+    "elo": 1480.1,
+    "reasons": {}
+   },
+   "model": "nhl-v1",
+   "locked_at": "2026-12-31T09:15:24+00:00"
+  },
+  "2026020654": {
+   "game_id": "2026020654",
+   "date": "2027-01-01",
+   "tipoff_utc": "2027-01-01T23:00:00Z",
+   "kind": "regular",
+   "neutral": false,
+   "p_home": 0.362,
+   "tip": "MIN",
+   "home": {
+    "team": "PIT",
+    "elo": 1479.2,
+    "reasons": {
+     "back-to-back": -42.5,
+     "3. zápas za 4 dni": -15.8
+    }
+   },
+   "away": {
+    "team": "MIN",
+    "elo": 1553.4,
+    "reasons": {}
+   },
+   "model": "nhl-v1",
+   "locked_at": "2026-12-31T09:15:24+00:00"
+  }
+ }
+}
