@@ -346,24 +346,24 @@
    "game_id": "0022600483",
    "kind": "regular",
    "tipoff_utc": "2027-01-01 01:00:00+00:00",
-   "locked_at": "2026-12-31T23:01:15+00:00",
+   "locked_at": "2026-12-31T23:31:03+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-31T23:01:12Z",
+   "injuries_timestamp": "2026-12-31T23:30:58Z",
    "neutral": false,
-   "p_home": 0.133,
-   "margin_home": -13.5,
+   "p_home": 0.139,
+   "margin_home": -13.1,
    "home": {
     "team": "NOP",
     "elo": 1320.1,
-    "elo_today": 1213.2,
-    "pulse": 1.4,
+    "elo_today": 1211.5,
+    "pulse": 1.1,
     "tier": "Kritický",
     "normal_tier": "Kritický",
     "dropped": true,
     "confidence": "stredná",
     "layers": {
      "strength": -184.9,
-     "roster": -8.1,
+     "roster": -9.9,
      "players": -53.5,
      "fatigue": -45.3
     },
@@ -381,26 +381,26 @@
    "away": {
     "team": "LAL",
     "elo": 1606.5,
-    "elo_today": 1671.3,
-    "pulse": 77.7,
+    "elo_today": 1658.5,
+    "pulse": 75.6,
     "tier": "Silný",
     "normal_tier": "Stabilný",
     "dropped": false,
-    "confidence": "stredná",
+    "confidence": "vysoká",
     "layers": {
      "strength": 101.5,
-     "roster": 65.3,
-     "players": -11.1,
+     "roster": 63.6,
+     "players": -22.2,
      "fatigue": 10.5
     },
     "reasons": [
      [
       "Sila súpisky",
-      65
+      64
      ],
      [
-      "Bez Walker Kessler (?)",
-      -11
+      "Bez Walker Kessler",
+      -22
      ]
     ]
    }
@@ -409,31 +409,31 @@
    "game_id": "0022600484",
    "kind": "regular",
    "tipoff_utc": "2027-01-01 01:00:00+00:00",
-   "locked_at": "2026-12-31T23:01:15+00:00",
+   "locked_at": "2026-12-31T23:31:03+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-31T23:01:12Z",
+   "injuries_timestamp": "2026-12-31T23:30:58Z",
    "neutral": false,
    "p_home": 0.683,
    "margin_home": 5.6,
    "home": {
     "team": "OKC",
     "elo": 1613.2,
-    "elo_today": 1627.8,
-    "pulse": 70.5,
+    "elo_today": 1626.0,
+    "pulse": 70.2,
     "tier": "Silný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 108.2,
-     "roster": 31.0,
+     "roster": 29.3,
      "players": -18.5,
      "fatigue": 2.0
     },
     "reasons": [
      [
       "Sila súpisky",
-      31
+      29
      ],
      [
       "Bez Chet Holmgren, Jalen Williams",
@@ -444,22 +444,22 @@
    "away": {
     "team": "MIA",
     "elo": 1506.9,
-    "elo_today": 1551.4,
-    "pulse": 57.7,
+    "elo_today": 1549.6,
+    "pulse": 57.4,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 1.9,
-     "roster": 35.1,
+     "roster": 33.4,
      "players": 0.0,
      "fatigue": 9.4
     },
     "reasons": [
      [
       "Sila súpisky",
-      35
+      33
      ]
     ]
    }
@@ -468,24 +468,24 @@
    "game_id": "0022600485",
    "kind": "regular",
    "tipoff_utc": "2027-01-01 02:00:00+00:00",
-   "locked_at": "2026-12-31T23:01:15+00:00",
+   "locked_at": "2026-12-31T23:31:03+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-31T23:01:12Z",
+   "injuries_timestamp": "2026-12-31T23:30:58Z",
    "neutral": false,
    "p_home": 0.512,
    "margin_home": 0.3,
    "home": {
     "team": "PHX",
     "elo": 1508.3,
-    "elo_today": 1462.2,
-    "pulse": 42.9,
+    "elo_today": 1460.4,
+    "pulse": 42.6,
     "tier": "Oslabený",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 3.3,
-     "roster": 1.8,
+     "roster": 0.1,
      "players": 0.0,
      "fatigue": -48.0
     },
@@ -499,15 +499,15 @@
    "away": {
     "team": "NYK",
     "elo": 1575.9,
-    "elo_today": 1531.0,
-    "pulse": 54.3,
+    "elo_today": 1529.3,
+    "pulse": 54.0,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "nízka",
     "layers": {
      "strength": 70.9,
-     "roster": 45.6,
+     "roster": 43.8,
      "players": -49.8,
      "fatigue": -40.7
     },
@@ -522,7 +522,7 @@
      ],
      [
       "Sila súpisky",
-      46
+      44
      ]
     ]
    }
