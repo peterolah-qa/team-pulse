@@ -5,24 +5,24 @@
    "game_id": "0022600486",
    "kind": "regular",
    "tipoff_utc": "2027-01-01 22:00:00+00:00",
-   "locked_at": "2026-12-31T23:31:03+00:00",
+   "locked_at": "2027-01-01T00:01:17+00:00",
    "model": "v1",
-   "injuries_timestamp": "2026-12-31T23:30:58Z",
+   "injuries_timestamp": "2027-01-01T00:01:10Z",
    "neutral": false,
    "p_home": 0.122,
    "margin_home": -14.2,
    "home": {
     "team": "WAS",
     "elo": 1344.5,
-    "elo_today": 1276.5,
-    "pulse": 11.9,
+    "elo_today": 1276.1,
+    "pulse": 11.8,
     "tier": "Kritický",
     "normal_tier": "Kritický",
     "dropped": true,
     "confidence": "vysoká",
     "layers": {
      "strength": -160.5,
-     "roster": 10.4,
+     "roster": 10.0,
      "players": -81.4,
      "fatigue": 3.0
     },
@@ -30,32 +30,28 @@
      [
       "Bez Anthony Davis",
       -81
-     ],
-     [
-      "Sila súpisky",
-      10
      ]
     ]
    },
    "away": {
     "team": "SAS",
     "elo": 1742.8,
-    "elo_today": 1754.0,
-    "pulse": 91.5,
+    "elo_today": 1753.6,
+    "pulse": 91.4,
     "tier": "Silný",
     "normal_tier": "Silný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 237.8,
-     "roster": 54.6,
+     "roster": 54.3,
      "players": 0.0,
      "fatigue": -43.4
     },
     "reasons": [
      [
       "Sila súpisky",
-      55
+      54
      ],
      [
       "2. zápas za 2 dni",
