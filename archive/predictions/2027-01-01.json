@@ -5,24 +5,24 @@
    "game_id": "0022600486",
    "kind": "regular",
    "tipoff_utc": "2027-01-01 22:00:00+00:00",
-   "locked_at": "2027-01-01T16:31:05+00:00",
+   "locked_at": "2027-01-01T17:01:20+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-01T16:31:02Z",
+   "injuries_timestamp": "2027-01-01T17:01:18Z",
    "neutral": false,
    "p_home": 0.118,
    "margin_home": -14.5,
    "home": {
     "team": "WAS",
     "elo": 1344.5,
-    "elo_today": 1277.6,
-    "pulse": 12.1,
+    "elo_today": 1276.4,
+    "pulse": 11.9,
     "tier": "Kritický",
     "normal_tier": "Kritický",
     "dropped": true,
     "confidence": "vysoká",
     "layers": {
      "strength": -160.5,
-     "roster": -24.9,
+     "roster": -26.1,
      "players": -45.0,
      "fatigue": 3.0
     },
@@ -33,29 +33,29 @@
      ],
      [
       "Sila súpisky",
-      -25
+      -26
      ]
     ]
    },
    "away": {
     "team": "SAS",
     "elo": 1752.5,
-    "elo_today": 1763.5,
-    "pulse": 93.1,
+    "elo_today": 1762.3,
+    "pulse": 92.9,
     "tier": "Silný",
     "normal_tier": "Silný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 247.5,
-     "roster": 54.4,
+     "roster": 53.2,
      "players": 0.0,
      "fatigue": -43.4
     },
     "reasons": [
      [
       "Sila súpisky",
-      54
+      53
      ],
      [
       "2. zápas za 2 dni",
@@ -72,24 +72,24 @@
    "game_id": "0022600487",
    "kind": "regular",
    "tipoff_utc": "2027-01-02 00:30:00+00:00",
-   "locked_at": "2027-01-01T16:31:05+00:00",
+   "locked_at": "2027-01-01T17:01:20+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-01T16:31:02Z",
+   "injuries_timestamp": "2027-01-01T17:01:18Z",
    "neutral": false,
    "p_home": 0.731,
    "margin_home": 7.2,
    "home": {
     "team": "DET",
     "elo": 1598.2,
-    "elo_today": 1588.6,
-    "pulse": 63.9,
+    "elo_today": 1587.4,
+    "pulse": 63.7,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 93.2,
-     "roster": 21.0,
+     "roster": 19.8,
      "players": -32.5,
      "fatigue": 2.0
     },
@@ -100,22 +100,22 @@
      ],
      [
       "Sila súpisky",
-      21
+      20
      ]
     ]
    },
    "away": {
     "team": "ORL",
     "elo": 1538.5,
-    "elo_today": 1465.7,
-    "pulse": 43.4,
+    "elo_today": 1464.4,
+    "pulse": 43.2,
     "tier": "Oslabený",
     "normal_tier": "Stabilný",
     "dropped": true,
     "confidence": "vysoká",
     "layers": {
      "strength": 33.5,
-     "roster": 26.8,
+     "roster": 25.6,
      "players": -56.8,
      "fatigue": -42.8
     },
@@ -130,7 +130,7 @@
      ],
      [
       "Sila súpisky",
-      27
+      26
      ]
     ]
    }
@@ -139,24 +139,24 @@
    "game_id": "0022600488",
    "kind": "regular",
    "tipoff_utc": "2027-01-02 00:30:00+00:00",
-   "locked_at": "2027-01-01T16:31:05+00:00",
+   "locked_at": "2027-01-01T17:01:20+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-01T16:31:02Z",
+   "injuries_timestamp": "2027-01-01T17:01:18Z",
    "neutral": false,
    "p_home": 0.743,
    "margin_home": 7.7,
    "home": {
     "team": "TOR",
     "elo": 1474.2,
-    "elo_today": 1425.2,
-    "pulse": 36.7,
+    "elo_today": 1424.0,
+    "pulse": 36.5,
     "tier": "Oslabený",
     "normal_tier": "Oslabený",
     "dropped": false,
     "confidence": "stredná",
     "layers": {
      "strength": -30.8,
-     "roster": 57.0,
+     "roster": 55.8,
      "players": -108.0,
      "fatigue": 2.0
     },
@@ -167,22 +167,22 @@
      ],
      [
       "Sila súpisky",
-      57
+      56
      ]
     ]
    },
    "away": {
     "team": "LAC",
     "elo": 1360.6,
-    "elo_today": 1289.3,
-    "pulse": 14.1,
+    "elo_today": 1288.1,
+    "pulse": 13.9,
     "tier": "Kritický",
     "normal_tier": "Kritický",
     "dropped": true,
     "confidence": "vysoká",
     "layers": {
      "strength": -144.4,
-     "roster": -28.5,
+     "roster": -29.7,
      "players": 0.0,
      "fatigue": -42.8
     },
@@ -193,7 +193,7 @@
      ],
      [
       "Sila súpisky",
-      -28
+      -30
      ],
      [
       "3. zápas výjazdu",
@@ -206,24 +206,24 @@
    "game_id": "0022600489",
    "kind": "regular",
    "tipoff_utc": "2027-01-02 01:00:00+00:00",
-   "locked_at": "2027-01-01T16:31:05+00:00",
+   "locked_at": "2027-01-01T17:01:20+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-01T16:31:02Z",
+   "injuries_timestamp": "2027-01-01T17:01:18Z",
    "neutral": false,
    "p_home": 0.175,
    "margin_home": -11.2,
    "home": {
     "team": "MIL",
     "elo": 1299.9,
-    "elo_today": 1224.8,
-    "pulse": 3.3,
+    "elo_today": 1223.6,
+    "pulse": 3.1,
     "tier": "Kritický",
     "normal_tier": "Kritický",
     "dropped": true,
     "confidence": "vysoká",
     "layers": {
      "strength": -205.1,
-     "roster": -29.0,
+     "roster": -30.2,
      "players": 0.0,
      "fatigue": -46.1
     },
@@ -234,29 +234,29 @@
      ],
      [
       "Sila súpisky",
-      -29
+      -30
      ]
     ]
    },
    "away": {
     "team": "PHI",
     "elo": 1535.0,
-    "elo_today": 1617.5,
-    "pulse": 68.8,
+    "elo_today": 1616.3,
+    "pulse": 68.6,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 30.0,
-     "roster": 64.9,
+     "roster": 63.7,
      "players": 0.0,
      "fatigue": 17.6
     },
     "reasons": [
      [
       "Sila súpisky",
-      65
+      64
      ],
      [
       "5. zápas výjazdu",
@@ -269,31 +269,31 @@
    "game_id": "0022600490",
    "kind": "regular",
    "tipoff_utc": "2027-01-02 01:30:00+00:00",
-   "locked_at": "2027-01-01T16:31:05+00:00",
+   "locked_at": "2027-01-01T17:01:20+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-01T16:31:02Z",
+   "injuries_timestamp": "2027-01-01T17:01:18Z",
    "neutral": false,
    "p_home": 0.752,
    "margin_home": 8.0,
    "home": {
     "team": "HOU",
     "elo": 1617.7,
-    "elo_today": 1629.7,
-    "pulse": 70.8,
+    "elo_today": 1628.5,
+    "pulse": 70.6,
     "tier": "Silný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 112.7,
-     "roster": 40.6,
+     "roster": 39.4,
      "players": 0.0,
      "fatigue": -28.7
     },
     "reasons": [
      [
       "Sila súpisky",
-      41
+      39
      ],
      [
       "Posun na východ o 2 h",
@@ -304,15 +304,15 @@
    "away": {
     "team": "DAL",
     "elo": 1544.4,
-    "elo_today": 1483.8,
-    "pulse": 46.5,
+    "elo_today": 1482.6,
+    "pulse": 46.3,
     "tier": "Oslabený",
     "normal_tier": "Stabilný",
     "dropped": true,
     "confidence": "nízka",
     "layers": {
      "strength": 39.4,
-     "roster": 34.3,
+     "roster": 33.1,
      "players": -99.0,
      "fatigue": 4.1
     },
@@ -323,7 +323,7 @@
      ],
      [
       "Sila súpisky",
-      34
+      33
      ]
     ]
    }
@@ -332,46 +332,46 @@
    "game_id": "0022600491",
    "kind": "regular",
    "tipoff_utc": "2027-01-02 02:30:00+00:00",
-   "locked_at": "2027-01-01T16:31:05+00:00",
+   "locked_at": "2027-01-01T17:01:20+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-01T16:31:02Z",
+   "injuries_timestamp": "2027-01-01T17:01:18Z",
    "neutral": false,
    "p_home": 0.287,
    "margin_home": -6.6,
    "home": {
     "team": "UTA",
     "elo": 1374.3,
-    "elo_today": 1363.4,
-    "pulse": 26.4,
+    "elo_today": 1362.2,
+    "pulse": 26.2,
     "tier": "Kritický",
     "normal_tier": "Kritický",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": -130.7,
-     "roster": -11.2,
+     "roster": -12.5,
      "players": -1.7,
      "fatigue": 2.0
     },
     "reasons": [
      [
       "Sila súpisky",
-      -11
+      -12
      ]
     ]
    },
    "away": {
     "team": "BOS",
     "elo": 1705.6,
-    "elo_today": 1626.5,
-    "pulse": 70.2,
+    "elo_today": 1625.3,
+    "pulse": 70.0,
     "tier": "Stabilný",
     "normal_tier": "Silný",
     "dropped": true,
     "confidence": "nízka",
     "layers": {
      "strength": 200.6,
-     "roster": 21.6,
+     "roster": 20.4,
      "players": -67.4,
      "fatigue": -33.3
     },
@@ -386,7 +386,7 @@
      ],
      [
       "Sila súpisky",
-      22
+      20
      ]
     ]
    }
