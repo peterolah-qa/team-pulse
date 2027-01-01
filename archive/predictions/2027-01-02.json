@@ -5,24 +5,24 @@
    "game_id": "0022600492",
    "kind": "regular",
    "tipoff_utc": "2027-01-02 18:00:00+00:00",
-   "locked_at": "2027-01-01T21:31:10+00:00",
+   "locked_at": "2027-01-01T22:01:10+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-01T21:31:07Z",
+   "injuries_timestamp": "2027-01-01T22:01:06Z",
    "neutral": false,
-   "p_home": 0.546,
-   "margin_home": 1.3,
+   "p_home": 0.553,
+   "margin_home": 1.5,
    "home": {
     "team": "CHA",
     "elo": 1523.2,
-    "elo_today": 1496.2,
-    "pulse": 48.5,
+    "elo_today": 1496.4,
+    "pulse": 48.6,
     "tier": "Oslabený",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 18.2,
-     "roster": -24.2,
+     "roster": -24.1,
      "players": -4.8,
      "fatigue": 2.0
     },
@@ -36,22 +36,85 @@
    "away": {
     "team": "CLE",
     "elo": 1515.4,
-    "elo_today": 1537.8,
-    "pulse": 55.5,
+    "elo_today": 1532.2,
+    "pulse": 54.5,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
     "dropped": false,
     "confidence": "vysoká",
     "layers": {
      "strength": 10.4,
-     "roster": 18.4,
-     "players": 0.0,
+     "roster": 18.5,
+     "players": -5.7,
      "fatigue": 3.9
     },
     "reasons": [
      [
       "Sila súpisky",
-      18
+      19
+     ]
+    ]
+   }
+  },
+  "0022600493": {
+   "game_id": "0022600493",
+   "kind": "regular",
+   "tipoff_utc": "2027-01-02 22:00:00+00:00",
+   "locked_at": "2027-01-01T22:01:10+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2027-01-01T22:01:06Z",
+   "neutral": false,
+   "p_home": 0.694,
+   "margin_home": 5.9,
+   "home": {
+    "team": "DEN",
+    "elo": 1589.6,
+    "elo_today": 1646.0,
+    "pulse": 73.5,
+    "tier": "Silný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 84.6,
+     "roster": 52.4,
+     "players": 0.0,
+     "fatigue": 4.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      52
+     ]
+    ]
+   },
+   "away": {
+    "team": "NYK",
+    "elo": 1560.2,
+    "elo_today": 1558.9,
+    "pulse": 59.0,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "stredná",
+    "layers": {
+     "strength": 55.2,
+     "roster": 43.0,
+     "players": -9.3,
+     "fatigue": -35.1
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      43
+     ],
+     [
+      "Hrá vo výške",
+      -40
+     ],
+     [
+      "3. zápas výjazdu",
+      14
      ]
     ]
    }
