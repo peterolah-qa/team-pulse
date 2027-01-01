@@ -5,16 +5,16 @@
    "game_id": "0022600492",
    "kind": "regular",
    "tipoff_utc": "2027-01-02 18:00:00+00:00",
-   "locked_at": "2027-01-01T18:01:11+00:00",
+   "locked_at": "2027-01-01T18:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-01T18:01:10Z",
+   "injuries_timestamp": "2027-01-01T18:30:59Z",
    "neutral": false,
    "p_home": 0.546,
    "margin_home": 1.3,
    "home": {
     "team": "CHA",
     "elo": 1523.2,
-    "elo_today": 1495.3,
+    "elo_today": 1495.4,
     "pulse": 48.4,
     "tier": "Oslabený",
     "normal_tier": "Stabilný",
@@ -22,7 +22,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 18.2,
-     "roster": -25.2,
+     "roster": -25.0,
      "players": -4.8,
      "fatigue": 2.0
     },
@@ -36,7 +36,7 @@
    "away": {
     "team": "CLE",
     "elo": 1515.4,
-    "elo_today": 1536.8,
+    "elo_today": 1536.9,
     "pulse": 55.3,
     "tier": "Stabilný",
     "normal_tier": "Stabilný",
@@ -44,14 +44,14 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 10.4,
-     "roster": 17.4,
+     "roster": 17.5,
      "players": 0.0,
      "fatigue": 3.9
     },
     "reasons": [
      [
       "Sila súpisky",
-      17
+      18
      ]
     ]
    }
