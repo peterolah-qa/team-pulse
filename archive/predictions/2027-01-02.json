@@ -5,9 +5,9 @@
    "game_id": "0022600492",
    "kind": "regular",
    "tipoff_utc": "2027-01-02 18:00:00+00:00",
-   "locked_at": "2027-01-02T00:01:16+00:00",
+   "locked_at": "2027-01-02T00:30:59+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T00:01:07Z",
+   "injuries_timestamp": "2027-01-02T00:30:53Z",
    "neutral": false,
    "p_home": 0.553,
    "margin_home": 1.5,
@@ -60,9 +60,9 @@
    "game_id": "0022600493",
    "kind": "regular",
    "tipoff_utc": "2027-01-02 22:00:00+00:00",
-   "locked_at": "2027-01-02T00:01:16+00:00",
+   "locked_at": "2027-01-02T00:30:59+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T00:01:07Z",
+   "injuries_timestamp": "2027-01-02T00:30:53Z",
    "neutral": false,
    "p_home": 0.694,
    "margin_home": 5.9,
@@ -123,9 +123,9 @@
    "game_id": "0022600494",
    "kind": "regular",
    "tipoff_utc": "2027-01-03 00:00:00+00:00",
-   "locked_at": "2027-01-02T00:01:16+00:00",
+   "locked_at": "2027-01-02T00:30:59+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T00:01:07Z",
+   "injuries_timestamp": "2027-01-02T00:30:53Z",
    "neutral": false,
    "p_home": 0.448,
    "margin_home": -1.5,
@@ -178,9 +178,9 @@
    "game_id": "0022600495",
    "kind": "regular",
    "tipoff_utc": "2027-01-03 00:00:00+00:00",
-   "locked_at": "2027-01-02T00:01:16+00:00",
+   "locked_at": "2027-01-02T00:30:59+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T00:01:07Z",
+   "injuries_timestamp": "2027-01-02T00:30:53Z",
    "neutral": false,
    "p_home": 0.274,
    "margin_home": -7.0,
@@ -229,6 +229,69 @@
      [
       "3. zápas výjazdu",
       14
+     ]
+    ]
+   }
+  },
+  "0022600496": {
+   "game_id": "0022600496",
+   "kind": "regular",
+   "tipoff_utc": "2027-01-03 00:30:00+00:00",
+   "locked_at": "2027-01-02T00:30:59+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2027-01-02T00:30:53Z",
+   "neutral": false,
+   "p_home": 0.786,
+   "margin_home": 9.4,
+   "home": {
+    "team": "ATL",
+    "elo": 1568.8,
+    "elo_today": 1548.6,
+    "pulse": 57.3,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 63.8,
+     "roster": 4.1,
+     "players": -26.3,
+     "fatigue": 2.0
+    },
+    "reasons": [
+     [
+      "Bez Jalen Johnson",
+      -26
+     ]
+    ]
+   },
+   "away": {
+    "team": "DAL",
+    "elo": 1544.4,
+    "elo_today": 1364.4,
+    "pulse": 26.6,
+    "tier": "Kritický",
+    "normal_tier": "Stabilný",
+    "dropped": true,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 39.4,
+     "roster": 34.2,
+     "players": -177.6,
+     "fatigue": -36.6
+    },
+    "reasons": [
+     [
+      "Bez Cooper Flagg, Kyrie Irving",
+      -178
+     ],
+     [
+      "2. zápas za 2 dni",
+      -49
+     ],
+     [
+      "Sila súpisky",
+      34
      ]
     ]
    }
