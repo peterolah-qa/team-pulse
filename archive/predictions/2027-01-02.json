@@ -5,9 +5,9 @@
    "game_id": "0022600492",
    "kind": "regular",
    "tipoff_utc": "2027-01-02 18:00:00+00:00",
-   "locked_at": "2027-01-02T02:31:04+00:00",
+   "locked_at": "2027-01-02T03:01:12+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T02:30:53Z",
+   "injuries_timestamp": "2027-01-02T03:01:03Z",
    "neutral": false,
    "p_home": 0.553,
    "margin_home": 1.5,
@@ -60,9 +60,9 @@
    "game_id": "0022600493",
    "kind": "regular",
    "tipoff_utc": "2027-01-02 22:00:00+00:00",
-   "locked_at": "2027-01-02T02:31:04+00:00",
+   "locked_at": "2027-01-02T03:01:12+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T02:30:53Z",
+   "injuries_timestamp": "2027-01-02T03:01:03Z",
    "neutral": false,
    "p_home": 0.694,
    "margin_home": 5.9,
@@ -123,9 +123,9 @@
    "game_id": "0022600494",
    "kind": "regular",
    "tipoff_utc": "2027-01-03 00:00:00+00:00",
-   "locked_at": "2027-01-02T02:31:04+00:00",
+   "locked_at": "2027-01-02T03:01:12+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T02:30:53Z",
+   "injuries_timestamp": "2027-01-02T03:01:03Z",
    "neutral": false,
    "p_home": 0.448,
    "margin_home": -1.5,
@@ -178,9 +178,9 @@
    "game_id": "0022600495",
    "kind": "regular",
    "tipoff_utc": "2027-01-03 00:00:00+00:00",
-   "locked_at": "2027-01-02T02:31:04+00:00",
+   "locked_at": "2027-01-02T03:01:12+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T02:30:53Z",
+   "injuries_timestamp": "2027-01-02T03:01:03Z",
    "neutral": false,
    "p_home": 0.274,
    "margin_home": -7.0,
@@ -237,9 +237,9 @@
    "game_id": "0022600496",
    "kind": "regular",
    "tipoff_utc": "2027-01-03 00:30:00+00:00",
-   "locked_at": "2027-01-02T02:31:04+00:00",
+   "locked_at": "2027-01-02T03:01:12+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T02:30:53Z",
+   "injuries_timestamp": "2027-01-02T03:01:03Z",
    "neutral": false,
    "p_home": 0.786,
    "margin_home": 9.4,
@@ -300,9 +300,9 @@
    "game_id": "0022600497",
    "kind": "regular",
    "tipoff_utc": "2027-01-03 01:00:00+00:00",
-   "locked_at": "2027-01-02T02:31:04+00:00",
+   "locked_at": "2027-01-02T03:01:12+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T02:30:53Z",
+   "injuries_timestamp": "2027-01-02T03:01:03Z",
    "neutral": false,
    "p_home": 0.308,
    "margin_home": -5.8,
@@ -359,9 +359,9 @@
    "game_id": "0022600498",
    "kind": "regular",
    "tipoff_utc": "2027-01-03 01:00:00+00:00",
-   "locked_at": "2027-01-02T02:31:04+00:00",
+   "locked_at": "2027-01-02T03:01:12+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T02:30:53Z",
+   "injuries_timestamp": "2027-01-02T03:01:03Z",
    "neutral": false,
    "p_home": 0.876,
    "margin_home": 14.1,
@@ -422,9 +422,9 @@
    "game_id": "0022600499",
    "kind": "regular",
    "tipoff_utc": "2027-01-03 01:30:00+00:00",
-   "locked_at": "2027-01-02T02:31:04+00:00",
+   "locked_at": "2027-01-02T03:01:12+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T02:30:53Z",
+   "injuries_timestamp": "2027-01-02T03:01:03Z",
    "neutral": false,
    "p_home": 0.653,
    "margin_home": 4.6,
@@ -524,6 +524,69 @@
      "fatigue": 8.0
     },
     "reasons": []
+   }
+  },
+  "0022600501": {
+   "game_id": "0022600501",
+   "kind": "regular",
+   "tipoff_utc": "2027-01-03 03:00:00+00:00",
+   "locked_at": "2027-01-02T03:01:12+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2027-01-02T03:01:03Z",
+   "neutral": false,
+   "p_home": 0.573,
+   "margin_home": 2.1,
+   "home": {
+    "team": "POR",
+    "elo": 1512.2,
+    "elo_today": 1529.7,
+    "pulse": 54.1,
+    "tier": "Stabilný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 7.2,
+     "roster": 19.3,
+     "players": -5.7,
+     "fatigue": 4.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      19
+     ]
+    ]
+   },
+   "away": {
+    "team": "BOS",
+    "elo": 1705.6,
+    "elo_today": 1548.5,
+    "pulse": 57.2,
+    "tier": "Stabilný",
+    "normal_tier": "Silný",
+    "dropped": true,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 200.6,
+     "roster": 21.6,
+     "players": -134.8,
+     "fatigue": -43.9
+    },
+    "reasons": [
+     [
+      "Bez Jayson Tatum",
+      -135
+     ],
+     [
+      "2. zápas za 2 dni",
+      -49
+     ],
+     [
+      "Sila súpisky",
+      22
+     ]
+    ]
    }
   }
  }
