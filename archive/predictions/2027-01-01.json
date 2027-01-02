@@ -332,16 +332,16 @@
    "game_id": "0022600491",
    "kind": "regular",
    "tipoff_utc": "2027-01-02 02:30:00+00:00",
-   "locked_at": "2027-01-02T01:31:02+00:00",
+   "locked_at": "2027-01-02T02:00:20+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T01:30:59Z",
+   "injuries_timestamp": "2027-01-02T02:00:15Z",
    "neutral": false,
    "p_home": 0.359,
    "margin_home": -4.2,
    "home": {
     "team": "UTA",
     "elo": 1374.3,
-    "elo_today": 1364.5,
+    "elo_today": 1364.6,
     "pulse": 26.6,
     "tier": "Kritický",
     "normal_tier": "Kritický",
@@ -349,7 +349,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": -130.7,
-     "roster": -10.1,
+     "roster": -10.0,
      "players": -1.7,
      "fatigue": 2.0
     },
@@ -363,7 +363,7 @@
    "away": {
     "team": "BOS",
     "elo": 1705.6,
-    "elo_today": 1560.2,
+    "elo_today": 1560.3,
     "pulse": 59.2,
     "tier": "Stabilný",
     "normal_tier": "Silný",
@@ -371,7 +371,7 @@
     "confidence": "vysoká",
     "layers": {
      "strength": 200.6,
-     "roster": 22.7,
+     "roster": 22.8,
      "players": -134.8,
      "fatigue": -33.3
     },
