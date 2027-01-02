@@ -883,6 +883,193 @@
      }
     ]
    }
+  },
+  "0022600490": {
+   "game_id": "0022600490",
+   "espn_id": "401910239",
+   "date": "2027-01-01",
+   "kind": "regular",
+   "home": "HOU",
+   "away": "DAL",
+   "pts_home": 104,
+   "pts_away": 114,
+   "box": {
+    "DAL": [
+     {
+      "player": "Santi Aldama",
+      "min": 34,
+      "pts": 23,
+      "reb": 7,
+      "ast": 5,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Zaccharie Risacher",
+      "min": 34,
+      "pts": 15,
+      "reb": 7,
+      "ast": 2,
+      "blk": 0,
+      "stl": 2
+     },
+     {
+      "player": "Marcus Sasser",
+      "min": 28,
+      "pts": 20,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 5
+     },
+     {
+      "player": "Morez Johnson Jr.",
+      "min": 28,
+      "pts": 8,
+      "reb": 8,
+      "ast": 4,
+      "blk": 1,
+      "stl": 3
+     },
+     {
+      "player": "Naji Marshall",
+      "min": 27,
+      "pts": 14,
+      "reb": 3,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Moussa Cisse",
+      "min": 27,
+      "pts": 8,
+      "reb": 12,
+      "ast": 1,
+      "blk": 1,
+      "stl": 3
+     },
+     {
+      "player": "Walter Clayton Jr.",
+      "min": 23,
+      "pts": 9,
+      "reb": 2,
+      "ast": 8,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Sergio de Larrea",
+      "min": 22,
+      "pts": 12,
+      "reb": 2,
+      "ast": 3,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Max Christie",
+      "min": 14,
+      "pts": 5,
+      "reb": 2,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Tarik Biberovic",
+      "min": 3,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0
+     }
+    ],
+    "HOU": [
+     {
+      "player": "Amen Thompson",
+      "min": 39,
+      "pts": 16,
+      "reb": 8,
+      "ast": 7,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Jabari Smith Jr.",
+      "min": 37,
+      "pts": 18,
+      "reb": 4,
+      "ast": 4,
+      "blk": 1,
+      "stl": 1
+     },
+     {
+      "player": "Kevin Durant",
+      "min": 35,
+      "pts": 18,
+      "reb": 4,
+      "ast": 6,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Alperen Sengun",
+      "min": 34,
+      "pts": 21,
+      "reb": 7,
+      "ast": 3,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Fred VanVleet",
+      "min": 34,
+      "pts": 2,
+      "reb": 1,
+      "ast": 5,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Tari Eason",
+      "min": 27,
+      "pts": 15,
+      "reb": 6,
+      "ast": 2,
+      "blk": 0,
+      "stl": 0
+     },
+     {
+      "player": "Reed Sheppard",
+      "min": 12,
+      "pts": 5,
+      "reb": 0,
+      "ast": 1,
+      "blk": 1,
+      "stl": 0
+     },
+     {
+      "player": "Bogdan Bogdanovic",
+      "min": 11,
+      "pts": 5,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 1
+     },
+     {
+      "player": "Steven Adams",
+      "min": 10,
+      "pts": 4,
+      "reb": 6,
+      "ast": 0,
+      "blk": 0,
+      "stl": 1
+     }
+    ]
+   }
   }
  }
 }
