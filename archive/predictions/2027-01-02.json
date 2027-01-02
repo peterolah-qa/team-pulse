@@ -5,9 +5,9 @@
    "game_id": "0022600492",
    "kind": "regular",
    "tipoff_utc": "2027-01-02 18:00:00+00:00",
-   "locked_at": "2027-01-02T01:01:08+00:00",
+   "locked_at": "2027-01-02T01:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T01:01:00Z",
+   "injuries_timestamp": "2027-01-02T01:30:59Z",
    "neutral": false,
    "p_home": 0.553,
    "margin_home": 1.5,
@@ -60,9 +60,9 @@
    "game_id": "0022600493",
    "kind": "regular",
    "tipoff_utc": "2027-01-02 22:00:00+00:00",
-   "locked_at": "2027-01-02T01:01:08+00:00",
+   "locked_at": "2027-01-02T01:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T01:01:00Z",
+   "injuries_timestamp": "2027-01-02T01:30:59Z",
    "neutral": false,
    "p_home": 0.694,
    "margin_home": 5.9,
@@ -123,9 +123,9 @@
    "game_id": "0022600494",
    "kind": "regular",
    "tipoff_utc": "2027-01-03 00:00:00+00:00",
-   "locked_at": "2027-01-02T01:01:08+00:00",
+   "locked_at": "2027-01-02T01:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T01:01:00Z",
+   "injuries_timestamp": "2027-01-02T01:30:59Z",
    "neutral": false,
    "p_home": 0.448,
    "margin_home": -1.5,
@@ -178,9 +178,9 @@
    "game_id": "0022600495",
    "kind": "regular",
    "tipoff_utc": "2027-01-03 00:00:00+00:00",
-   "locked_at": "2027-01-02T01:01:08+00:00",
+   "locked_at": "2027-01-02T01:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T01:01:00Z",
+   "injuries_timestamp": "2027-01-02T01:30:59Z",
    "neutral": false,
    "p_home": 0.274,
    "margin_home": -7.0,
@@ -237,9 +237,9 @@
    "game_id": "0022600496",
    "kind": "regular",
    "tipoff_utc": "2027-01-03 00:30:00+00:00",
-   "locked_at": "2027-01-02T01:01:08+00:00",
+   "locked_at": "2027-01-02T01:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T01:01:00Z",
+   "injuries_timestamp": "2027-01-02T01:30:59Z",
    "neutral": false,
    "p_home": 0.786,
    "margin_home": 9.4,
@@ -300,9 +300,9 @@
    "game_id": "0022600497",
    "kind": "regular",
    "tipoff_utc": "2027-01-03 01:00:00+00:00",
-   "locked_at": "2027-01-02T01:01:08+00:00",
+   "locked_at": "2027-01-02T01:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T01:01:00Z",
+   "injuries_timestamp": "2027-01-02T01:30:59Z",
    "neutral": false,
    "p_home": 0.308,
    "margin_home": -5.8,
@@ -359,9 +359,9 @@
    "game_id": "0022600498",
    "kind": "regular",
    "tipoff_utc": "2027-01-03 01:00:00+00:00",
-   "locked_at": "2027-01-02T01:01:08+00:00",
+   "locked_at": "2027-01-02T01:31:02+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T01:01:00Z",
+   "injuries_timestamp": "2027-01-02T01:30:59Z",
    "neutral": false,
    "p_home": 0.876,
    "margin_home": 14.1,
@@ -414,6 +414,69 @@
      [
       "Sila súpisky",
       -11
+     ]
+    ]
+   }
+  },
+  "0022600499": {
+   "game_id": "0022600499",
+   "kind": "regular",
+   "tipoff_utc": "2027-01-03 01:30:00+00:00",
+   "locked_at": "2027-01-02T01:31:02+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2027-01-02T01:30:59Z",
+   "neutral": false,
+   "p_home": 0.653,
+   "margin_home": 4.6,
+   "home": {
+    "team": "GSW",
+    "elo": 1461.5,
+    "elo_today": 1455.0,
+    "pulse": 41.7,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "nízka",
+    "layers": {
+     "strength": -43.5,
+     "roster": 58.7,
+     "players": -68.2,
+     "fatigue": 3.0
+    },
+    "reasons": [
+     [
+      "Bez Jimmy Butler III, Stephen Curry (?)",
+      -68
+     ],
+     [
+      "Sila súpisky",
+      59
+     ]
+    ]
+   },
+   "away": {
+    "team": "BKN",
+    "elo": 1403.5,
+    "elo_today": 1405.5,
+    "pulse": 33.4,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -101.5,
+     "roster": -16.8,
+     "players": 0.0,
+     "fatigue": 18.8
+    },
+    "reasons": [
+     [
+      "4. zápas výjazdu",
+      19
+     ],
+     [
+      "Sila súpisky",
+      -17
      ]
     ]
    }
