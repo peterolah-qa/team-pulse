@@ -5,9 +5,9 @@
    "game_id": "0022600492",
    "kind": "regular",
    "tipoff_utc": "2027-01-02 18:00:00+00:00",
-   "locked_at": "2027-01-02T00:30:59+00:00",
+   "locked_at": "2027-01-02T01:01:08+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T00:30:53Z",
+   "injuries_timestamp": "2027-01-02T01:01:00Z",
    "neutral": false,
    "p_home": 0.553,
    "margin_home": 1.5,
@@ -60,9 +60,9 @@
    "game_id": "0022600493",
    "kind": "regular",
    "tipoff_utc": "2027-01-02 22:00:00+00:00",
-   "locked_at": "2027-01-02T00:30:59+00:00",
+   "locked_at": "2027-01-02T01:01:08+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T00:30:53Z",
+   "injuries_timestamp": "2027-01-02T01:01:00Z",
    "neutral": false,
    "p_home": 0.694,
    "margin_home": 5.9,
@@ -123,9 +123,9 @@
    "game_id": "0022600494",
    "kind": "regular",
    "tipoff_utc": "2027-01-03 00:00:00+00:00",
-   "locked_at": "2027-01-02T00:30:59+00:00",
+   "locked_at": "2027-01-02T01:01:08+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T00:30:53Z",
+   "injuries_timestamp": "2027-01-02T01:01:00Z",
    "neutral": false,
    "p_home": 0.448,
    "margin_home": -1.5,
@@ -178,9 +178,9 @@
    "game_id": "0022600495",
    "kind": "regular",
    "tipoff_utc": "2027-01-03 00:00:00+00:00",
-   "locked_at": "2027-01-02T00:30:59+00:00",
+   "locked_at": "2027-01-02T01:01:08+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T00:30:53Z",
+   "injuries_timestamp": "2027-01-02T01:01:00Z",
    "neutral": false,
    "p_home": 0.274,
    "margin_home": -7.0,
@@ -237,9 +237,9 @@
    "game_id": "0022600496",
    "kind": "regular",
    "tipoff_utc": "2027-01-03 00:30:00+00:00",
-   "locked_at": "2027-01-02T00:30:59+00:00",
+   "locked_at": "2027-01-02T01:01:08+00:00",
    "model": "v1",
-   "injuries_timestamp": "2027-01-02T00:30:53Z",
+   "injuries_timestamp": "2027-01-02T01:01:00Z",
    "neutral": false,
    "p_home": 0.786,
    "margin_home": 9.4,
@@ -292,6 +292,128 @@
      [
       "Sila súpisky",
       34
+     ]
+    ]
+   }
+  },
+  "0022600497": {
+   "game_id": "0022600497",
+   "kind": "regular",
+   "tipoff_utc": "2027-01-03 01:00:00+00:00",
+   "locked_at": "2027-01-02T01:01:08+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2027-01-02T01:01:00Z",
+   "neutral": false,
+   "p_home": 0.308,
+   "margin_home": -5.8,
+   "home": {
+    "team": "CHI",
+    "elo": 1459.7,
+    "elo_today": 1428.4,
+    "pulse": 37.2,
+    "tier": "Oslabený",
+    "normal_tier": "Oslabený",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -45.3,
+     "roster": -29.7,
+     "players": -4.6,
+     "fatigue": 3.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      -30
+     ]
+    ]
+   },
+   "away": {
+    "team": "LAL",
+    "elo": 1609.2,
+    "elo_today": 1670.6,
+    "pulse": 77.6,
+    "tier": "Silný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "stredná",
+    "layers": {
+     "strength": 104.2,
+     "roster": 63.8,
+     "players": -10.3,
+     "fatigue": 7.9
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      64
+     ],
+     [
+      "Bez Walker Kessler (?)",
+      -10
+     ]
+    ]
+   }
+  },
+  "0022600498": {
+   "game_id": "0022600498",
+   "kind": "regular",
+   "tipoff_utc": "2027-01-03 01:00:00+00:00",
+   "locked_at": "2027-01-02T01:01:08+00:00",
+   "model": "v1",
+   "injuries_timestamp": "2027-01-02T01:01:00Z",
+   "neutral": false,
+   "p_home": 0.876,
+   "margin_home": 14.1,
+   "home": {
+    "team": "OKC",
+    "elo": 1616.5,
+    "elo_today": 1629.3,
+    "pulse": 70.7,
+    "tier": "Silný",
+    "normal_tier": "Stabilný",
+    "dropped": false,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": 111.5,
+     "roster": 29.3,
+     "players": -18.5,
+     "fatigue": 2.0
+    },
+    "reasons": [
+     [
+      "Sila súpisky",
+      29
+     ],
+     [
+      "Bez Chet Holmgren, Jalen Williams",
+      -18
+     ]
+    ]
+   },
+   "away": {
+    "team": "UTA",
+    "elo": 1374.3,
+    "elo_today": 1312.1,
+    "pulse": 17.9,
+    "tier": "Kritický",
+    "normal_tier": "Kritický",
+    "dropped": true,
+    "confidence": "vysoká",
+    "layers": {
+     "strength": -130.7,
+     "roster": -11.3,
+     "players": -1.6,
+     "fatigue": -49.3
+    },
+    "reasons": [
+     [
+      "2. zápas za 2 dni",
+      -49
+     ],
+     [
+      "Sila súpisky",
+      -11
      ]
     ]
    }
